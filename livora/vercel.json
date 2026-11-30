@@ -1,5 +1,10 @@
 {
   "buildCommand": "npm run build",
   "outputDirectory": "dist/livora-angular/browser",
+  "redirects": [
+    { "source": "/product-category/marble", "destination": "/marble", "statusCode": 301 },
+    { "source": "/product-category/curtains", "destination": "/curtains", "statusCode": 301 },
+    { "source": "/product-category/furniture", "destination": "/furniture", "statusCode": 301 }
+  ],
   "rewrites": [{ "source": "/(.*)", "destination": "/index.csr.html" }]
 }
