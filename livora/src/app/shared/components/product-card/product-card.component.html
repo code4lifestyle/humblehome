@@ -50,7 +50,7 @@
       <ul class="cats">
         @for (cat of categories(); track cat.slug) {
           <li>
-            <a [routerLink]="['/product-category', cat.slug]">{{ cat.name }}</a>
+            <a [routerLink]="categoryLink(cat.slug)">{{ cat.name }}</a>
           </li>
         }
       </ul>

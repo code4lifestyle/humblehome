@@ -5,6 +5,7 @@ import { Product } from '@core/models';
 import { ProductService } from '@core/services/product.service';
 import { imageVariant } from '@core/utils/image.utils';
 import { discountPercent, isOnSale } from '@core/utils/product.utils';
+import { categoryLink } from '@core/utils/category.utils';
 /** `srcset` of the 300x300 / 600x600 variants of a product image (null without an image). */
 const srcsetOf = (path?: string): string | null =>
   path ? `${imageVariant(path, '300x300')} 300w, ${imageVariant(path, '600x600')} 600w` : null;
@@ -44,6 +45,8 @@ export class ProductCardComponent {
   private readonly catalog = inject(ProductService);
 
   protected readonly link = computed(() => ['/product', this.product().slug]);
+  /** Router link for a category (short /furniture, /curtains, /marble where one exists). */
+  protected readonly categoryLink = categoryLink;
   protected readonly onSale = computed(() => isOnSale(this.product()));
   protected readonly percent = computed(() => discountPercent(this.product()));
   protected readonly image = computed(() =>

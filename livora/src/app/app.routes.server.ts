@@ -63,7 +63,13 @@ export const serverRoutes: ServerRoute[] = [
     renderMode: RenderMode.Prerender,
     fallback: PrerenderFallback.Client,
     async getPrerenderParams() {
-      return PRODUCT_CATEGORIES.map((c) => ({ slug: c.slug }));
+      // furniture / curtains / marble have short canonical routes
+      // (/furniture, /curtains, /marble) — Google chose those as canonical
+      // over the /product-category/ duplicates, so do not prerender them here.
+      const DUPLICATE_SLUGS = new Set(['furniture', 'curtains', 'marble']);
+      return PRODUCT_CATEGORIES.filter((c) => !DUPLICATE_SLUGS.has(c.slug)).map(
+        (c) => ({ slug: c.slug }),
+      );
     },
   },
   {

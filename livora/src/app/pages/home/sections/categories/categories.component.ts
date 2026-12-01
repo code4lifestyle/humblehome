@@ -10,6 +10,7 @@ import {
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { ProductService } from '@core/services/product.service';
+import { categoryLink } from '@core/utils/category.utils';
 import { SectionTitleComponent } from '@shared/components/section-title/section-title.component';
 import { SliderBreakpoints, SliderComponent } from '@shared/components/slider/slider.component';
 
@@ -70,7 +71,8 @@ const TILES: readonly CategoryTileSource[] = [
 /**
  * "Shop By Category / Explore Furniture Categories" – a looping, auto-playing slider of circular category tiles
  * (6 per view on desktop, 4 on tablet, 2 on phones) with the "N items" caption revealed on hover and one dot per tile.
- * Tiles of real catalog categories show the real product count and link to `/product-category/:slug`; the others
+ * Tiles of real catalog categories show the real product count and link to their category page
+ * (`/product-category/:slug`, or the short `/furniture`, `/curtains`, `/marble` where one exists); the others
  * (Outdoor, Home Storage, Kitchen) keep the original caption and link to the shop.
  *
  * Swiper's loop mode needs slides to spare: with 7 tiles and 6 per view it only half works (dots jump to the wrong slide,
@@ -103,7 +105,7 @@ export class HomeCategoriesComponent {
         label,
         image,
         caption: `${items} ${items === 1 ? 'item' : 'items'}`,
-        link: slug ? ['/product-category', slug] : '/shop',
+        link: slug ? categoryLink(slug) : '/shop',
       };
     });
   });

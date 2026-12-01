@@ -8,7 +8,7 @@
           <a
             class="option"
             [class.is-checked]="category.slug === locked"
-            [routerLink]="['/product-category', category.slug]"
+            [routerLink]="categoryLink(category.slug)"
             queryParamsHandling="merge"
             [queryParams]="{ page: null }"
             [attr.aria-current]="category.slug === locked ? 'page' : null"
