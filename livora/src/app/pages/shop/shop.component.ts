@@ -18,6 +18,7 @@ import { Params, Router, RouterLink } from '@angular/router';
 import { ProductQuery } from '@core/models';
 import { PageTitleService } from '@core/services/page-title.service';
 import { ProductService } from '@core/services/product.service';
+import { categoryLink } from '@core/utils/category.utils';
 import {
   PageHeaderComponent,
   PageHeaderCrumb,
@@ -354,7 +355,7 @@ export class ShopComponent {
     if (category) {
       trail.push(
         { label: 'Products', link: '/shop' },
-        { label: category.name, link: ['/product-category', category.slug] },
+        { label: category.name, link: categoryLink(category.slug) },
       );
     } else if (brand) {
       trail.push(

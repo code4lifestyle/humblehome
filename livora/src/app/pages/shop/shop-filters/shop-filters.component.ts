@@ -9,6 +9,7 @@ import {
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { ProductService } from '@core/services/product.service';
+import { categoryLink } from '@core/utils/category.utils';
 import { PriceRange } from '../shop.utils';
 
 type RatingStep = 1 | 2 | 3 | 4 | 5;
@@ -46,6 +47,9 @@ export class ShopFiltersComponent {
 
   protected readonly bounds = this.catalog.priceBounds();
   protected readonly categoryList = this.catalog.categories();
+
+  /** Router link for a category (short /furniture, /curtains, /marble where one exists). */
+  protected readonly categoryLink = categoryLink;
 
   /** 5 → 1 with "N stars & up" counts (the rating filter is a minimum, so the counts add up). */
   protected readonly ratingRows: readonly { step: RatingStep; count: number; label: string }[] =

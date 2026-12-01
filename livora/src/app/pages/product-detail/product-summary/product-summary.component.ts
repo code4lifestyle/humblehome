@@ -13,6 +13,7 @@ import { RouterLink } from '@angular/router';
 import { Product, ProductAttribute, ProductVariation } from '@core/models';
 import { ProductService } from '@core/services/product.service';
 import { findVariation, isVariable } from '@core/utils/product.utils';
+import { categoryLink } from '@core/utils/category.utils';
 import { needsDarkCheck } from '../product-detail.utils';
 
 /**
@@ -48,6 +49,9 @@ export class ProductSummaryComponent {
   );
   protected readonly categories = computed(() => this.catalog.categoriesOf(this.product()));
   protected readonly brands = computed(() => this.catalog.brandsOf(this.product()));
+
+  /** Router link for a category (short /furniture, /curtains, /marble where one exists). */
+  protected readonly categoryLink = categoryLink;
 
   /** The variation matching every chosen option (null until all attributes are chosen). */
   protected readonly variation = computed<ProductVariation | null>(() =>

@@ -14,6 +14,7 @@ import { PageTitleService } from '@core/services/page-title.service';
 import { SeoService, SITE_ORIGIN } from '@core/services/seo.service';
 import { ProductService } from '@core/services/product.service';
 import { discountPercent, isVariable } from '@core/utils/product.utils';
+import { categoryLink } from '@core/utils/category.utils';
 import { ProductCardComponent } from '@shared/components/product-card/product-card.component';
 import { SectionTitleComponent } from '@shared/components/section-title/section-title.component';
 import { breadcrumbCategorySlug, variationDiscount } from './product-detail.utils';
@@ -57,6 +58,9 @@ export class ProductDetailComponent implements OnDestroy {
     const slug = this.slug();
     return slug ? this.catalog.bySlug(slug) : undefined;
   });
+
+  /** Router link for a category (short /furniture, /curtains, /marble where one exists). */
+  protected readonly categoryLink = categoryLink;
 
   /**
    * Everything the template needs for the current product – as a list with 0 or 1 entries. `@for … track product.id`
