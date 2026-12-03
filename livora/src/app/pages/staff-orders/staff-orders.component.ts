@@ -9,8 +9,7 @@ import {
 import { ToastService } from '@core/services/toast.service';
 import {
   customerReceiptPhotoLink,
-  customerReminderLink,
-  teamReminderLink,
+  reminderLink,
 } from '@core/utils/whatsapp.util';
 import { PageHeaderComponent } from '@shared/components/page-header/page-header.component';
 
@@ -31,7 +30,9 @@ import { PageHeaderComponent } from '@shared/components/page-header/page-header.
  *      staff member taps Attach, picks the same receipt photo, and taps
  *      Send. Then "Receipt sent".
  * Setting the deadline also sets the reminder: deadline minus 2 days, shown
- * on the card, with WhatsApp reminder links for the customer and the team.
+ * on the card, with ONE WhatsApp reminder link — only to +971 55 485 0711
+ * (the website phone). The reminder goes nowhere else: NOT to the customer,
+ * NOT to the lead WhatsApp +971 52 230 7573 (Sameer, 2026-12-03).
  *
  * DRAFT PROTECTION WARNING: this page has no login in this draft, so it can
  * be opened and tested easily. Before it goes live it MUST be protected
@@ -69,12 +70,9 @@ export class StaffOrdersComponent {
     return customerReceiptPhotoLink(order);
   }
 
-  protected customerReminder(order: OrderRequest): string {
-    return customerReminderLink(order);
-  }
-
-  protected teamReminder(order: OrderRequest): string {
-    return teamReminderLink(order);
+  /** The 2-day reminder — ONLY to +971 55 485 0711 (website phone). */
+  protected reminder(order: OrderRequest): string {
+    return reminderLink(order);
   }
 
   protected setDeadline(order: OrderRequest, value: string): void {

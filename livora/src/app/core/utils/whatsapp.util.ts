@@ -20,6 +20,14 @@ export const TEAM_WHATSAPP_DIGITS = '971522307573';
 /** Website phone shown on the site (+971 55 485 0711) — NOT the lead number. */
 export const SITE_WHATSAPP_DIGITS = '971554850711';
 
+/**
+ * Deadline-reminder recipient — ONLY this number, confirmed by Sameer
+ * 2026-12-03: the 2-days-before-deadline reminder goes ONLY to the
+ * Humble Home website phone +971 55 485 0711 — NOT to the customer,
+ * NOT to the lead WhatsApp +971 52 230 7573.
+ */
+export const REMINDER_WHATSAPP_DIGITS = SITE_WHATSAPP_DIGITS;
+
 export const TEAM_WHATSAPP_LINK = `https://wa.me/${TEAM_WHATSAPP_DIGITS}`;
 
 /** `https://wa.me/<digits>?text=<encoded message>` */
@@ -72,7 +80,11 @@ export function receiptMessage(order: OrderRequest): string {
   return lines.join('\n');
 }
 
-/** Reminder sent 2 days before the deadline, to the team and the customer. */
+/**
+ * Reminder sent 2 days before the deadline, ONLY to +971 55 485 0711
+ * (the Humble Home website phone). It does NOT go to the customer and
+ * does NOT go to the lead WhatsApp +971 52 230 7573.
+ */
 export function reminderMessage(order: OrderRequest): string {
   const deadline = order.deadline ?? 'to be confirmed';
   return [
@@ -94,9 +106,13 @@ export function customerReceiptLink(order: OrderRequest): string {
   return waLink(order.phoneDigits, receiptMessage(order));
 }
 
-/** Link that sends the 2-day reminder to the customer on WhatsApp. */
-export function customerReminderLink(order: OrderRequest): string {
-  return waLink(order.phoneDigits, reminderMessage(order));
+/**
+ * Link that sends the 2-day reminder — ONLY to +971 55 485 0711
+ * (the Humble Home website phone). No customer reminder link exists:
+ * the reminder goes nowhere else.
+ */
+export function reminderLink(order: OrderRequest): string {
+  return waLink(REMINDER_WHATSAPP_DIGITS, reminderMessage(order));
 }
 
 /**
@@ -114,9 +130,4 @@ export function customerReceiptPhotoLink(order: OrderRequest): string {
     order.phoneDigits,
     `${receiptMessage(order)}\n\nYour receipt photo is attached in this chat.`,
   );
-}
-
-/** Link that sends the 2-day reminder to the team on WhatsApp. */
-export function teamReminderLink(order: OrderRequest): string {
-  return waLink(TEAM_WHATSAPP_DIGITS, reminderMessage(order));
 }

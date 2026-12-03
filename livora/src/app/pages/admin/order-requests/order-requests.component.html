@@ -3,7 +3,8 @@
   <p>
     Order requests placed on the website. The delivery deadline is set here by the team, in the
     quotation or after the customer approves it — the website never invents it. The reminder is
-    due 2 days before that deadline, to the customer and to the team on WhatsApp.
+    due 2 days before that deadline, only to +971 55 485 0711 (the Humble Home website phone)
+    on WhatsApp — nowhere else.
   </p>
 
   @if (dueCount().length > 0) {
@@ -67,11 +68,8 @@
 
           @if (order.deadline) {
             <div class="team-orders__actions">
-              <a class="btn-default" [href]="customerReminder(order)" target="_blank" rel="noopener">
-                WhatsApp reminder to customer
-              </a>
-              <a class="btn-outline" [href]="teamReminder(order)" target="_blank" rel="noopener">
-                WhatsApp reminder to team
+              <a class="btn-default" [href]="reminder(order)" target="_blank" rel="noopener">
+                WhatsApp reminder to +971 55 485 0711
               </a>
               @if (isDue(order)) {
                 <button class="btn-outline" type="button" (click)="markReminderSent(order)">

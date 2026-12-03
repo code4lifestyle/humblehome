@@ -8,10 +8,7 @@ import {
   reminderDateFor,
 } from '@core/services/order-request.service';
 import { ToastService } from '@core/services/toast.service';
-import {
-  customerReminderLink,
-  teamReminderLink,
-} from '@core/utils/whatsapp.util';
+import { reminderLink } from '@core/utils/whatsapp.util';
 
 /**
  * `/admin/orders` — team order list, behind the existing admin login.
@@ -20,10 +17,11 @@ import {
  * receipt that was uploaded (see order-request.model.ts). The reminder
  * date is then deadline minus 2 days.
  * Orders due for a reminder today are listed first with a "Reminder due"
- * badge, and each row has ready WhatsApp links — to the customer and to
- * the team number — with the reminder text pre-filled. Tapping the link
- * opens WhatsApp; the team taps Send, then "Reminder sent" so it is not
- * offered again.
+ * badge, and each row has ONE ready WhatsApp reminder link — only to
+ * +971 55 485 0711 (the Humble Home website phone, confirmed by Sameer
+ * 2026-12-03). The reminder goes nowhere else: NOT to the customer, NOT
+ * to the lead WhatsApp +971 52 230 7573. Tapping the link opens WhatsApp;
+ * the team taps Send, then "Reminder sent" so it is not offered again.
  *
  * Draft limit: orders live in this browser's localStorage (see
  * OrderRequestService). The team only sees orders placed in this browser
@@ -53,12 +51,9 @@ export class AdminOrderRequestsComponent {
     return isDueForReminder(order);
   }
 
-  protected customerReminder(order: OrderRequest): string {
-    return customerReminderLink(order);
-  }
-
-  protected teamReminder(order: OrderRequest): string {
-    return teamReminderLink(order);
+  /** The 2-day reminder — ONLY to +971 55 485 0711 (website phone). */
+  protected reminder(order: OrderRequest): string {
+    return reminderLink(order);
   }
 
   protected setDeadline(order: OrderRequest, value: string): void {

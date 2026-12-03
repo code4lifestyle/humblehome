@@ -24,8 +24,8 @@
         </li>
       </ol>
       <p>
-        Setting the deadline also sets the reminder: 2 days before the deadline, to the customer
-        and to the team on WhatsApp.
+        Setting the deadline also sets the reminder: 2 days before the deadline, only
+        to +971 55 485 0711 (the Humble Home website phone) on WhatsApp — nowhere else.
       </p>
     </div>
 
@@ -122,11 +122,8 @@
 
             @if (order.deadline) {
               <div class="staff-orders__actions">
-                <a class="btn-outline" [href]="customerReminder(order)" target="_blank" rel="noopener">
-                  WhatsApp reminder to customer
-                </a>
-                <a class="btn-outline" [href]="teamReminder(order)" target="_blank" rel="noopener">
-                  WhatsApp reminder to team
+                <a class="btn-outline" [href]="reminder(order)" target="_blank" rel="noopener">
+                  WhatsApp reminder to +971 55 485 0711
                 </a>
                 @if (isDue(order)) {
                   <button class="btn-outline" type="button" (click)="markReminderSent(order)">

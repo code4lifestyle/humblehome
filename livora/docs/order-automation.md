@@ -30,8 +30,10 @@ No live site change, no purchase, no WhatsApp message sent, no account signed up
 3. Order goes to the team on WhatsApp **+971 52 230 7573**.
 4. **Staff upload (clarified 2026-12-03): the customer does NOT upload
    anything. A Humble Home staff member uploads the receipt photo.**
-5. There is a delivery deadline for the order; a reminder goes to the team
-   and the customer **2 days before that deadline**.
+5. There is a delivery deadline for the order; a reminder goes **2 days
+   before that deadline, ONLY to +971 55 485 0711** (the Humble Home
+   website phone) — confirmed by Sameer 2026-12-03. It goes nowhere
+   else: NOT to the customer, NOT to the lead WhatsApp +971 52 230 7573.
 6. **Deadline comes from the receipt (clarified 2026-12-03, final word:
    "Nothing" more to add): the deadline date shown on the receipt that
    is uploaded IS the deadline. Staff do not invent a separate date.
@@ -44,10 +46,10 @@ No live site change, no purchase, no WhatsApp message sent, no account signed up
 | Page | What it does |
 |---|---|
 | `/order` — customer | Order form: service (Furniture / Curtains / Marble), item, name, WhatsApp number, email, area in Dubai, preferred free-visit date (optional), notes. No price, no payment. On submit: saves `HH-1001…` order, shows a receipt (order number, service, item, "Price: by quotation after your free consultation visit", "Delivery deadline: to be confirmed in your quotation"), emails a copy to `enquiry@humblehomefurniture.com` (same FormSubmit route as the contact form), and offers two WhatsApp links: "Send order to Humble Home on WhatsApp" (team +971 52 230 7573) and "Send my receipt to my WhatsApp". |
-| `/orders` — STAFF page | **The platform: Humble Home Orders at `humblehomefurniture.com/orders`.** Easiest path, 3 steps per order: (1) Upload — take a photo of the receipt on the phone or pick the photo (max 2 MB in this draft); (2) Deadline from the receipt — read the deadline date printed ON that receipt and type that exact date in (the deadline comes from the receipt; automatic reading would need OCR, not built — see Limits); (3) Send — "Send receipt on WhatsApp" opens a WhatsApp chat with the customer with the receipt text (including that deadline) ready, staff taps Attach, picks the same receipt photo, taps Send, then taps "Receipt sent". Also: status, reminder date (deadline − 2 days), "Reminder due today" badge, WhatsApp reminder links to customer and team, "Download receipt photo" button. |
+| `/orders` — STAFF page | **The platform: Humble Home Orders at `humblehomefurniture.com/orders`.** Easiest path, 3 steps per order: (1) Upload — take a photo of the receipt on the phone or pick the photo (max 2 MB in this draft); (2) Deadline from the receipt — read the deadline date printed ON that receipt and type that exact date in (the deadline comes from the receipt; automatic reading would need OCR, not built — see Limits); (3) Send — "Send receipt on WhatsApp" opens a WhatsApp chat with the customer with the receipt text (including that deadline) ready, staff taps Attach, picks the same receipt photo, taps Send, then taps "Receipt sent". Also: status, reminder date (deadline − 2 days), "Reminder due today" badge, ONE WhatsApp reminder link — only to +971 55 485 0711 — "Download receipt photo" button. |
 | `/admin/orders` — team (protected) | Same deadline / status / reminder work behind the existing Supabase admin login. Use this one once the staff page gets its login (below). |
 | `OrderRequestService` + `order-request.model.ts` | Order record: `HH-` number, service, item, customer, area, status (`new → quotation → approved → in-production → delivered`), `deadline`, `receiptPhoto`, `receiptSentAt`, `reminderSentAt`. Reminder logic: `reminderDate = deadline − 2 days`; due when today is that date and it has not been sent. |
-| `whatsapp.util.ts` | Exact message texts (order, receipt, 2-day reminder) and `wa.me` links. Team number `971522307573`. |
+| `whatsapp.util.ts` | Exact message texts (order, receipt, 2-day reminder) and `wa.me` links. Team number for orders `971522307573`. Reminder number `971554850711` ONLY — `REMINDER_WHATSAPP_DIGITS`, `reminderLink()`; no customer reminder link exists. |
 
 Design / colours / fonts / layout of the live site were NOT changed — new
 pages reuse the shell's existing `.btn-*` / `.form-*` styles and `app-page-header`.
@@ -63,9 +65,9 @@ pages reuse the shell's existing `.btn-*` / `.form-*` styles and `app-page-heade
    reminder job. Humble Home has neither today; nothing was bought or
    signed up for.
 2. **The 2-day reminder is not sent by itself in this draft.** The team
-   page shows "Reminder due today" and the ready WhatsApp links; a person
-   taps them. A truly scheduled reminder needs the shared order store +
-   a daily job (below).
+   page shows "Reminder due today" and the one ready WhatsApp reminder
+   link (only to +971 55 485 0711); a person taps it. A truly scheduled
+   reminder needs the shared order store + a daily job (below).
 3. **Orders and receipt photos live in this browser's localStorage only.**
    An order placed on a customer's phone does NOT appear on the team's
    computer until orders move to a shared store. Receipt photos are data
@@ -118,7 +120,7 @@ npm start     # http://localhost:4200
    the two WhatsApp links. (The email copy goes to FormSubmit in the
    background; the WhatsApp links only open a chat — nothing is sent
    until you tap Send.)
-2. Go to `/orders` → the order is listed. Upload a receipt photo, read the deadline date printed on it and type that exact date in → "Reminder due today" appears when that date is 2 days away, with WhatsApp reminder links. The WhatsApp receipt sent from here includes that deadline.
+2. Go to `/orders` → the order is listed. Upload a receipt photo, read the deadline date printed on it and type that exact date in → "Reminder due today" appears when that date is 2 days away, with ONE WhatsApp reminder link — only to +971 55 485 0711. The WhatsApp receipt sent from here includes that deadline.
 3. `/admin/orders` needs the Supabase admin login (existing); it shows the
    same orders in this browser.
 
