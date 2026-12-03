@@ -15,6 +15,14 @@
         <i class="fa-solid fa-table-list" aria-hidden="true"></i> All products
       </a>
 
+      <a
+        routerLink="/admin/orders"
+        routerLinkActive="is-active"
+        (click)="menuOpen.set(false)"
+      >
+        <i class="fa-solid fa-receipt" aria-hidden="true"></i> Orders
+      </a>
+
       <p class="sidebar__label">Add by category</p>
       @for (cat of mainCategories; track cat.slug) {
         <a

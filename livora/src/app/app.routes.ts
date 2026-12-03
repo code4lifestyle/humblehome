@@ -115,6 +115,24 @@ export const routes: Routes = [
 
   // Commerce
   {
+    path: 'orders',
+    title: 'Orders – Staff – Humble Home',
+    data: { robots: 'noindex, nofollow' },
+    loadComponent: () =>
+      import('./pages/staff-orders/staff-orders.component').then(
+        (m) => m.StaffOrdersComponent,
+      ),
+  },
+  {
+    path: 'order',
+    title: 'Place an Order – Humble Home',
+    data: { robots: 'noindex, nofollow' },
+    loadComponent: () =>
+      import('./pages/order-request/order-request.component').then(
+        (m) => m.OrderRequestComponent,
+      ),
+  },
+  {
     path: 'cart',
     title: 'Cart',
     data: { robots: 'noindex, nofollow' },
@@ -235,6 +253,14 @@ export const routes: Routes = [
         loadComponent: () =>
           import('./pages/admin/admin-dashboard/admin-dashboard.component').then(
             (m) => m.AdminDashboardComponent,
+          ),
+      },
+      {
+        path: 'orders',
+        title: 'Orders',
+        loadComponent: () =>
+          import('./pages/admin/order-requests/order-requests.component').then(
+            (m) => m.AdminOrderRequestsComponent,
           ),
       },
       {

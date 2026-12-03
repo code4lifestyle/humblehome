@@ -1,0 +1,90 @@
+<section class="team-orders">
+  <h1>Orders</h1>
+  <p>
+    Order requests placed on the website. The delivery deadline is set here by the team, in the
+    quotation or after the customer approves it — the website never invents it. The reminder is
+    due 2 days before that deadline, to the customer and to the team on WhatsApp.
+  </p>
+
+  @if (dueCount().length > 0) {
+    <p class="team-orders__due" role="status">
+      {{ dueCount().length }} order(s) need their 2-day reminder today.
+    </p>
+  }
+
+  @if (requests().length === 0) {
+    <p>No orders yet. Orders placed at /order in this browser will appear here.</p>
+  } @else {
+    <div class="team-orders__list">
+      @for (order of requests(); track order.id) {
+        <article class="team-orders__card">
+          <h2>{{ order.id }} — {{ order.item }}</h2>
+          <p>
+            {{ order.service }} · {{ order.name }} · {{ order.phone }} · {{ order.email }} ·
+            {{ order.area }}
+            @if (order.preferredVisitDate) {
+              · Free visit: {{ order.preferredVisitDate }}
+            }
+          </p>
+          @if (order.notes) {
+            <p>Notes: {{ order.notes }}</p>
+          }
+          <p>Status: {{ order.status }}</p>
+          <p>
+            Deadline: {{ order.deadline ?? 'Not set yet — read it from the receipt and type it in' }}
+            @if (reminderDate(order)) {
+              · Reminder due: {{ reminderDate(order) }}
+            }
+          </p>
+          @if (isDue(order)) {
+            <p class="team-orders__badge">Reminder due today</p>
+          }
+          @if (order.reminderSentAt) {
+            <p>Reminder sent.</p>
+          }
+
+          <div class="team-orders__row">
+            <label>
+              Delivery deadline (as shown on the receipt)
+              <input
+                type="date"
+                [value]="order.deadline ?? ''"
+                (change)="setDeadline(order, $any($event.target).value)"
+              />
+            </label>
+            <label>
+              Status
+              <select
+                [value]="order.status"
+                (change)="setStatus(order, $any($event.target).value)"
+              >
+                @for (s of statuses; track s.id) {
+                  <option [value]="s.id">{{ s.label }}</option>
+                }
+              </select>
+            </label>
+          </div>
+
+          @if (order.deadline) {
+            <div class="team-orders__actions">
+              <a class="btn-default" [href]="customerReminder(order)" target="_blank" rel="noopener">
+                WhatsApp reminder to customer
+              </a>
+              <a class="btn-outline" [href]="teamReminder(order)" target="_blank" rel="noopener">
+                WhatsApp reminder to team
+              </a>
+              @if (isDue(order)) {
+                <button class="btn-outline" type="button" (click)="markReminderSent(order)">
+                  Reminder sent
+                </button>
+              }
+            </div>
+            <p class="team-orders__note">
+              WhatsApp opens with the reminder ready — tap Send in WhatsApp to deliver it.
+            </p>
+          }
+        </article>
+      }
+    </div>
+  }
+</section>

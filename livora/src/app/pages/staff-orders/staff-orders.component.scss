@@ -1,0 +1,65 @@
+/* /orders (staff) — uses the shell's global .btn-* / .form-* styles; only layout here. */
+.staff-orders {
+  padding: 60px 0 90px;
+
+  &__warning {
+    font-weight: 700;
+  }
+
+  &__how {
+    max-width: 760px;
+    margin-bottom: 24px;
+  }
+
+  &__due {
+    font-weight: 700;
+  }
+
+  &__list {
+    display: grid;
+    gap: 20px;
+  }
+
+  &__card {
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 20px;
+  }
+
+  &__badge {
+    font-weight: 700;
+  }
+
+  &__row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 12px 0;
+
+    label {
+      display: grid;
+      gap: 4px;
+    }
+  }
+
+  &__photo {
+    max-width: 320px;
+    width: 100%;
+    height: auto;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-top: 12px;
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    margin-top: 12px;
+  }
+
+  &__note {
+    font-size: 14px;
+  }
+}

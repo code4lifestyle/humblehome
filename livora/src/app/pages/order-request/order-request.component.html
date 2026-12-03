@@ -1,0 +1,169 @@
+<app-page-header title="Place an order" [crumbs]="crumbs" />
+
+<section class="order-request">
+  <div class="container">
+    @if (placed(); as order) {
+      <div class="receipt" role="status">
+        <p class="receipt__notice">Thank you. Your order has been received.</p>
+        <h2>Your receipt — {{ order.id }}</h2>
+        <dl class="receipt__rows">
+          <div>
+            <dt>Order number</dt>
+            <dd>{{ order.id }}</dd>
+          </div>
+          <div>
+            <dt>Service</dt>
+            <dd>{{ order.service }}</dd>
+          </div>
+          <div>
+            <dt>Item</dt>
+            <dd>{{ order.item }}</dd>
+          </div>
+          <div>
+            <dt>Name</dt>
+            <dd>{{ order.name }}</dd>
+          </div>
+          <div>
+            <dt>Area</dt>
+            <dd>{{ order.area }}</dd>
+          </div>
+          <div>
+            <dt>Price</dt>
+            <dd>By quotation after your free consultation visit. No payment now.</dd>
+          </div>
+          <div>
+            <dt>Delivery deadline</dt>
+            <dd>To be confirmed in your quotation.</dd>
+          </div>
+        </dl>
+        <p>
+          We will call you to arrange the free visit. We will also remind you on WhatsApp 2 days
+          before your delivery deadline, once the deadline is set in your quotation.
+        </p>
+        <div class="receipt__actions">
+          <a class="btn-default" [href]="teamLink(order)" target="_blank" rel="noopener">
+            Send order to Humble Home on WhatsApp
+          </a>
+          <a class="btn-outline" [href]="receiptLink(order)" target="_blank" rel="noopener">
+            Send my receipt to my WhatsApp
+          </a>
+          <button class="btn-outline" type="button" (click)="copyReceipt(order)">
+            Copy receipt
+          </button>
+          <a class="btn-plain" routerLink="/shop">Continue browsing</a>
+        </div>
+        <p class="receipt__note">
+          WhatsApp opens with the message ready — tap Send in WhatsApp to deliver it. The order was
+          also emailed to the team.
+        </p>
+      </div>
+    } @else {
+      <div class="order-request__intro">
+        <h2>Order made-to-measure furniture, curtains or marble</h2>
+        <p>
+          Tell us what you need. We visit for a free consultation, measure your space and send you
+          a clear quotation. You pay nothing now — the price and the delivery deadline are agreed
+          in the quotation, after you approve it.
+        </p>
+        <ol class="order-request__steps">
+          <li>You place the order here and get a receipt with your order number.</li>
+          <li>The order goes to our team on WhatsApp.</li>
+          <li>We call you to arrange the free visit and send your quotation.</li>
+          <li>We remind you on WhatsApp 2 days before your delivery deadline.</li>
+        </ol>
+      </div>
+
+      <form class="order-request__form" [formGroup]="form" (ngSubmit)="submit()" novalidate>
+        <div class="form-grid">
+          <div class="form-group">
+            <label class="form-label form-label--required" for="order-service">Service</label>
+            <select id="order-service" class="form-control" formControlName="service">
+              <option value="furniture">Furniture</option>
+              <option value="curtains">Curtains</option>
+              <option value="marble">Marble</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label form-label--required" for="order-item">What do you need?</label>
+            <input
+              id="order-item"
+              class="form-control"
+              type="text"
+              formControlName="item"
+              placeholder="e.g. L-shaped sofa, beige fabric"
+              maxlength="200"
+            />
+          </div>
+          <div class="form-group">
+            <label class="form-label form-label--required" for="order-name">Your name</label>
+            <input
+              id="order-name"
+              class="form-control"
+              type="text"
+              formControlName="name"
+              autocomplete="name"
+              maxlength="100"
+            />
+          </div>
+          <div class="form-group">
+            <label class="form-label form-label--required" for="order-phone">
+              WhatsApp number
+            </label>
+            <input
+              id="order-phone"
+              class="form-control"
+              type="tel"
+              formControlName="phone"
+              autocomplete="tel"
+              placeholder="+971 …"
+              maxlength="20"
+            />
+          </div>
+          <div class="form-group">
+            <label class="form-label form-label--required" for="order-email">Email</label>
+            <input
+              id="order-email"
+              class="form-control"
+              type="email"
+              formControlName="email"
+              autocomplete="email"
+              maxlength="100"
+            />
+          </div>
+          <div class="form-group">
+            <label class="form-label form-label--required" for="order-area">Area in Dubai</label>
+            <input
+              id="order-area"
+              class="form-control"
+              type="text"
+              formControlName="area"
+              placeholder="e.g. International City"
+              maxlength="100"
+            />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="order-visit">Preferred free-visit date (optional)</label>
+            <input id="order-visit" class="form-control" type="date" formControlName="preferredVisitDate" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="order-notes">Notes (optional)</label>
+            <textarea
+              id="order-notes"
+              class="form-control"
+              formControlName="notes"
+              rows="3"
+              placeholder="Size, colour, fabric — anything that helps."
+              maxlength="500"
+            ></textarea>
+          </div>
+        </div>
+        @if (form.invalid && form.touched) {
+          <p class="form-error">Please fill in all the required fields.</p>
+        }
+        <button class="btn-default" type="submit" [disabled]="submitting()">
+          {{ submitting() ? 'Placing your order…' : 'Place order — no payment now' }}
+        </button>
+      </form>
+    }
+  </div>
+</section>

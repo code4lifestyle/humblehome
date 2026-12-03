@@ -1,0 +1,147 @@
+<app-page-header title="Orders — staff" [crumbs]="crumbs" />
+
+<section class="staff-orders">
+  <div class="container">
+    <p class="staff-orders__warning" role="note">
+      Staff only — draft page, no login yet. Before this goes live it must get the same one-login
+      as the GTI dashboard, or anyone could see customer names and phone numbers.
+    </p>
+
+    <div class="staff-orders__how">
+      <h2>How to send a receipt — 3 steps</h2>
+      <ol>
+        <li><strong>Upload:</strong> take a photo of the receipt with your phone, or pick the photo.</li>
+        <li>
+          <strong>Deadline from the receipt:</strong> read the deadline date printed on that
+          receipt and type that exact date in. The deadline comes from the receipt — do not invent
+          a date. (Reading it from the photo automatically would need OCR; that is not built yet,
+          so type the date as shown on the receipt.)
+        </li>
+        <li>
+          <strong>Send:</strong> tap “Send receipt on WhatsApp” — the receipt text, including that
+          deadline, opens in a WhatsApp chat with the customer. Tap Attach in WhatsApp, pick the
+          same receipt photo, tap Send, then tap “Receipt sent” here.
+        </li>
+      </ol>
+      <p>
+        Setting the deadline also sets the reminder: 2 days before the deadline, to the customer
+        and to the team on WhatsApp.
+      </p>
+    </div>
+
+    @if (dueCount().length > 0) {
+      <p class="staff-orders__due" role="status">
+        {{ dueCount().length }} order(s) need their 2-day reminder today.
+      </p>
+    }
+
+    @if (requests().length === 0) {
+      <p>
+        No orders yet. Place a test order at /order in this browser and it will appear here.
+      </p>
+    } @else {
+      <div class="staff-orders__list">
+        @for (order of requests(); track order.id) {
+          <article class="staff-orders__card">
+            <h2>{{ order.id }} — {{ order.item }}</h2>
+            <p>
+              {{ order.service }} · {{ order.name }} · {{ order.phone }} · {{ order.area }}
+              @if (order.preferredVisitDate) {
+                · Free visit: {{ order.preferredVisitDate }}
+              }
+            </p>
+            <p>Status: {{ order.status }}</p>
+            <p>
+              Deadline: {{ order.deadline ?? 'Not set yet' }}
+              @if (reminderDate(order)) {
+                · Reminder due: {{ reminderDate(order) }}
+              }
+            </p>
+            @if (isDue(order)) {
+              <p class="staff-orders__badge">Reminder due today</p>
+            }
+
+            <div class="staff-orders__row">
+              <label>
+                1. Receipt photo (staff upload)
+                <input
+                  type="file"
+                  accept="image/*"
+                  (change)="onReceiptPhoto(order, $event)"
+                />
+              </label>
+              <label>
+                2. Deadline date as shown on the receipt
+                <input
+                  type="date"
+                  [value]="order.deadline ?? ''"
+                  (change)="setDeadline(order, $any($event.target).value)"
+                />
+              </label>
+              <label>
+                Status
+                <select
+                  [value]="order.status"
+                  (change)="setStatus(order, $any($event.target).value)"
+                >
+                  @for (s of statuses; track s.id) {
+                    <option [value]="s.id">{{ s.label }}</option>
+                  }
+                </select>
+              </label>
+            </div>
+
+            @if (order.receiptPhoto) {
+              <img
+                class="staff-orders__photo"
+                [src]="order.receiptPhoto"
+                [alt]="'Receipt photo for order ' + order.id"
+              />
+              <p>{{ order.receiptPhotoName ?? 'Receipt photo' }}</p>
+            }
+
+            <div class="staff-orders__actions">
+              @if (order.receiptPhoto) {
+                <a class="btn-default" [href]="sendReceiptLink(order)" target="_blank" rel="noopener">
+                  3. Send receipt on WhatsApp
+                </a>
+                <button class="btn-outline" type="button" (click)="downloadReceipt(order)">
+                  Download receipt photo
+                </button>
+                @if (!order.receiptSentAt) {
+                  <button class="btn-outline" type="button" (click)="markReceiptSent(order)">
+                    Receipt sent
+                  </button>
+                } @else {
+                  <span>Receipt sent.</span>
+                }
+              } @else {
+                <span>Upload the receipt photo first, then the WhatsApp button appears here.</span>
+              }
+            </div>
+
+            @if (order.deadline) {
+              <div class="staff-orders__actions">
+                <a class="btn-outline" [href]="customerReminder(order)" target="_blank" rel="noopener">
+                  WhatsApp reminder to customer
+                </a>
+                <a class="btn-outline" [href]="teamReminder(order)" target="_blank" rel="noopener">
+                  WhatsApp reminder to team
+                </a>
+                @if (isDue(order)) {
+                  <button class="btn-outline" type="button" (click)="markReminderSent(order)">
+                    Reminder sent
+                  </button>
+                }
+              </div>
+              <p class="staff-orders__note">
+                WhatsApp opens with the message ready — tap Send in WhatsApp to deliver it. For
+                the receipt, attach the photo in WhatsApp before you tap Send.
+              </p>
+            }
+          </article>
+        }
+      </div>
+    }
+  </div>
+</section>
