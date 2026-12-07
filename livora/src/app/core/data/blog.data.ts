@@ -1,9 +1,9 @@
 import { BlogCategory, BlogPost, BlogTag } from '../models';
 
 /*
- * Blog content of the original Livora site: 4 of its 6 posts, extracted from the static mirror and kept verbatim
- * (titles, excerpts, dates and the placeholder article text). The originals share the same article text and carry
- * no author; each post nevertheless owns its body so they can diverge.
+ * Blog content: the 4 original Livora posts were replaced on 2026-12-07 with original Humble Home
+ * content matching their titles, at Sameer's instruction. All placeholder text was removed.
+ * No prices, lead times, project names, client names or reviews are invented in these posts.
  */
 
 export const BLOG_CATEGORIES: BlogCategory[] = [{ slug: 'uncategorized', name: 'Uncategorized' }];
@@ -121,7 +121,8 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'modern-interior-trends',
     title: 'Modern Interior Trends',
-    excerpt: 'A watch is far more than a simple tool for telling time […]',
+    excerpt:
+      'What is trending in Dubai homes now? Warm neutrals, natural stone, soft fabrics, and furniture made for your room — simple, timeless pieces from Humble Home.',
     image: 'assets/images/post-1-1024x576.jpg',
     date: '2026-06-22',
     categories: ['uncategorized'],
@@ -129,46 +130,43 @@ export const BLOG_POSTS: BlogPost[] = [
     body: [
       {
         type: 'paragraph',
-        text: 'A watch is far more than a simple tool for telling time — it represents craftsmanship, precision, and personal style. Whether it’s a luxury timepiece passed down through generations or a modern watch worn daily, each piece carries its own value and significance. Over time, however, even the finest watches can lose their accuracy and appearance if not properly maintained.',
+        text: 'Modern interior trends in Dubai are moving towards calm, warm and timeless homes — not loud or fussy rooms. The homes people love most now feel soft, natural and easy to live in, with furniture that fits the room properly.',
       },
       {
         type: 'paragraph',
-        text: 'Maintaining your watch is not just about preserving its look, but also about protecting the intricate mechanisms that keep it running smoothly. From delicate internal components to the exterior finish, every part requires attention to ensure long-term reliability. A well-maintained watch not only performs better but also retains its elegance and durability over the years.',
+        text: 'At Humble Home, we see the same trends in the pieces people ask for: bespoke furniture made to their measurements, made-to-measure curtains that soften a room, and marble and natural stone that add a timeless, elegant touch.',
+      },
+      { type: 'heading', text: 'Warm neutrals and natural materials' },
+      {
+        type: 'paragraph',
+        text: 'Warm whites, soft beige, light wood and natural stone are replacing cold grey. They work well in Dubai light, and they make a living room feel welcoming in the day and calm in the evening. A marble coffee table, a wooden dining table, or a soft fabric sofa in a warm neutral can carry the whole room.',
+      },
+      { type: 'heading', text: 'Soft shapes and comfortable seating' },
+      {
+        type: 'paragraph',
+        text: 'Curved sofas, rounded coffee tables and soft, deep seating are popular now, because people want their living room to feel comfortable, not formal. Choose a shape that suits how you sit every day, and a fabric that feels good to touch — velvet, boucle, or a practical woven fabric.',
+      },
+      { type: 'heading', text: 'Floor-to-ceiling curtains' },
+      {
+        type: 'paragraph',
+        text: 'In Dubai apartments and villas, floor-to-ceiling curtains make a room feel taller and softer. Light sheers give privacy in the day while keeping the view, and blackout curtains give darkness and rest at night. Made-to-measure curtains fit the window exactly, so they hang properly from the first day.',
       },
       {
         type: 'paragraph',
-        text: 'Caring for your furniture with regular cleaning and proper maintenance helps preserve its beauty, comfort, and durability. With premium-quality craftsmanship, Humble Home furniture is designed to elevate your home with timeless elegance and everyday functionality.',
+        text: 'A trend is only useful if it suits your home. Before you follow a trend, check the size of your room, the light in it, and how your family uses it. At Humble Home, we help you choose the design, materials, fabrics, finishes, colours and details that suit your space — then we make the piece for you, deliver it, and install it.',
         quote: true,
       },
       {
         type: 'paragraph',
-        text: 'A well-designed home creates a welcoming and relaxing atmosphere for family and guests. Whether you prefer modern minimalism or luxurious interiors, selecting the right furniture enhances both style and comfort. At Humble Home, we focus on delivering elegant furniture collections that perfectly blend aesthetics, quality, and functionality.',
-      },
-      { type: 'heading', text: 'Create living space' },
-      {
-        type: 'paragraph',
-        text: 'When choosing furniture, focus on quality materials, practical design, and comfort. Premium furniture not only enhances your interior but also creates a relaxing and stylish environment for everyday living.',
-      },
-      {
-        type: 'list',
-        items: [
-          'Choose durable furniture crafted with premium-quality materials.',
-          'Keep furniture clean and protected to maintain its elegant finish.',
-          'Select modern designs that match your home interior beautifully.',
-          'Use comfortable seating and functional storage for better living.',
-          'Add stylish décor elements to create a warm and inviting atmosphere.',
-        ],
-      },
-      {
-        type: 'paragraph',
-        text: 'At Humble Home, we believe every home deserves furniture that combines comfort, beauty, and modern craftsmanship. Our collections are designed to transform your spaces into elegant and functional living environments.',
+        text: 'Visit Humble Home at Dragon Mart 2, International City, Dubai — showrooms GD-01, GD-45 and GC-47 — or call +971 55 485 0711, or email enquiry@humblehomefurniture.com. Book a free visit and consultation. Prices are by quotation after a free consultation and measurement.',
       },
     ],
   },
   {
     slug: 'home-styling-tips',
     title: 'Home Styling Tips',
-    excerpt: 'A watch is far more than a simple tool for telling time […]',
+    excerpt:
+      'Simple home styling tips that work in Dubai homes: start with size, add light and softness, and choose pieces that fit your room and your daily life.',
     image: 'assets/images/post-2-1024x576.jpg',
     date: '2026-06-22',
     categories: ['uncategorized'],
@@ -176,46 +174,45 @@ export const BLOG_POSTS: BlogPost[] = [
     body: [
       {
         type: 'paragraph',
-        text: 'A watch is far more than a simple tool for telling time — it represents craftsmanship, precision, and personal style. Whether it’s a luxury timepiece passed down through generations or a modern watch worn daily, each piece carries its own value and significance. Over time, however, even the finest watches can lose their accuracy and appearance if not properly maintained.',
+        text: 'Good home styling does not need a lot of decoration. It starts with the right size, the right light, and a few pieces you love — then everything else falls into place.',
       },
+      { type: 'heading', text: 'Start with size, not decoration' },
       {
         type: 'paragraph',
-        text: 'Maintaining your watch is not just about preserving its look, but also about protecting the intricate mechanisms that keep it running smoothly. From delicate internal components to the exterior finish, every part requires attention to ensure long-term reliability. A well-maintained watch not only performs better but also retains its elegance and durability over the years.',
+        text: 'Measure your room before you buy anything. A sofa that is too big blocks the walkway, a dining table that is too small looks lost, and curtains that are too short make a window look unfinished. At Humble Home, our team visits your space, takes accurate measurements, and understands the requirements firsthand.',
       },
+      { type: 'heading', text: 'Add softness with curtains and fabric' },
       {
         type: 'paragraph',
-        text: 'Caring for your furniture with regular cleaning and proper maintenance helps preserve its beauty, comfort, and durability. With premium-quality craftsmanship, Humble Home furniture is designed to elevate your home with timeless elegance and everyday functionality.',
-        quote: true,
+        text: 'Curtains, cushions and a soft sofa change the whole feeling of a room. Light sheers soften strong Dubai daylight, blackout curtains help you sleep, and a fabric in a warm colour makes a room feel lived-in. Choose the fabric in your own light, against your own walls and floor.',
       },
-      {
-        type: 'paragraph',
-        text: 'A well-designed home creates a welcoming and relaxing atmosphere for family and guests. Whether you prefer modern minimalism or luxurious interiors, selecting the right furniture enhances both style and comfort. At Humble Home, we focus on delivering elegant furniture collections that perfectly blend aesthetics, quality, and functionality.',
-      },
-      { type: 'heading', text: 'Create living space' },
-      {
-        type: 'paragraph',
-        text: 'When choosing furniture, focus on quality materials, practical design, and comfort. Premium furniture not only enhances your interior but also creates a relaxing and stylish environment for everyday living.',
-      },
+      { type: 'heading', text: 'Keep it simple' },
       {
         type: 'list',
         items: [
-          'Choose durable furniture crafted with premium-quality materials.',
-          'Keep furniture clean and protected to maintain its elegant finish.',
-          'Select modern designs that match your home interior beautifully.',
-          'Use comfortable seating and functional storage for better living.',
-          'Add stylish décor elements to create a warm and inviting atmosphere.',
+          'Choose one main piece for the room — a sofa, a dining table, or a marble table — and build around it.',
+          'Keep colours calm and let one or two pieces add character.',
+          'Leave empty space. A room with space to walk and breathe looks bigger and calmer.',
+          'Add light: a floor lamp, a table lamp, or sheers that let daylight in.',
+          'Use comfortable seating and functional storage, so the room works every day, not only for guests.',
         ],
       },
       {
         type: 'paragraph',
-        text: 'At Humble Home, we believe every home deserves furniture that combines comfort, beauty, and modern craftsmanship. Our collections are designed to transform your spaces into elegant and functional living environments.',
+        text: 'Styling is personal. Your home should feel like yours — your space, your style. At Humble Home, we focus on delivering elegant furniture collections that blend beauty, quality and everyday function, made for your space.',
+        quote: true,
+      },
+      {
+        type: 'paragraph',
+        text: 'Visit Humble Home at Dragon Mart 2, International City, Dubai — showrooms GD-01, GD-45 and GC-47 — or call +971 55 485 0711, or email enquiry@humblehomefurniture.com. Book a free visit and consultation. Prices are by quotation after a free consultation and measurement.',
       },
     ],
   },
   {
     slug: 'furniture-care-guides',
     title: 'Furniture Care Guides',
-    excerpt: 'A watch is far more than a simple tool for telling time […]',
+    excerpt:
+      'How to care for your furniture in Dubai: simple daily care for wood, fabric, leather and marble, so your pieces stay beautiful for years.',
     image: 'assets/images/post-3-1024x576.jpg',
     date: '2026-06-22',
     categories: ['uncategorized'],
@@ -223,46 +220,44 @@ export const BLOG_POSTS: BlogPost[] = [
     body: [
       {
         type: 'paragraph',
-        text: 'A watch is far more than a simple tool for telling time — it represents craftsmanship, precision, and personal style. Whether it’s a luxury timepiece passed down through generations or a modern watch worn daily, each piece carries its own value and significance. Over time, however, even the finest watches can lose their accuracy and appearance if not properly maintained.',
+        text: 'Caring for your furniture with regular cleaning and proper care helps preserve its beauty, comfort and durability. In Dubai, strong sun, dust and air conditioning are the main things to look out for — a little regular care goes a long way.',
+      },
+      { type: 'heading', text: 'Wood furniture' },
+      {
+        type: 'paragraph',
+        text: 'Dust wood regularly with a soft, dry cloth. Wipe spills straight away, and keep wood away from direct, strong sun where you can. Use coasters under hot cups and plates, so heat and water do not mark the surface.',
+      },
+      { type: 'heading', text: 'Fabric sofas and chairs' },
+      {
+        type: 'paragraph',
+        text: 'Vacuum fabric gently and regularly to remove dust. Turn and plump cushions often, so they wear evenly. Blot spills straight away with a clean cloth — do not rub hard. Keep fabric out of strong, direct sun, which can fade colour over time.',
+      },
+      { type: 'heading', text: 'Leather' },
+      {
+        type: 'paragraph',
+        text: 'Dust leather with a soft, dry cloth and wipe it with a slightly damp cloth when needed. Keep leather away from strong sun and heat, and do not use harsh cleaners. A little regular care keeps leather soft and keeps its finish.',
+      },
+      { type: 'heading', text: 'Marble and natural stone' },
+      {
+        type: 'paragraph',
+        text: 'Wipe marble with a soft cloth and clean water, and dry it after. Wipe spills straight away, especially tea, coffee and juice, so they do not stain. Use coasters and mats under cups, plates and hot dishes, and do not use harsh or acidic cleaners on stone.',
       },
       {
         type: 'paragraph',
-        text: 'Maintaining your watch is not just about preserving its look, but also about protecting the intricate mechanisms that keep it running smoothly. From delicate internal components to the exterior finish, every part requires attention to ensure long-term reliability. A well-maintained watch not only performs better but also retains its elegance and durability over the years.',
-      },
-      {
-        type: 'paragraph',
-        text: 'Caring for your furniture with regular cleaning and proper maintenance helps preserve its beauty, comfort, and durability. With premium-quality craftsmanship, Humble Home furniture is designed to elevate your home with timeless elegance and everyday functionality.',
+        text: 'With premium-quality craftsmanship, Humble Home furniture is designed to elevate your home with timeless elegance and everyday functionality. Regular care protects that quality — and if you are unsure how to care for a piece, ask us when you visit.',
         quote: true,
       },
       {
         type: 'paragraph',
-        text: 'A well-designed home creates a welcoming and relaxing atmosphere for family and guests. Whether you prefer modern minimalism or luxurious interiors, selecting the right furniture enhances both style and comfort. At Humble Home, we focus on delivering elegant furniture collections that perfectly blend aesthetics, quality, and functionality.',
-      },
-      { type: 'heading', text: 'Create living space' },
-      {
-        type: 'paragraph',
-        text: 'When choosing furniture, focus on quality materials, practical design, and comfort. Premium furniture not only enhances your interior but also creates a relaxing and stylish environment for everyday living.',
-      },
-      {
-        type: 'list',
-        items: [
-          'Choose durable furniture crafted with premium-quality materials.',
-          'Keep furniture clean and protected to maintain its elegant finish.',
-          'Select modern designs that match your home interior beautifully.',
-          'Use comfortable seating and functional storage for better living.',
-          'Add stylish décor elements to create a warm and inviting atmosphere.',
-        ],
-      },
-      {
-        type: 'paragraph',
-        text: 'At Humble Home, we believe every home deserves furniture that combines comfort, beauty, and modern craftsmanship. Our collections are designed to transform your spaces into elegant and functional living environments.',
+        text: 'Visit Humble Home at Dragon Mart 2, International City, Dubai — showrooms GD-01, GD-45 and GC-47 — or call +971 55 485 0711, or email enquiry@humblehomefurniture.com.',
       },
     ],
   },
   {
     slug: 'space-saving-ideas',
     title: 'Space-Saving Ideas',
-    excerpt: 'A watch is far more than a simple tool for telling time […]',
+    excerpt:
+      'Space-saving ideas for Dubai apartments and villas: measure first, choose furniture that fits, and use light, storage and curtains to make a small room feel bigger.',
     image: 'assets/images/post-4-1024x576.jpg',
     date: '2026-06-22',
     categories: ['uncategorized'],
@@ -270,39 +265,37 @@ export const BLOG_POSTS: BlogPost[] = [
     body: [
       {
         type: 'paragraph',
-        text: 'A watch is far more than a simple tool for telling time — it represents craftsmanship, precision, and personal style. Whether it’s a luxury timepiece passed down through generations or a modern watch worn daily, each piece carries its own value and significance. Over time, however, even the finest watches can lose their accuracy and appearance if not properly maintained.',
+        text: 'A small room does not need small thinking — it needs the right size and the right plan. When furniture fits the room properly, a small apartment or a small bedroom can feel calm, open and easy to live in.',
+      },
+      { type: 'heading', text: 'Measure first, then choose' },
+      {
+        type: 'paragraph',
+        text: 'Measure the wall, the floor space, and the doorway before you choose anything. A custom piece made to your measurements uses every centimetre, instead of leaving dead space or blocking a walkway. At Humble Home, our team visits your space, takes accurate measurements, and understands the requirements firsthand.',
+      },
+      { type: 'heading', text: 'Choose pieces that do more than one job' },
+      {
+        type: 'list',
+        items: [
+          'Choose a sofa that fits the wall exactly, with storage underneath if you need it.',
+          'Choose a dining table that fits your family, not a bigger one that fills the room.',
+          'Use a storage cabinet or cupboard that fits floor to ceiling, so nothing is wasted.',
+          'Keep the floor clear — furniture with legs, or wall-mounted pieces, makes a room look bigger.',
+          'Use light colours and light sheers, so daylight reaches the whole room.',
+        ],
+      },
+      { type: 'heading', text: 'Use light and curtains well' },
+      {
+        type: 'paragraph',
+        text: 'Light sheers make a small room feel brighter and taller, while still giving privacy in the day. Made-to-measure curtains that hang from ceiling to floor make a window — and the whole room — feel bigger. Keep the window clear, and let the light in.',
       },
       {
         type: 'paragraph',
-        text: 'Maintaining your watch is not just about preserving its look, but also about protecting the intricate mechanisms that keep it running smoothly. From delicate internal components to the exterior finish, every part requires attention to ensure long-term reliability. A well-maintained watch not only performs better but also retains its elegance and durability over the years.',
-      },
-      {
-        type: 'paragraph',
-        text: 'Caring for your furniture with regular cleaning and proper maintenance helps preserve its beauty, comfort, and durability. With premium-quality craftsmanship, Humble Home furniture is designed to elevate your home with timeless elegance and everyday functionality.',
+        text: 'When choosing furniture, focus on quality materials, practical design, and comfort. Premium furniture not only enhances your interior but also creates a relaxing and stylish environment for everyday living.',
         quote: true,
       },
       {
         type: 'paragraph',
-        text: 'A well-designed home creates a welcoming and relaxing atmosphere for family and guests. Whether you prefer modern minimalism or luxurious interiors, selecting the right furniture enhances both style and comfort. At Humble Home, we focus on delivering elegant furniture collections that perfectly blend aesthetics, quality, and functionality.',
-      },
-      { type: 'heading', text: 'Create living space' },
-      {
-        type: 'paragraph',
-        text: 'When choosing furniture, focus on quality materials, practical design, and comfort. Premium furniture not only enhances your interior but also creates a relaxing and stylish environment for everyday living.',
-      },
-      {
-        type: 'list',
-        items: [
-          'Choose durable furniture crafted with premium-quality materials.',
-          'Keep furniture clean and protected to maintain its elegant finish.',
-          'Select modern designs that match your home interior beautifully.',
-          'Use comfortable seating and functional storage for better living.',
-          'Add stylish décor elements to create a warm and inviting atmosphere.',
-        ],
-      },
-      {
-        type: 'paragraph',
-        text: 'At Humble Home, we believe every home deserves furniture that combines comfort, beauty, and modern craftsmanship. Our collections are designed to transform your spaces into elegant and functional living environments.',
+        text: 'At Humble Home, we believe every home deserves furniture that combines comfort, beauty, and modern craftsmanship. Our collections are designed to transform your spaces into elegant and functional living environments. Visit us at Dragon Mart 2, International City, Dubai — showrooms GD-01, GD-45 and GC-47 — or call +971 55 485 0711, or email enquiry@humblehomefurniture.com. Prices are by quotation after a free consultation and measurement.',
       },
     ],
   },
