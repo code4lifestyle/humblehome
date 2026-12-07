@@ -25,7 +25,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: 'Custom Sofa in Dubai: How to Choose the Right Size, Fabric and Shape for Your Living Room',
     excerpt:
       'Choosing a custom sofa in Dubai? Measure your room, pick the right shape and fabric, and order in the right steps — free consultation and site measurement at Humble Home, Dragon Mart 2.',
-    image: 'assets/images/collection-furniture.jpg',
+    image: 'assets/images/custom-sofa-cream.jpg',
     date: '2026-12-07',
     categories: ['uncategorized'],
     tags: ['luxury', 'performance', 'quality'],
