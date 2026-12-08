@@ -22,21 +22,38 @@ export class LocationsComponent {
     { label: 'Our Locations' },
   ];
 
-  protected readonly shops: { name: string; address: string; image?: string; phone?: string; phoneHref?: string; mapsUrl?: string; }[] = [
+  protected readonly shops: {
+    name: string;
+    address: string;
+    image?: string;
+    phone?: string;
+    phoneHref?: string;
+    hours?: string;
+    mapsUrl?: string;
+  }[] = [
     {
       name: 'GD-01',
       address: 'Dragon Mart 2, International City, Dubai, United Arab Emirates',
       image: 'assets/images/shop-gd-01.jpg',
+      phone: '+971 55 485 0711',
+      phoneHref: 'tel:+971554850711',
+      hours: 'Open 7 days: Sun–Thu 10 AM–10 PM; Fri–Sat 10 AM–11 PM',
     },
     {
       name: 'GD-45',
       address: 'Dragon Mart 2, International City, Dubai, United Arab Emirates',
       image: 'assets/images/shop-gd-45.jpg',
+      phone: '+971 55 485 0711',
+      phoneHref: 'tel:+971554850711',
+      hours: 'Open 7 days: Sun–Thu 10 AM–10 PM; Fri–Sat 10 AM–11 PM',
     },
     {
       name: 'GC-47',
       address: 'Dragon Mart 2, International City, Dubai, United Arab Emirates',
       image: 'assets/images/shop-gc-47.jpg',
+      phone: '+971 55 485 0711',
+      phoneHref: 'tel:+971554850711',
+      hours: 'Open 7 days: Sun–Thu 10 AM–10 PM; Fri–Sat 10 AM–11 PM',
     },
   ];
 

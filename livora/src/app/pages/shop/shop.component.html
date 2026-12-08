@@ -164,5 +164,43 @@
         </div>
       </div>
     </section>
+
+    @if (categoryContent(); as content) {
+      <section class="category-content">
+        <div class="container">
+          @for (section of content.sections; track section.heading) {
+            <div class="category-content__section">
+              <h2>{{ section.heading }}</h2>
+              @for (paragraph of section.paragraphs; track $index) {
+                <p>{{ paragraph }}</p>
+              }
+            </div>
+          }
+
+          <div class="category-content__faq">
+            <h2>Frequently asked questions</h2>
+            @for (faq of content.faqs; track faq.question) {
+              <div class="category-content__qa">
+                <h3>{{ faq.question }}</h3>
+                <p>{{ faq.answer }}</p>
+              </div>
+            }
+          </div>
+
+          <div class="category-content__cta">
+            <p>{{ content.whatsappText }}</p>
+            <a
+              class="btn-default btn-plain"
+              [href]="content.whatsappHref"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Get a Quote on WhatsApp
+            </a>
+            <a class="btn-default" routerLink="/contact-us">Book a Free Visit</a>
+          </div>
+        </div>
+      </section>
+    }
   </main>
 }

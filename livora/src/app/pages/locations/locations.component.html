@@ -24,6 +24,9 @@
                 @if (shop.phone) {
                   <a class="locations__meta" [href]="shop.phoneHref">{{ shop.phone }}</a>
                 }
+                @if (shop.hours) {
+                  <span class="locations__meta">{{ shop.hours }}</span>
+                }
                 @if (shop.mapsUrl) {
                   <a
                     class="locations__meta"

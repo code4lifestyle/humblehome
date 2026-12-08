@@ -16,12 +16,10 @@ import { SITE_CONFIG } from '../../core/data/site.data';
 export class FooterComponent {
   protected readonly site = SITE_CONFIG;
   protected readonly footer = SITE_CONFIG.footer;
-  protected readonly social = [
-    ...SITE_CONFIG.social.filter((link) => link.name !== 'whatsapp'),
-    {
-      name: 'snapchat',
-      url: 'https://www.snapchat.com/',
-      icon: 'fa-brands fa-snapchat',
-    },
-  ];
+  /**
+   * Footer social links — the same set as the contact page (SITE_CONFIG.social).
+   * A generic snapchat.com link used to be appended here; it pointed at Snapchat's
+   * home page, not a Humble Home account, so it was removed (audit #7).
+   */
+  protected readonly social = [...SITE_CONFIG.social];
 }

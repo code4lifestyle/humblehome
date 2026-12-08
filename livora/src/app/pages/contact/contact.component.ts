@@ -94,8 +94,7 @@ export class ContactComponent {
     const allowed = new Set(
       [item?.images ?? [], item?.variations?.map((variation) => variation.image) ?? []].flat(),
     );
-    const image =
-      (requested && allowed.has(requested) ? requested : item?.images[0]) || '';
+    const image = (requested && allowed.has(requested) ? requested : item?.images[0]) || '';
     return {
       name: item?.name ?? slug,
       choice: this.choice()?.trim() ?? '',
@@ -128,7 +127,7 @@ export class ContactComponent {
     {
       icon: CONTACT_ICONS.home,
       title: 'Address:',
-      text: 'United Arab Emirates',
+      text: SITE_CONFIG.contact.address,
     },
     {
       icon: CONTACT_ICONS.phone,
