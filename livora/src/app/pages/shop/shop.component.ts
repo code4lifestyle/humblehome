@@ -5,6 +5,7 @@ import {
   DestroyRef,
   ElementRef,
   Injector,
+  OnDestroy,
   afterNextRender,
   computed,
   effect,
@@ -16,7 +17,9 @@ import {
 } from '@angular/core';
 import { Params, Router, RouterLink } from '@angular/router';
 import { ProductQuery } from '@core/models';
+import { CATEGORY_CONTENT, CategoryContent } from '@core/data/category-content.data';
 import { PageTitleService } from '@core/services/page-title.service';
+import { SeoService } from '@core/services/seo.service';
 import { ProductService } from '@core/services/product.service';
 import { categoryLink } from '@core/utils/category.utils';
 import {
@@ -77,7 +80,7 @@ const FOCUSABLE =
     '(document:keydown.escape)': 'onEscape()',
   },
 })
-export class ShopComponent {
+export class ShopComponent implements OnDestroy {
   // ------------------------------------------------------------------------------------------- route bindings
   /** `data.mode` of the route. */
   readonly mode = input<ShopMode>('shop');
@@ -96,6 +99,7 @@ export class ShopComponent {
   private readonly catalog = inject(ProductService);
   private readonly router = inject(Router);
   private readonly pageTitle = inject(PageTitleService);
+  private readonly seo = inject(SeoService);
   private readonly injector = inject(Injector);
   private readonly doc = inject(DOCUMENT);
   private readonly location = inject(Location);
@@ -215,12 +219,25 @@ export class ShopComponent {
   });
 
   // ---------------------------------------------------------------------------------------------- header
-  /** "Search results for “x”" wins over the category / brand name; `null` on the plain shop. */
+  /** Long-form content for the three collection pages (audit #3/#4), or `null` elsewhere. */
+  protected readonly categoryContent = computed<CategoryContent | null>(() => {
+    const slug = this.category()?.slug;
+    if (!slug) {
+      return null;
+    }
+    return (CATEGORY_CONTENT as Record<string, CategoryContent>)[slug] ?? null;
+  });
+
+  /**
+   * "Search results for “x”" wins over the category / brand name; the three
+   * collection pages use their keyword H1 (audit #4); `null` on the plain shop.
+   */
   private readonly heading = computed(() => {
     const search = this.params().search;
-    return search
-      ? `Search results for “${search}”`
-      : (this.category()?.name ?? this.brand()?.name ?? null);
+    if (search) {
+      return `Search results for “${search}”`;
+    }
+    return this.categoryContent()?.h1 ?? this.category()?.name ?? this.brand()?.name ?? null;
   });
 
   protected readonly title = computed(() => this.heading() ?? 'Premium Furniture');
@@ -240,28 +257,15 @@ export class ShopComponent {
 
   /** Intro copy for the three collection pages. Product photos stay in the grid below. */
   protected readonly categoryIntro = computed(() => {
-    switch (this.category()?.slug) {
-      case 'furniture':
-        return {
-          eyebrow: 'Bespoke Furniture',
-          title: 'Made for Your Space',
-          text: 'From statement pieces to practical storage, our furniture is designed around the way you live. We create custom furniture to your preferred dimensions, materials, colors, finishes, and style, giving you the freedom to create something truly yours.',
-        };
-      case 'curtains':
-        return {
-          eyebrow: 'Curtains',
-          title: 'Made to Measure. Made for Your Home.',
-          text: 'The right curtains can transform the atmosphere of an entire room. We offer custom-made curtains tailored to your windows, interior style, and lifestyle — from light and airy sheers to luxurious blackout and layered curtains.',
-        };
-      case 'marble':
-        return {
-          eyebrow: 'Marble & Natural Stone',
-          title: 'Naturally Unique',
-          text: 'No two pieces of natural stone are exactly alike. We offer carefully selected marble and natural stone for furniture, surfaces, and statement pieces — bringing natural character and timeless elegance into your home.',
-        };
-      default:
-        return null;
+    const content = this.categoryContent();
+    if (!content) {
+      return null;
     }
+    return {
+      eyebrow: content.eyebrow,
+      title: content.introTitle,
+      text: content.introText,
+    };
   });
 
   /**
@@ -408,6 +412,17 @@ export class ShopComponent {
   private readonly grid = viewChild<ElementRef<HTMLElement>>('grid');
 
   constructor() {
+    // FAQPage JSON-LD for the three collection pages (audit #3); cleared when
+    // the shop shows anything else, and on destroy (same pattern as /faqs).
+    effect(() => {
+      const content = this.categoryContent();
+      if (content) {
+        this.seo.setFaqJsonLd(content.faqs);
+      } else {
+        this.seo.clearJsonLd();
+      }
+    });
+
     // the router's title strategy resets the static "Shop" title on every navigation, so re-apply ours after each one.
     // SEO only: the visible page heading is untouched — this sets the document title / meta tags.
     // The long category intro text is NOT used as a meta description (it would be cut off mid-sentence).
@@ -448,6 +463,10 @@ export class ShopComponent {
       root.style.overflow = 'hidden';
       onCleanup(() => (root.style.overflow = previous));
     });
+  }
+
+  ngOnDestroy(): void {
+    this.seo.clearJsonLd();
   }
 
   protected openDrawer(): void {

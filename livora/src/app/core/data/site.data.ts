@@ -14,7 +14,7 @@ export const SITE_CONFIG: SiteConfig = {
     phone: '+971 55 485 0711',
     phoneHref: 'tel:+971554850711',
     email: 'enquiry@humblehomefurniture.com',
-    address: 'United Arab Emirates',
+    address: 'Dragon Mart 2, International City, Dubai, United Arab Emirates',
     hours: 'Open 7 days: Sun-Thu 10 AM-10 PM; Fri-Sat 10 AM-11 PM',
   },
 
@@ -86,7 +86,7 @@ export const SITE_CONFIG: SiteConfig = {
       { label: 'Terms & Conditions', link: ['/policy', 'terms-conditions'] },
     ],
     contactTitle: 'Contact Information',
-    contactEmail: 'humblehome2025@gmail.com',
+    contactEmail: 'enquiry@humblehomefurniture.com',
     callLabel: 'Call 24/7',
     newsletterPlaceholder: 'Enter Email Address*',
     newsletterButtonLabel: 'Subscribe',
