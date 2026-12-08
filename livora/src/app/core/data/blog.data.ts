@@ -16,10 +16,142 @@ export const BLOG_TAGS: BlogTag[] = [
 
 /**
  * Newest first, in the order of the original blog page. All posts are dated June 22, 2026, so BlogService keeps this
- * order for equal dates — except the first entry below, a new original Humble Home post dated 2026-12-07
- * ("Custom Sofa in Dubai"), written for Humble Home's own services. It is not part of the original Livora set.
+ * order for equal dates — except the first two entries below, new original Humble Home posts dated 2026-12-07
+ * ("Custom Sofa in Dubai") and 2026-12-08 ("Made-to-Measure Curtains in Dubai"), written for Humble Home's own
+ * services. They are not part of the original Livora set.
  */
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: 'made-to-measure-curtains-dubai',
+    title: 'Made-to-Measure Curtains in Dubai: How to Choose the Right Fabric, Style and Fit for Your Windows',
+    excerpt:
+      'Choosing made-to-measure curtains in Dubai? Learn how to pick the right fabric, style and fit for your windows — with free consultation and site measurement at Humble Home, Dragon Mart 2.',
+    image: 'assets/images/hh-1-02-600x600.jpg',
+    date: '2026-12-08',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      { type: 'heading', text: 'Why made-to-measure, not ready-made' },
+      {
+        type: 'paragraph',
+        text: 'Ready-made curtains come in fixed sizes. Made-to-measure curtains are cut and sewn for your exact windows — your width, your height, your ceiling.',
+      },
+      {
+        type: 'paragraph',
+        text: 'That matters in Dubai homes, where windows are often floor-to-ceiling, very wide, or in a bay or corner shape. A curtain that is a few centimetres too short looks wrong every day. Made-to-measure avoids that, because it starts from your measurements.',
+      },
+      { type: 'heading', text: '1. Measure first — width, drop, and the space around the window' },
+      {
+        type: 'paragraph',
+        text: 'Before you choose a fabric or a colour, measure:',
+      },
+      {
+        type: 'list',
+        items: [
+          'The width of the window, and how far the curtain should extend past it on each side.',
+          'The drop — from the top of the track or rod to the floor, or to the sill if the curtain stops there.',
+          'The ceiling height. Many Dubai villas and apartments have high ceilings, and a made-to-measure curtain can be made to the full height.',
+          'The space beside the window, so the curtain can open fully without covering the glass.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'At Humble Home, this is the site visit and measurement step. Our team visits your space, takes accurate measurements, and understands the requirements firsthand, before anything is made.',
+      },
+      { type: 'heading', text: '2. Choose the fabric for light, privacy, and daily life' },
+      {
+        type: 'paragraph',
+        text: 'The fabric decides how the room feels. Ask yourself:',
+      },
+      {
+        type: 'list',
+        items: [
+          'Do you want light or darkness? Sheers let soft daylight in and keep some privacy. Blackout curtains block the light for bedrooms and media rooms.',
+          'Is it for a bedroom, a living room, or a formal majlis? Bedrooms usually need blackout or a layered sheer and blackout pair. Living rooms often suit sheers, linen, or light drapes. A formal room suits a heavier fabric such as velvet.',
+          'How much sun does the window get? Strong afternoon sun needs a fabric and lining that can handle it.',
+          'Do you have children or pets? Choose a fabric that is easy to look after and stands up to daily use.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'Choose the fabric in your own light, against your own walls and floor, not only in a showroom. That is why Humble Home helps you choose the design, materials, fabrics, finishes, colours and details in the design and selection step.',
+      },
+      { type: 'heading', text: '3. Choose the style — how the curtain hangs' },
+      {
+        type: 'paragraph',
+        text: 'The heading style changes the whole look of the window:',
+      },
+      {
+        type: 'list',
+        items: [
+          'Pleated drapes: neat folds, a classic look, good for living rooms and bedrooms.',
+          'Ripple-fold / wave: smooth, even waves, a modern look, good for wide and open-plan windows.',
+          'Side panels with voile: a sheer layer for daylight with heavier panels at the sides for the evening.',
+          'Floor-to-ceiling sheers: light and airy, good for large windows and villa living rooms.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'Choose a style that moves easily on its track or rod, and suits how you open and close the curtains every day.',
+      },
+      { type: 'heading', text: '4. Check the lining, track, and finish — not only the fabric' },
+      {
+        type: 'paragraph',
+        text: 'A curtain that looks good on day one should still hang well after a year. Before you order, ask about the lining and light control, the track or rod and whether it is strong enough for the weight, how the curtain is finished, and who measures, makes, and installs it.',
+      },
+      {
+        type: 'paragraph',
+        text: 'A clear written quotation helps here. At Humble Home you receive a clear quotation based on your selected design and materials, and you approve it before production starts. Prices are by quotation only — they depend on your window size, fabric, lining, and style.',
+      },
+      { type: 'heading', text: '5. Order in the right steps' },
+      {
+        type: 'paragraph',
+        text: 'Our process at Humble Home is:',
+      },
+      {
+        type: 'list',
+        items: [
+          'Consultation — tell us what you have in mind: style, requirements, budget and space.',
+          'Site visit and measurement — we visit, measure, and understand the windows firsthand.',
+          'Design and selection — choose design, materials, fabrics, finishes, colours and details.',
+          'Quotation and approval — clear quotation, approved by you.',
+          'Production — your curtains are carefully prepared to your specifications.',
+          'Delivery and installation — we deliver and install them, ensuring they fit and finish beautifully.',
+          'Final handover — we make sure you are happy, and everything is completed.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'Do not skip the measurement and approval steps. They are what make made-to-measure curtains fit the first time.',
+      },
+      { type: 'heading', text: 'Visit Humble Home' },
+      {
+        type: 'paragraph',
+        text: 'Humble Home — custom furniture, curtains and marble in Dubai. Showrooms: GD-01, GD-45 and GC-47, Dragon Mart 2, International City, Dubai. Phone / WhatsApp: +971 55 485 0711. Email: enquiry@humblehomefurniture.com. Hours: Sunday to Thursday 10:00–22:00, Friday to Saturday 10:00–23:00. Book a free visit and consultation.',
+      },
+      { type: 'heading', text: 'Frequently asked questions' },
+      { type: 'heading', text: 'How much do made-to-measure curtains cost in Dubai?' },
+      {
+        type: 'paragraph',
+        text: 'Prices are by quotation only. The cost depends on your window size, the fabric, the lining, the heading style, and the track. Humble Home gives a clear written quotation after a free consultation and site measurement.',
+      },
+      { type: 'heading', text: 'What is the difference between sheer and blackout curtains?' },
+      {
+        type: 'paragraph',
+        text: 'Sheer curtains let soft daylight through while keeping some privacy. Blackout curtains block the light and are best for bedrooms, media rooms, and anyone who works night shifts.',
+      },
+      { type: 'heading', text: 'Can made-to-measure curtains fit floor-to-ceiling windows?' },
+      {
+        type: 'paragraph',
+        text: 'Yes. Made-to-measure curtains are cut to your exact window height, including full-height windows in Dubai villas and apartments with high ceilings.',
+      },
+      { type: 'heading', text: 'Does Humble Home measure, make, and install the curtains?' },
+      {
+        type: 'paragraph',
+        text: 'Yes. Humble Home visits your space to measure, makes the curtains to your specifications, then delivers and installs them, and completes a final handover.',
+      },
+    ],
+  },
   {
     slug: 'custom-sofa-dubai-choosing-size-fabric-shape',
     title: 'Custom Sofa in Dubai: How to Choose the Right Size, Fabric and Shape for Your Living Room',
