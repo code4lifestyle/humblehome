@@ -16,11 +16,104 @@ export const BLOG_TAGS: BlogTag[] = [
 
 /**
  * Newest first, in the order of the original blog page. All posts are dated June 22, 2026, so BlogService keeps this
- * order for equal dates — except the first two entries below, new original Humble Home posts dated 2026-12-07
- * ("Custom Sofa in Dubai") and 2026-12-08 ("Made-to-Measure Curtains in Dubai"), written for Humble Home's own
- * services. They are not part of the original Livora set.
+ * order for equal dates — except the first three entries below, new original Humble Home posts dated 2026-12-07
+ * ("Custom Sofa in Dubai"), 2026-12-08 ("Made-to-Measure Curtains in Dubai") and 2026-12-11
+ * ("Custom Furniture for Hotels in Dubai"), written for Humble Home's own services. They are not part of the
+ * original Livora set.
  */
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: 'custom-hotel-furniture-dubai',
+    title: 'Custom Furniture for Hotels in Dubai: What Procurement Teams Should Ask Before They Order',
+    excerpt:
+      'Custom furniture for hotels in Dubai — sofas, beds, dining sets, curtains and marble, made to your drawings and finish schedule. Consultation, site visit, quotation and installation by Humble Home.',
+    image: 'assets/images/hero-bg-image.jpg',
+    date: '2026-12-11',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'A hotel is not a home. The same sofa, the same bed, the same curtain has to repeat room after room and still look new after years of daily use. That is why hotels in Dubai order custom furniture instead of buying ready-made pieces.',
+      },
+      { type: 'heading', text: 'What is in a hotel furniture package?' },
+      {
+        type: 'paragraph',
+        text: 'A hotel furniture package — often called an FF&E schedule — is the room-by-room list of everything the hotel needs: guest-room furniture, lobby and lounge seating, restaurant tables and chairs, curtains and marble pieces, with quantities, sizes, materials and finishes for each item.',
+      },
+      {
+        type: 'list',
+        items: [
+          'Guest rooms: custom beds and headboards, bedside tables, dining tables and chairs, sofas and lounge chairs.',
+          "Lobby and lounge: custom sofas, armchairs, coffee tables and console pieces made to the lobby's size and style.",
+          'Restaurants: dining tables, dining chairs and banquette seating built for daily commercial use.',
+          'Curtains for every window: made-to-measure curtains cut to each window, in the same fabric room after room — sheer, blackout or a double layer, as the room needs.',
+          'Marble pieces: marble dining tables, coffee tables and vanity tops, chosen from the actual slab so the stone matches across rooms.',
+        ],
+      },
+      { type: 'heading', text: 'How to order custom hotel furniture — step by step' },
+      {
+        type: 'list',
+        items: [
+          'Consultation — tell us about the project: the hotel type, the number of rooms, the room types and the style you want. Bring your drawings, your FF&E schedule or reference pictures if you have them.',
+          'Site visit and measurement — we visit the site and measure the rooms, so the furniture is made to the real space, not to a plan alone.',
+          'Design and selection — furniture, curtains and marble are designed around the measured rooms. You choose the fabric, timber finish and marble from real samples, not from a catalogue picture.',
+          'Quotation and approval — you receive a quotation for approval before production starts. Prices are by quotation only, because every hotel project is different in size, material and finish.',
+          'Production — the furniture is made to the approved sizes, fabrics and finishes, with the same finish schedule repeated across every room, so the first room and the hundredth room match.',
+          'Delivery and installation — delivery and installation are staged around the hotel’s fit-out and handover plan, room by room, so furniture arrives when the room is ready for it.',
+          'Final handover — the finished rooms are checked with you before handover, so any snag is fixed before the hotel opens.',
+        ],
+      },
+      { type: 'heading', text: 'What to ask before you order' },
+      {
+        type: 'list',
+        items: [
+          'Can you work from our drawings and FF&E schedule? A custom maker should build to your approved drawings and finish schedule, not ask you to pick from a catalogue.',
+          'Can we approve a sample room first? One finished room — a mock-up room — approved before the full production run settles the finishes, sizes and details while changes are still easy.',
+          'Are samples approved before production? Fabric, timber and marble samples should be signed off first, so there are no surprises at delivery.',
+          'What is included in the quotation? Ask what the price covers — fabric, lining, curtain track and fitting, marble cutouts and edges, delivery and installation — and what aftercare covers.',
+          'Can delivery be staged to our opening date? Hotel opening dates do not move. Delivery should be planned backwards from handover, in stages, not all at once.',
+          'Can you repeat the same finish months later? A damaged curtain or a scratched table should be replaceable to match. Ask whether the same fabric and finish can be re-ordered later.',
+        ],
+      },
+      { type: 'heading', text: 'Why one supplier for furniture, curtains and marble' },
+      {
+        type: 'paragraph',
+        text: 'When furniture, curtains and marble come from one supplier, one finish schedule runs through the whole hotel. The fabric in the guest room matches the curtain in the same room, and the marble on the vanity matches the marble on the coffee table. One team is responsible from the first drawing to the final handover, so nothing falls between two suppliers.',
+      },
+      { type: 'heading', text: 'Visit Humble Home' },
+      {
+        type: 'paragraph',
+        text: 'Humble Home showrooms are at GD-01, GD-45 and GC-47, Dragon Mart 2, International City, Dubai. Call +971 55 485 0711 or email enquiry@humblehomefurniture.com to book a consultation for your hotel or development project. Open Sunday to Thursday 10:00–22:00, Friday and Saturday 10:00–23:00.',
+      },
+      { type: 'heading', text: 'Frequently asked questions' },
+      { type: 'heading', text: 'What is hotel FF&E?' },
+      {
+        type: 'paragraph',
+        text: 'FF&E means furniture, fixtures and equipment — the room-by-room schedule of everything a hotel needs to open: beds, sofas, tables, chairs, curtains and marble pieces, listed with quantities, sizes, materials and finishes.',
+      },
+      { type: 'heading', text: 'Does Humble Home make custom furniture for hotels in Dubai?' },
+      {
+        type: 'paragraph',
+        text: 'Yes. Humble Home makes custom furniture, made-to-measure curtains and marble in Dubai for hotels, serviced apartments and developers, built to the project’s own drawings, sizes, fabrics and finishes.',
+      },
+      { type: 'heading', text: 'How does ordering custom hotel furniture work?' },
+      {
+        type: 'paragraph',
+        text: 'Consultation, site visit and measurement, design and selection, quotation and approval, production, delivery and installation, then final handover. Samples are approved before production, and delivery is staged around the hotel’s handover plan.',
+      },
+      { type: 'heading', text: 'How much does custom hotel furniture cost in Dubai?' },
+      {
+        type: 'paragraph',
+        text: 'Prices are by quotation only. Every hotel project is different in size, material and finish, so contact Humble Home on +971 55 485 0711 or enquiry@humblehomefurniture.com for a quotation for your project.',
+      },
+      { type: 'heading', text: 'Where is Humble Home in Dubai?' },
+      {
+        type: 'paragraph',
+        text: 'Showrooms at GD-01, GD-45 and GC-47, Dragon Mart 2, International City, Dubai. Open Sunday to Thursday 10:00–22:00 and Friday to Saturday 10:00–23:00.',
+      },
+    ],
+  },
   {
     slug: 'made-to-measure-curtains-dubai',
     title: 'Made-to-Measure Curtains in Dubai: How to Choose the Right Fabric, Style and Fit for Your Windows',
