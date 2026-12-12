@@ -16,12 +16,173 @@ export const BLOG_TAGS: BlogTag[] = [
 
 /**
  * Newest first, in the order of the original blog page. All posts are dated June 22, 2026, so BlogService keeps this
- * order for equal dates — except the first three entries below, new original Humble Home posts dated 2026-12-07
- * ("Custom Sofa in Dubai"), 2026-12-08 ("Made-to-Measure Curtains in Dubai") and 2026-12-11
- * ("Custom Furniture for Hotels in Dubai"), written for Humble Home's own services. They are not part of the
+ * order for equal dates — except the first four entries below, new original Humble Home posts dated 2026-12-07
+ * ("Custom Sofa in Dubai"), 2026-12-08 ("Made-to-Measure Curtains in Dubai"), 2026-12-11
+ * ("Custom Furniture for Hotels in Dubai") and 2026-12-12 ("Custom Marble Furniture in Dubai"),
+ * written for Humble Home's own services. They are not part of the
  * original Livora set.
  */
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: 'custom-marble-furniture-dubai',
+    title: 'Custom Marble Furniture in Dubai: Dining Tables, Coffee Tables and Vanities Made to Measure',
+    excerpt:
+      'Custom marble furniture in Dubai, made to measure: marble dining tables, coffee tables, console tables and vanities. See how Humble Home designs, measures and installs natural stone for villas and hotels.',
+    image: 'assets/images/product-image-27-600x600.jpg',
+    date: '2026-12-12',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Marble is the one material that makes a room feel finished. A marble dining table becomes the centre of the room. A marble coffee table lifts a simple sofa. A marble vanity turns a bathroom into something calm and solid. But marble only works when it fits the room — the right size, the right stone, the right edge — and that is why so many buyers in Dubai choose custom marble furniture instead of a ready-made piece.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Humble Home makes custom marble furniture in Dubai: dining tables, coffee tables, console tables, side tables, kitchen islands and vanities, made to the measurements of your home.',
+      },
+      { type: 'heading', text: 'Why choose custom marble furniture instead of ready-made?' },
+      {
+        type: 'paragraph',
+        text: 'A ready-made marble table comes in fixed sizes. If your dining room is a little wider than normal, or your living room needs a low, long coffee table instead of a square one, the ready-made piece will always be a compromise. Custom marble furniture is built the other way round: the room is measured first, then the piece is made to fit it.',
+      },
+      {
+        type: 'paragraph',
+        text: 'That matters most in Dubai villas and apartments, where rooms are rarely standard. A dining table that seats eight needs a different length from one that seats six. A coffee table has to leave enough space to walk around the sofa. A console table has to fit the exact wall it stands against. When the piece is made to measure, none of that is left to chance.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Custom also means you choose the stone itself. No two pieces of natural marble are exactly alike — the veining in one slab is never the same as in the next. Seeing the stone before it is cut is part of the process, and it is the only way to be sure the finished piece looks the way you imagined it.',
+      },
+      { type: 'heading', text: 'What marble furniture can Humble Home make?' },
+      {
+        type: 'paragraph',
+        text: 'Humble Home’s marble range covers the pieces buyers ask for most:',
+      },
+      {
+        type: 'list',
+        items: [
+          'Marble dining tables — round, rectangular or square, made to seat your family and your guests, with a base in timber or metal to suit the room.',
+          'Marble coffee tables — the centrepiece of the living room, sized to the sofa it sits with.',
+          'Marble console tables — slim pieces for hallways and entrance walls.',
+          'Marble side tables — small tables beside a sofa or bed.',
+          'Marble kitchen islands — a working surface and a statement piece in one.',
+          'Marble vanities and bathroom tops — cut to the bathroom, with space for basins and storage below.',
+          'Marble sideboards — storage with a stone top, for dining rooms and living rooms.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'Each piece is made to order, so the size, the stone and the finish are agreed with you before production starts.',
+      },
+      { type: 'heading', text: 'How to choose the right marble for your home' },
+      {
+        type: 'paragraph',
+        text: 'Buyers usually ask three questions about marble. Here is how to think about each one.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Which stone? White marbles with grey veining, such as Calacatta and Carrara, suit bright, classic rooms. Warmer stones, such as travertine and Emperador, suit rooms with timber and warm light. Dark marble makes a strong statement in a large room. There is no single best stone — the right one is the one that matches your room, your furniture and your light.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Polished or honed? A polished finish is smooth and shiny, and it shows the veining at its best. A honed finish is soft and matte, and it hides small marks better. For a dining table that is used every day, many buyers prefer honed; for a console or a feature piece, polished shows the stone off.',
+      },
+      {
+        type: 'paragraph',
+        text: 'What edge? The edge of the table is the detail you touch every day. A straight edge is clean and modern. A bullnose edge is rounded and soft. A bevelled edge catches the light. Your designer will show you the options and help you choose the one that fits the room.',
+      },
+      {
+        type: 'paragraph',
+        text: 'The most important step is to see the actual slab before it is cut — especially where two pieces need to match, such as a pair of vanities or a dining table with a matching console. Ask to see the stone, not just a catalogue photo.',
+      },
+      { type: 'heading', text: 'How to look after marble in Dubai' },
+      {
+        type: 'paragraph',
+        text: 'Marble is a natural stone, and it needs a little care. A few simple habits keep it looking good for years:',
+      },
+      {
+        type: 'list',
+        items: [
+          'Wipe up spills straight away, especially citrus juice, wine and coffee.',
+          'Use coasters under glasses and mats under hot dishes.',
+          'Clean with a soft cloth and a mild, pH-neutral cleaner — never use vinegar or harsh chemicals.',
+          'Have the surface sealed, and ask how often the sealer should be renewed. Sealing protects the stone from stains and from Dubai’s humidity.',
+          'Lift, never drag, heavy objects across a marble top.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'With that care, a marble table only gets better with age. It is a piece you keep, not a piece you replace.',
+      },
+      { type: 'heading', text: 'How ordering custom marble furniture works at Humble Home' },
+      {
+        type: 'paragraph',
+        text: 'Ordering a custom marble piece follows the same clear steps as all Humble Home work:',
+      },
+      {
+        type: 'list',
+        items: [
+          'Consultation — tell us what you need: the room, the piece, and how you will use it.',
+          'Site visit and measurement — we visit your home and measure the room, so the piece is made to fit.',
+          'Design and selection — you choose the stone, the size, the edge and the base, and see the design before anything is cut.',
+          'Quotation and approval — you receive a quotation for the piece as specified, and production starts only after you approve it.',
+          'Production — the stone is cut, finished and fitted to its base.',
+          'Delivery and installation — the finished piece is delivered and installed in your home.',
+          'Final handover — we check the piece with you in place, and explain how to care for it.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'Prices are by quotation only, because every piece is different — the stone, the size and the base all change the price. There is no fixed price list, and no discount is offered on custom work.',
+      },
+      { type: 'heading', text: 'Marble for villas, developers and hotels' },
+      {
+        type: 'paragraph',
+        text: 'Marble works best when it is planned as part of a whole project. For a villa, the same stone can run through the dining table, the coffee tables and the bathroom vanities, so the home reads as one design. For developers and hotels, the same stone and finish can repeat across rooms and units, with spares held so a damaged piece can be replaced to match.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Humble Home supplies marble furniture for whole villas, whole buildings and hotels in Dubai, alongside bespoke furniture and made-to-measure curtains — one supplier, one finish schedule, one delivery sequence.',
+      },
+      { type: 'heading', text: 'Visit Humble Home' },
+      {
+        type: 'paragraph',
+        text: 'See marble furniture in person at Humble Home’s showrooms in Dubai: GD-01, GD-45 and GC-47, and Dragon Mart 2, International City. Opening hours are Sunday to Thursday 10:00–22:00 and Friday to Saturday 10:00–23:00. To start a custom marble piece, call or WhatsApp +971 55 485 0711, or email enquiry@humblehomefurniture.com. A consultation is free, and a site visit can be booked to measure your room.',
+      },
+      { type: 'heading', text: 'Frequently asked questions' },
+      { type: 'heading', text: 'What is custom marble furniture?' },
+      {
+        type: 'paragraph',
+        text: 'Custom marble furniture is made to order for your room: you choose the stone, the size, the edge and the base, and the piece is cut and finished to your measurements, instead of bought in a fixed size from a shop.',
+      },
+      { type: 'heading', text: 'How much does a custom marble dining table cost in Dubai?' },
+      {
+        type: 'paragraph',
+        text: 'The price depends on the stone, the size, the thickness and the base, so Humble Home gives a price by quotation only. Send your measurements, or book a free site visit, and you will receive a quotation for the piece as specified.',
+      },
+      { type: 'heading', text: 'Is real marble better than marble-effect porcelain?' },
+      {
+        type: 'paragraph',
+        text: 'Real marble is natural stone, so no two pieces are alike — the veining is unique to your piece. Marble-effect porcelain and sintered stone copy the look of marble but are man-made materials. Ask the supplier to tell you exactly what the piece is made from before you order.',
+      },
+      { type: 'heading', text: 'How do I look after a marble table?' },
+      {
+        type: 'paragraph',
+        text: 'Wipe up spills straight away, use coasters and mats, clean with a soft cloth and a mild pH-neutral cleaner, and keep the surface sealed. Never use vinegar or harsh chemicals on marble.',
+      },
+      { type: 'heading', text: 'Can Humble Home make a marble table to fit my dining room?' },
+      {
+        type: 'paragraph',
+        text: 'Yes. Humble Home measures your room first, then makes the table to your size — round, rectangular or square — to seat the number of people you need, with the stone, edge and base you choose.',
+      },
+      { type: 'heading', text: 'Does Humble Home deliver and install marble furniture?' },
+      {
+        type: 'paragraph',
+        text: 'Yes. Delivery and installation are part of the service, and the finished piece is checked with you at handover.',
+      },
+    ],
+  },
   {
     slug: 'custom-hotel-furniture-dubai',
     title: 'Custom Furniture for Hotels in Dubai: What Procurement Teams Should Ask Before They Order',
