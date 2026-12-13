@@ -16,13 +16,153 @@ export const BLOG_TAGS: BlogTag[] = [
 
 /**
  * Newest first, in the order of the original blog page. All posts are dated June 22, 2026, so BlogService keeps this
- * order for equal dates — except the first four entries below, new original Humble Home posts dated 2026-12-07
+ * order for equal dates — except the first five entries below, new original Humble Home posts dated 2026-12-07
  * ("Custom Sofa in Dubai"), 2026-12-08 ("Made-to-Measure Curtains in Dubai"), 2026-12-11
- * ("Custom Furniture for Hotels in Dubai") and 2026-12-12 ("Custom Marble Furniture in Dubai"),
- * written for Humble Home's own services. They are not part of the
+ * ("Custom Furniture for Hotels in Dubai"), 2026-12-12 ("Custom Marble Furniture in Dubai") and 2026-12-13
+ * ("Custom Dining Tables in Dubai"), written for Humble Home's own services. They are not part of the
  * original Livora set.
  */
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: 'custom-dining-tables-dubai',
+    title: 'Custom Dining Tables in Dubai: How to Choose the Right Size, Shape and Top for Your Dining Room',
+    excerpt:
+      'A custom dining table in Dubai, made to measure: choose the right size for your guests, the right shape for your room, and a marble or timber top that lasts. Free consultation and site measurement at Humble Home, Dragon Mart 2.',
+    image: 'assets/images/hh-2-08-600x600.jpg',
+    date: '2026-12-13',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'The dining table is the piece a family gathers around every day — meals, homework, and the long Friday gatherings that define hosting in Dubai. It is also the hardest piece to buy ready-made: a standard table comes in a fixed size, and Dubai dining rooms are rarely standard.',
+      },
+      {
+        type: 'paragraph',
+        text: 'That is why so many buyers choose a custom dining table instead — built to your room and your guest list, not the nearest size on a showroom floor.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Humble Home makes custom dining tables in Dubai, in marble and timber, made to the measurements of your dining room.',
+      },
+      { type: 'heading', text: 'What size dining table do you need?' },
+      {
+        type: 'paragraph',
+        text: 'Size follows from two numbers: how many people you seat on a normal day, and how many at your biggest gathering.',
+      },
+      {
+        type: 'paragraph',
+        text: 'A simple rule buyers use is 60 cm of table edge per person, so elbows do not clash and every guest has a real place. From there, the common sizes are:',
+      },
+      {
+        type: 'list',
+        items: [
+          'Seats 6: about 180–200 cm long',
+          'Seats 8: about 220–240 cm long',
+          'Seats 10: about 280–300 cm long',
+          'Seats 12: about 320–340 cm long',
+          'A width of 100–120 cm suits most rooms: wide enough for serving dishes, narrow enough for conversation.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'Then check the room around the table. Leave at least 90 cm of clear space behind every chair, so a guest can pull the chair back, stand up, and someone can pass behind them. Measure the room, take 90 cm off each side, and what is left is the largest table the room will take.',
+      },
+      { type: 'heading', text: 'Which shape: rectangular, round or oval?' },
+      {
+        type: 'paragraph',
+        text: 'Rectangular tables are the most versatile. They suit long dining rooms, seat the most people for their length, and work well for formal dining. Most Dubai villas with a separate dining room choose rectangular.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Round tables suit square rooms and conversation — everyone can see everyone. A round table seats 6 at about 150 cm across, and 8 at about 180 cm. Oval tables sit between the two: the soft shape of a round table with the seating capacity of a rectangular one.',
+      },
+      {
+        type: 'paragraph',
+        text: 'The shape should follow the room. A long, narrow room wants a rectangular table. A square room wants a round or oval one.',
+      },
+      { type: 'heading', text: 'Marble or timber: which top is right for you?' },
+      {
+        type: 'paragraph',
+        text: 'Marble is the statement choice. No two pieces of natural marble are alike — the veining in your slab is yours alone. White marble with grey veining, such as Calacatta and Carrara, suits bright, classic rooms. Warmer stones suit rooms with timber and warm light. Marble needs a little care: wipe up spills straight away, use coasters and mats, and keep the surface sealed. Ask to see the actual slab before it is cut.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Timber is the warm, forgiving choice. A solid timber top can be sanded and refinished over the years, so it ages well in a home that is used hard.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Choose the base with the chairs in mind, so chair arms slide under the table.',
+      },
+      { type: 'heading', text: 'The chairs matter as much as the table' },
+      {
+        type: 'paragraph',
+        text: 'A dining table is only comfortable if the chairs fit it: seat height about 45–47 cm for a standard 75 cm table, and seat depth about 42–45 cm.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Chairs can be upholstered in fabric or leather to match the room, or built in timber to match the table. Ordering the table and chairs together means the heights, the finish and the fabric are agreed once, and everything arrives as one set.',
+      },
+      { type: 'heading', text: 'How ordering a custom dining table works at Humble Home' },
+      {
+        type: 'list',
+        items: [
+          'Consultation — tell us what you need: the room, how many people you seat, and how you use the table.',
+          'Site visit and measurement — we visit your home and measure the dining room, so the table is made to fit.',
+          'Design and selection — you choose the shape, the size, the top material, the edge and the base, and see the design before anything is made.',
+          'Quotation and approval — you receive a quotation for the table as specified, and production starts only after you approve it.',
+          'Production — the table is made to your measurements and finish.',
+          'Delivery and installation — the finished table is delivered and installed in your home.',
+          'Final handover — we check the table with you in place, and explain how to care for it.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'Prices are by quotation only, because every table is different. There is no fixed price list, and no discount is offered on custom work.',
+      },
+      { type: 'heading', text: 'Dining tables for villas, developers and hotels' },
+      {
+        type: 'paragraph',
+        text: 'A dining table works best when it is planned as part of a whole project. For a villa, the same stone or timber can run through the dining table, the coffee tables and the bathroom vanities, so the home reads as one design. For developers and hotels, the same table and chair specification can repeat across units and dining rooms.',
+      },
+      { type: 'heading', text: 'Visit Humble Home' },
+      {
+        type: 'paragraph',
+        text: 'See dining tables in person at Humble Home’s showrooms: GD-01, GD-45, GC-47 and Dragon Mart 2, International City. Open Sunday to Thursday 10:00–22:00, Friday to Saturday 10:00–23:00. To start a custom dining table, call or WhatsApp +971 55 485 0711, or email enquiry@humblehomefurniture.com. A consultation is free, and a site visit can be booked to measure your dining room.',
+      },
+      { type: 'heading', text: 'Frequently asked questions' },
+      { type: 'heading', text: 'What size dining table do I need for 8 people?' },
+      {
+        type: 'paragraph',
+        text: 'Allow about 60 cm of table edge per person. A table for 8 is usually about 220–240 cm long and 100–110 cm wide. Leave at least 90 cm of clear space behind every chair so guests can pull back and stand.',
+      },
+      { type: 'heading', text: 'What is the best shape for a dining table?' },
+      {
+        type: 'paragraph',
+        text: 'Rectangular tables suit long dining rooms and seat the most people. Round tables suit square rooms and conversation — 6 people at about 150 cm across, 8 at about 180 cm. Oval tables sit between the two.',
+      },
+      { type: 'heading', text: 'Is a marble dining table practical for everyday use?' },
+      {
+        type: 'paragraph',
+        text: 'Yes, with a little care: wipe up spills straight away, use coasters and mats, clean with a soft cloth and a mild pH-neutral cleaner, and keep the surface sealed. Ask to see the actual slab before it is cut.',
+      },
+      { type: 'heading', text: 'How much does a custom dining table cost in Dubai?' },
+      {
+        type: 'paragraph',
+        text: 'The price depends on the size, the top material (marble or timber), the base and the finish, so Humble Home gives a price by quotation only. Send your room measurements, or book a free site visit, and you will receive a quotation for the table as specified.',
+      },
+      { type: 'heading', text: 'Can Humble Home make a dining table to fit my dining room?' },
+      {
+        type: 'paragraph',
+        text: 'Yes. Humble Home measures your room first, then makes the table to your size — rectangular, round or oval — to seat the number of people you need, with the top, edge and base you choose.',
+      },
+      { type: 'heading', text: 'Does Humble Home deliver and install dining tables?' },
+      {
+        type: 'paragraph',
+        text: 'Yes. Delivery and installation are part of the service, and the finished table is checked with you at handover.',
+      },
+    ],
+  },
   {
     slug: 'custom-marble-furniture-dubai',
     title: 'Custom Marble Furniture in Dubai: Dining Tables, Coffee Tables and Vanities Made to Measure',
