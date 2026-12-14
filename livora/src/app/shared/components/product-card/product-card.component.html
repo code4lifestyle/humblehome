@@ -65,7 +65,7 @@
     </h3>
 
     @if (product().price) {
-      <p class="price">From {{ product().price | currency: 'AED' : 'symbol' : '1.0-0' }}</p>
+      <p class="price">From AED {{ product().price | number: '1.0-0' }}</p>
     }
 
     @if (layout() === 'list') {

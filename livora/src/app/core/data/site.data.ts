@@ -74,6 +74,7 @@ export const SITE_CONFIG: SiteConfig = {
       { label: 'Curtains', link: '/curtains' },
       { label: 'Marble', link: '/marble' },
       { label: 'Our Locations', link: '/our-locations' },
+      { label: 'Blog', link: '/blog' },
       { label: 'Contact Us', link: '/contact-us' },
     ],
     customerServicesTitle: 'Customer Services',

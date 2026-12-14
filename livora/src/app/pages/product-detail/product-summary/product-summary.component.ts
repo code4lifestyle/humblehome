@@ -9,7 +9,7 @@ import {
   signal,
   viewChild,
 } from '@angular/core';
-import { CurrencyPipe } from '@angular/common';
+import { DecimalPipe } from '@angular/common';
 import { RouterLink } from '@angular/router';
 import { Product, ProductAttribute, ProductVariation } from '@core/models';
 import { ProductService } from '@core/services/product.service';
@@ -28,7 +28,7 @@ import { needsDarkCheck } from '../product-detail.utils';
  */
 @Component({
   selector: 'app-product-summary',
-  imports: [RouterLink, CurrencyPipe],
+  imports: [RouterLink, DecimalPipe],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './product-summary.component.html',
   styleUrl: './product-summary.component.scss',

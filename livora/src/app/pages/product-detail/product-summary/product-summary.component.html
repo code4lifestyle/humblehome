@@ -84,7 +84,7 @@
 
       @if (product().price) {
         <p class="price">
-          From {{ product().price | currency: 'AED' : 'symbol' : '1.0-0' }}
+          From AED {{ product().price | number: '1.0-0' }}
           <span class="price-note">Made to measure — final price confirmed by size, fabric and finish.</span>
         </p>
       }
