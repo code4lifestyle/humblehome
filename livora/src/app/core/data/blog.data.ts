@@ -759,7 +759,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: 'heading', text: 'Does Humble Home deliver and install a custom sofa?' },
       {
         type: 'paragraph',
-        text: 'Yes. Humble Home delivers and installs your pieces, ensuring they fit and finish beautifully, then completes a final handover. Visit us at Dragon Mart 2, International City, Dubai — showrooms GD-01, GD-45 and GC-47 — or call +971 55 485 0711, or email enquiry@humblehomefurniture.com. Prices are by quotation after a free consultation and measurement.',
+        text: 'Yes. Humble Home delivers and installs your pieces, ensuring they fit and finish beautifully, then completes a final handover. Visit us at Dragon Mart 2, International City, Dubai — showrooms GD-01, GD-45 and GC-47 — or call +971 55 485 0711, or email enquiry@humblehomefurniture.com. Starting prices are shown with each product; the final price is confirmed by quotation after a free consultation and measurement.',
       },
     ],
   },
@@ -803,7 +803,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        text: 'Visit Humble Home at Dragon Mart 2, International City, Dubai — showrooms GD-01, GD-45 and GC-47 — or call +971 55 485 0711, or email enquiry@humblehomefurniture.com. Book a free visit and consultation. Prices are by quotation after a free consultation and measurement.',
+        text: 'Visit Humble Home at Dragon Mart 2, International City, Dubai — showrooms GD-01, GD-45 and GC-47 — or call +971 55 485 0711, or email enquiry@humblehomefurniture.com. Book a free visit and consultation. Starting prices are shown with each product; the final price is confirmed by quotation after a free consultation and measurement.',
       },
     ],
   },
@@ -849,7 +849,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        text: 'Visit Humble Home at Dragon Mart 2, International City, Dubai — showrooms GD-01, GD-45 and GC-47 — or call +971 55 485 0711, or email enquiry@humblehomefurniture.com. Book a free visit and consultation. Prices are by quotation after a free consultation and measurement.',
+        text: 'Visit Humble Home at Dragon Mart 2, International City, Dubai — showrooms GD-01, GD-45 and GC-47 — or call +971 55 485 0711, or email enquiry@humblehomefurniture.com. Book a free visit and consultation. Starting prices are shown with each product; the final price is confirmed by quotation after a free consultation and measurement.',
       },
     ],
   },
@@ -940,7 +940,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        text: 'At Humble Home, we believe every home deserves furniture that combines comfort, beauty, and modern craftsmanship. Our collections are designed to transform your spaces into elegant and functional living environments. Visit us at Dragon Mart 2, International City, Dubai — showrooms GD-01, GD-45 and GC-47 — or call +971 55 485 0711, or email enquiry@humblehomefurniture.com. Prices are by quotation after a free consultation and measurement.',
+        text: 'At Humble Home, we believe every home deserves furniture that combines comfort, beauty, and modern craftsmanship. Our collections are designed to transform your spaces into elegant and functional living environments. Visit us at Dragon Mart 2, International City, Dubai — showrooms GD-01, GD-45 and GC-47 — or call +971 55 485 0711, or email enquiry@humblehomefurniture.com. Starting prices are shown with each product; the final price is confirmed by quotation after a free consultation and measurement.',
       },
     ],
   },
