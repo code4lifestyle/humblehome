@@ -16,10 +16,655 @@ export const BLOG_TAGS: BlogTag[] = [
 
 /**
  * Newest first, in the order of the original blog page. All posts are dated June 22, 2026, so BlogService keeps this
- * order for equal dates — except the first entry below, a new original Humble Home post dated 2026-12-07
- * ("Custom Sofa in Dubai"), written for Humble Home's own services. It is not part of the original Livora set.
+ * order for equal dates — except the first five entries below, new original Humble Home posts dated 2026-12-07
+ * ("Custom Sofa in Dubai"), 2026-12-08 ("Made-to-Measure Curtains in Dubai"), 2026-12-11
+ * ("Custom Furniture for Hotels in Dubai"), 2026-12-12 ("Custom Marble Furniture in Dubai") and 2026-12-13
+ * ("Custom Dining Tables in Dubai") and 2026-12-14 ("Furnishing a Whole Villa in Dubai"),
+ * written for Humble Home's own services. They are not part of the
+ * original Livora set.
  */
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: 'furnishing-whole-villa-dubai',
+    title: 'Furnishing a Whole Villa in Dubai: Bespoke Furniture, Curtains and Marble from One Supplier',
+    excerpt:
+      'Furnishing a whole villa in Dubai? Plan bespoke furniture, made-to-measure curtains and marble room by room with one supplier. Free consultation and site measurement at Humble Home, Dragon Mart 2.',
+    image: 'assets/images/hh-3-17-600x600.jpg',
+    date: '2026-12-14',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Furnishing a whole villa in Dubai is a different job from buying one sofa. A villa has a majlis, family living room, dining room, bedrooms and bathrooms — each with different sizes, light and use. Bought piece by piece from different shops, rooms rarely sit well together. Planned as one project, the same fabrics, timbers and stone run through the home, so it reads as one design.',
+      },
+      {
+        type: 'paragraph',
+        text: 'That is the case for bespoke furniture for a villa: each piece is made to the measurements of its room, and the furniture, curtains and marble are agreed together, not one after another.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Humble Home furnishes villas in Dubai with bespoke furniture, made-to-measure curtains and marble furniture — one supplier, one finish schedule, one delivery sequence.',
+      },
+      { type: 'heading', text: 'Start with a room-by-room list, not a shopping list' },
+      {
+        type: 'paragraph',
+        text: 'List every room and what it must do. How many people sit in the majlis on a Friday? Does the dining table seat eight daily, or twelve when family gathers? Which bedrooms need blackout curtains, and which only sheers?',
+      },
+      {
+        type: 'paragraph',
+        text: 'Commission the pieces that carry daily life and define a room: majlis and living-room sofas, dining table and chairs, beds and headboards, curtains for every window, and marble coffee tables, tops, consoles and vanities. Exact size matters most here, and ready-made sizes often fail in larger, taller villa rooms.',
+      },
+      { type: 'heading', text: 'Set one palette for the whole villa' },
+      {
+        type: 'paragraph',
+        text: 'Mixed-source rooms usually look mixed because of the order they were bought in. Set the palette first: two or three timber finishes, one metal finish, a family of fabrics, and one or two marble stones. Then make every piece inside that palette.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Choose sofa, curtain and dining-chair fabrics side by side, not months apart. Match coffee-table marble to the dining top and vanities. Keep curtain tracks and headings consistent, even when fabrics change. One palette makes a large villa feel calm, not busy.',
+      },
+      { type: 'heading', text: 'Measure every room before anything is made' },
+      {
+        type: 'paragraph',
+        text: 'Villa rooms punish guesswork. A showroom sofa can look small against a long majlis wall; curtains ordered from window size alone can fall short or pool. Ceiling heights, window widths, door swings and access routes decide what can be made and brought in.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Measure the whole villa room by room before production. Draw sizes to the room — sofa to the wall, dining table to the guest list, curtain drop to the finished floor. Approve fabric, timber and marble samples first, so there are no surprises at delivery.',
+      },
+      { type: 'heading', text: 'Curtains and marble belong in the same plan' },
+      {
+        type: 'paragraph',
+        text: 'Living rooms usually want sheers for daylight and privacy, with heavier drapes where sun is strong. Bedrooms want blackout lining for real sleep. Agreeing every window in one plan keeps headings, tracks and drops consistent.',
+      },
+      {
+        type: 'paragraph',
+        text: 'One stone family for dining table, coffee tables, consoles and vanities ties the ground floor and bathrooms together. See the actual slab before it is cut — no two pieces of natural marble are alike.',
+      },
+      { type: 'heading', text: 'How furnishing a whole villa works at Humble Home' },
+      {
+        type: 'list',
+        items: [
+          'Consultation — the rooms, how you live in them, and the look you want.',
+          'Site visit and measurement — room by room, including windows and access.',
+          'Design and selection — sizes, fabrics, timbers and marble inside one palette.',
+          'Quotation and approval — production starts only after you approve the quotation.',
+          'Production — made to your measurements and finishes.',
+          'Delivery and installation — room by room, each room finished as a room.',
+          'Final handover — checked with you, with care explained for each piece.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'Starting prices are shown with each product. Rooms, sizes, fabrics and stone change the final price, which is confirmed in a written quotation — no discount on custom work.',
+      },
+      { type: 'heading', text: 'One supplier, or many?' },
+      {
+        type: 'paragraph',
+        text: 'For developers and hotels, the same logic repeats one specification across units, with delivery staged around handover. For a villa owner, one supplier means one measurement visit, one palette, one quotation and one team to call after handover.',
+      },
+      { type: 'heading', text: 'Visit Humble Home' },
+      {
+        type: 'paragraph',
+        text: 'Visit Humble Home at GD-01, GD-45, GC-47 and Dragon Mart 2, International City. Open Sunday to Thursday 10:00–22:00, Friday to Saturday 10:00–23:00. Call or WhatsApp +971 55 485 0711, or email enquiry@humblehomefurniture.com. Consultation is free; book a site visit to measure your villa.',
+      },
+      { type: 'heading', text: 'Frequently asked questions' },
+      { type: 'heading', text: 'Can Humble Home furnish a whole villa in Dubai?' },
+      {
+        type: 'paragraph',
+        text: 'Yes — bespoke furniture, made-to-measure curtains and marble for living rooms, majlis, dining rooms, bedrooms and bathrooms, planned room by room with one palette.',
+      },
+      { type: 'heading', text: 'What should be made to measure first in a villa?' },
+      {
+        type: 'paragraph',
+        text: 'Sofas, dining table and chairs, beds and headboards, curtains for every window, and marble tables, tops and vanities.',
+      },
+      { type: 'heading', text: 'Why use one supplier for furniture, curtains and marble?' },
+      {
+        type: 'paragraph',
+        text: 'One measurement visit, one palette across every room, one quotation, and room-by-room delivery — so the villa reads as one design.',
+      },
+      { type: 'heading', text: 'How much does it cost to furnish a whole villa in Dubai?' },
+      {
+        type: 'paragraph',
+        text: 'It depends on rooms, sizes, fabrics, timbers and marble, so starting prices are shown with each product and the final price is confirmed by quotation after a free measurement visit.',
+      },
+      { type: 'heading', text: 'Does Humble Home measure the villa before making the furniture?' },
+      {
+        type: 'paragraph',
+        text: 'Yes — walls, windows, ceiling heights and access, room by room. Samples are approved before production.',
+      },
+      { type: 'heading', text: 'Does Humble Home deliver and install villa furniture?' },
+      {
+        type: 'paragraph',
+        text: 'Yes, planned room by room, with a final handover check with you.',
+      },
+    ],
+  },
+  {
+    slug: 'custom-dining-tables-dubai',
+    title: 'Custom Dining Tables in Dubai: How to Choose the Right Size, Shape and Top for Your Dining Room',
+    excerpt:
+      'A custom dining table in Dubai, made to measure: choose the right size for your guests, the right shape for your room, and a marble or timber top that lasts. Free consultation and site measurement at Humble Home, Dragon Mart 2.',
+    image: 'assets/images/hh-2-08-600x600.jpg',
+    date: '2026-12-13',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'The dining table is the piece a family gathers around every day — meals, homework, and the long Friday gatherings that define hosting in Dubai. It is also the hardest piece to buy ready-made: a standard table comes in a fixed size, and Dubai dining rooms are rarely standard.',
+      },
+      {
+        type: 'paragraph',
+        text: 'That is why so many buyers choose a custom dining table instead — built to your room and your guest list, not the nearest size on a showroom floor.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Humble Home makes custom dining tables in Dubai, in marble and timber, made to the measurements of your dining room.',
+      },
+      { type: 'heading', text: 'What size dining table do you need?' },
+      {
+        type: 'paragraph',
+        text: 'Size follows from two numbers: how many people you seat on a normal day, and how many at your biggest gathering.',
+      },
+      {
+        type: 'paragraph',
+        text: 'A simple rule buyers use is 60 cm of table edge per person, so elbows do not clash and every guest has a real place. From there, the common sizes are:',
+      },
+      {
+        type: 'list',
+        items: [
+          'Seats 6: about 180–200 cm long',
+          'Seats 8: about 220–240 cm long',
+          'Seats 10: about 280–300 cm long',
+          'Seats 12: about 320–340 cm long',
+          'A width of 100–120 cm suits most rooms: wide enough for serving dishes, narrow enough for conversation.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'Then check the room around the table. Leave at least 90 cm of clear space behind every chair, so a guest can pull the chair back, stand up, and someone can pass behind them. Measure the room, take 90 cm off each side, and what is left is the largest table the room will take.',
+      },
+      { type: 'heading', text: 'Which shape: rectangular, round or oval?' },
+      {
+        type: 'paragraph',
+        text: 'Rectangular tables are the most versatile. They suit long dining rooms, seat the most people for their length, and work well for formal dining. Most Dubai villas with a separate dining room choose rectangular.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Round tables suit square rooms and conversation — everyone can see everyone. A round table seats 6 at about 150 cm across, and 8 at about 180 cm. Oval tables sit between the two: the soft shape of a round table with the seating capacity of a rectangular one.',
+      },
+      {
+        type: 'paragraph',
+        text: 'The shape should follow the room. A long, narrow room wants a rectangular table. A square room wants a round or oval one.',
+      },
+      { type: 'heading', text: 'Marble or timber: which top is right for you?' },
+      {
+        type: 'paragraph',
+        text: 'Marble is the statement choice. No two pieces of natural marble are alike — the veining in your slab is yours alone. White marble with grey veining, such as Calacatta and Carrara, suits bright, classic rooms. Warmer stones suit rooms with timber and warm light. Marble needs a little care: wipe up spills straight away, use coasters and mats, and keep the surface sealed. Ask to see the actual slab before it is cut.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Timber is the warm, forgiving choice. A solid timber top can be sanded and refinished over the years, so it ages well in a home that is used hard.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Choose the base with the chairs in mind, so chair arms slide under the table.',
+      },
+      { type: 'heading', text: 'The chairs matter as much as the table' },
+      {
+        type: 'paragraph',
+        text: 'A dining table is only comfortable if the chairs fit it: seat height about 45–47 cm for a standard 75 cm table, and seat depth about 42–45 cm.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Chairs can be upholstered in fabric or leather to match the room, or built in timber to match the table. Ordering the table and chairs together means the heights, the finish and the fabric are agreed once, and everything arrives as one set.',
+      },
+      { type: 'heading', text: 'How ordering a custom dining table works at Humble Home' },
+      {
+        type: 'list',
+        items: [
+          'Consultation — tell us what you need: the room, how many people you seat, and how you use the table.',
+          'Site visit and measurement — we visit your home and measure the dining room, so the table is made to fit.',
+          'Design and selection — you choose the shape, the size, the top material, the edge and the base, and see the design before anything is made.',
+          'Quotation and approval — you receive a quotation for the table as specified, and production starts only after you approve it.',
+          'Production — the table is made to your measurements and finish.',
+          'Delivery and installation — the finished table is delivered and installed in your home.',
+          'Final handover — we check the table with you in place, and explain how to care for it.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'Starting prices are shown with each table. Every table is different, so the final price is confirmed by quotation — no discount is offered on custom work.',
+      },
+      { type: 'heading', text: 'Dining tables for villas, developers and hotels' },
+      {
+        type: 'paragraph',
+        text: 'A dining table works best when it is planned as part of a whole project. For a villa, the same stone or timber can run through the dining table, the coffee tables and the bathroom vanities, so the home reads as one design. For developers and hotels, the same table and chair specification can repeat across units and dining rooms.',
+      },
+      { type: 'heading', text: 'Visit Humble Home' },
+      {
+        type: 'paragraph',
+        text: 'See dining tables in person at Humble Home’s showrooms: GD-01, GD-45, GC-47 and Dragon Mart 2, International City. Open Sunday to Thursday 10:00–22:00, Friday to Saturday 10:00–23:00. To start a custom dining table, call or WhatsApp +971 55 485 0711, or email enquiry@humblehomefurniture.com. A consultation is free, and a site visit can be booked to measure your dining room.',
+      },
+      { type: 'heading', text: 'Frequently asked questions' },
+      { type: 'heading', text: 'What size dining table do I need for 8 people?' },
+      {
+        type: 'paragraph',
+        text: 'Allow about 60 cm of table edge per person. A table for 8 is usually about 220–240 cm long and 100–110 cm wide. Leave at least 90 cm of clear space behind every chair so guests can pull back and stand.',
+      },
+      { type: 'heading', text: 'What is the best shape for a dining table?' },
+      {
+        type: 'paragraph',
+        text: 'Rectangular tables suit long dining rooms and seat the most people. Round tables suit square rooms and conversation — 6 people at about 150 cm across, 8 at about 180 cm. Oval tables sit between the two.',
+      },
+      { type: 'heading', text: 'Is a marble dining table practical for everyday use?' },
+      {
+        type: 'paragraph',
+        text: 'Yes, with a little care: wipe up spills straight away, use coasters and mats, clean with a soft cloth and a mild pH-neutral cleaner, and keep the surface sealed. Ask to see the actual slab before it is cut.',
+      },
+      { type: 'heading', text: 'How much does a custom dining table cost in Dubai?' },
+      {
+        type: 'paragraph',
+        text: 'The price depends on the size, the top material (marble or timber), the base and the finish, so Humble Home shows a starting price with each product and confirms the final price by quotation. Send your room measurements, or book a free site visit, and you will receive a quotation for the table as specified.',
+      },
+      { type: 'heading', text: 'Can Humble Home make a dining table to fit my dining room?' },
+      {
+        type: 'paragraph',
+        text: 'Yes. Humble Home measures your room first, then makes the table to your size — rectangular, round or oval — to seat the number of people you need, with the top, edge and base you choose.',
+      },
+      { type: 'heading', text: 'Does Humble Home deliver and install dining tables?' },
+      {
+        type: 'paragraph',
+        text: 'Yes. Delivery and installation are part of the service, and the finished table is checked with you at handover.',
+      },
+    ],
+  },
+  {
+    slug: 'custom-marble-furniture-dubai',
+    title: 'Custom Marble Furniture in Dubai: Dining Tables, Coffee Tables and Vanities Made to Measure',
+    excerpt:
+      'Custom marble furniture in Dubai, made to measure: marble dining tables, coffee tables, console tables and vanities. See how Humble Home designs, measures and installs natural stone for villas and hotels.',
+    image: 'assets/images/product-image-27-600x600.jpg',
+    date: '2026-12-12',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Marble is the one material that makes a room feel finished. A marble dining table becomes the centre of the room. A marble coffee table lifts a simple sofa. A marble vanity turns a bathroom into something calm and solid. But marble only works when it fits the room — the right size, the right stone, the right edge — and that is why so many buyers in Dubai choose custom marble furniture instead of a ready-made piece.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Humble Home makes custom marble furniture in Dubai: dining tables, coffee tables, console tables, side tables, kitchen islands and vanities, made to the measurements of your home.',
+      },
+      { type: 'heading', text: 'Why choose custom marble furniture instead of ready-made?' },
+      {
+        type: 'paragraph',
+        text: 'A ready-made marble table comes in fixed sizes. If your dining room is a little wider than normal, or your living room needs a low, long coffee table instead of a square one, the ready-made piece will always be a compromise. Custom marble furniture is built the other way round: the room is measured first, then the piece is made to fit it.',
+      },
+      {
+        type: 'paragraph',
+        text: 'That matters most in Dubai villas and apartments, where rooms are rarely standard. A dining table that seats eight needs a different length from one that seats six. A coffee table has to leave enough space to walk around the sofa. A console table has to fit the exact wall it stands against. When the piece is made to measure, none of that is left to chance.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Custom also means you choose the stone itself. No two pieces of natural marble are exactly alike — the veining in one slab is never the same as in the next. Seeing the stone before it is cut is part of the process, and it is the only way to be sure the finished piece looks the way you imagined it.',
+      },
+      { type: 'heading', text: 'What marble furniture can Humble Home make?' },
+      {
+        type: 'paragraph',
+        text: 'Humble Home’s marble range covers the pieces buyers ask for most:',
+      },
+      {
+        type: 'list',
+        items: [
+          'Marble dining tables — round, rectangular or square, made to seat your family and your guests, with a base in timber or metal to suit the room.',
+          'Marble coffee tables — the centrepiece of the living room, sized to the sofa it sits with.',
+          'Marble console tables — slim pieces for hallways and entrance walls.',
+          'Marble side tables — small tables beside a sofa or bed.',
+          'Marble kitchen islands — a working surface and a statement piece in one.',
+          'Marble vanities and bathroom tops — cut to the bathroom, with space for basins and storage below.',
+          'Marble sideboards — storage with a stone top, for dining rooms and living rooms.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'Each piece is made to order, so the size, the stone and the finish are agreed with you before production starts.',
+      },
+      { type: 'heading', text: 'How to choose the right marble for your home' },
+      {
+        type: 'paragraph',
+        text: 'Buyers usually ask three questions about marble. Here is how to think about each one.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Which stone? White marbles with grey veining, such as Calacatta and Carrara, suit bright, classic rooms. Warmer stones, such as travertine and Emperador, suit rooms with timber and warm light. Dark marble makes a strong statement in a large room. There is no single best stone — the right one is the one that matches your room, your furniture and your light.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Polished or honed? A polished finish is smooth and shiny, and it shows the veining at its best. A honed finish is soft and matte, and it hides small marks better. For a dining table that is used every day, many buyers prefer honed; for a console or a feature piece, polished shows the stone off.',
+      },
+      {
+        type: 'paragraph',
+        text: 'What edge? The edge of the table is the detail you touch every day. A straight edge is clean and modern. A bullnose edge is rounded and soft. A bevelled edge catches the light. Your designer will show you the options and help you choose the one that fits the room.',
+      },
+      {
+        type: 'paragraph',
+        text: 'The most important step is to see the actual slab before it is cut — especially where two pieces need to match, such as a pair of vanities or a dining table with a matching console. Ask to see the stone, not just a catalogue photo.',
+      },
+      { type: 'heading', text: 'How to look after marble in Dubai' },
+      {
+        type: 'paragraph',
+        text: 'Marble is a natural stone, and it needs a little care. A few simple habits keep it looking good for years:',
+      },
+      {
+        type: 'list',
+        items: [
+          'Wipe up spills straight away, especially citrus juice, wine and coffee.',
+          'Use coasters under glasses and mats under hot dishes.',
+          'Clean with a soft cloth and a mild, pH-neutral cleaner — never use vinegar or harsh chemicals.',
+          'Have the surface sealed, and ask how often the sealer should be renewed. Sealing protects the stone from stains and from Dubai’s humidity.',
+          'Lift, never drag, heavy objects across a marble top.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'With that care, a marble table only gets better with age. It is a piece you keep, not a piece you replace.',
+      },
+      { type: 'heading', text: 'How ordering custom marble furniture works at Humble Home' },
+      {
+        type: 'paragraph',
+        text: 'Ordering a custom marble piece follows the same clear steps as all Humble Home work:',
+      },
+      {
+        type: 'list',
+        items: [
+          'Consultation — tell us what you need: the room, the piece, and how you will use it.',
+          'Site visit and measurement — we visit your home and measure the room, so the piece is made to fit.',
+          'Design and selection — you choose the stone, the size, the edge and the base, and see the design before anything is cut.',
+          'Quotation and approval — you receive a quotation for the piece as specified, and production starts only after you approve it.',
+          'Production — the stone is cut, finished and fitted to its base.',
+          'Delivery and installation — the finished piece is delivered and installed in your home.',
+          'Final handover — we check the piece with you in place, and explain how to care for it.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'Starting prices are shown with each piece. Every piece is different — the stone, the size and the base all change the final price, confirmed by quotation. No discount is offered on custom work.',
+      },
+      { type: 'heading', text: 'Marble for villas, developers and hotels' },
+      {
+        type: 'paragraph',
+        text: 'Marble works best when it is planned as part of a whole project. For a villa, the same stone can run through the dining table, the coffee tables and the bathroom vanities, so the home reads as one design. For developers and hotels, the same stone and finish can repeat across rooms and units, with spares held so a damaged piece can be replaced to match.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Humble Home supplies marble furniture for whole villas, whole buildings and hotels in Dubai, alongside bespoke furniture and made-to-measure curtains — one supplier, one finish schedule, one delivery sequence.',
+      },
+      { type: 'heading', text: 'Visit Humble Home' },
+      {
+        type: 'paragraph',
+        text: 'See marble furniture in person at Humble Home’s showrooms in Dubai: GD-01, GD-45 and GC-47, and Dragon Mart 2, International City. Opening hours are Sunday to Thursday 10:00–22:00 and Friday to Saturday 10:00–23:00. To start a custom marble piece, call or WhatsApp +971 55 485 0711, or email enquiry@humblehomefurniture.com. A consultation is free, and a site visit can be booked to measure your room.',
+      },
+      { type: 'heading', text: 'Frequently asked questions' },
+      { type: 'heading', text: 'What is custom marble furniture?' },
+      {
+        type: 'paragraph',
+        text: 'Custom marble furniture is made to order for your room: you choose the stone, the size, the edge and the base, and the piece is cut and finished to your measurements, instead of bought in a fixed size from a shop.',
+      },
+      { type: 'heading', text: 'How much does a custom marble dining table cost in Dubai?' },
+      {
+        type: 'paragraph',
+        text: 'The price depends on the stone, the size, the thickness and the base, so Humble Home shows a starting price with each product and confirms the final price by quotation. Send your measurements, or book a free site visit, and you will receive a quotation for the piece as specified.',
+      },
+      { type: 'heading', text: 'Is real marble better than marble-effect porcelain?' },
+      {
+        type: 'paragraph',
+        text: 'Real marble is natural stone, so no two pieces are alike — the veining is unique to your piece. Marble-effect porcelain and sintered stone copy the look of marble but are man-made materials. Ask the supplier to tell you exactly what the piece is made from before you order.',
+      },
+      { type: 'heading', text: 'How do I look after a marble table?' },
+      {
+        type: 'paragraph',
+        text: 'Wipe up spills straight away, use coasters and mats, clean with a soft cloth and a mild pH-neutral cleaner, and keep the surface sealed. Never use vinegar or harsh chemicals on marble.',
+      },
+      { type: 'heading', text: 'Can Humble Home make a marble table to fit my dining room?' },
+      {
+        type: 'paragraph',
+        text: 'Yes. Humble Home measures your room first, then makes the table to your size — round, rectangular or square — to seat the number of people you need, with the stone, edge and base you choose.',
+      },
+      { type: 'heading', text: 'Does Humble Home deliver and install marble furniture?' },
+      {
+        type: 'paragraph',
+        text: 'Yes. Delivery and installation are part of the service, and the finished piece is checked with you at handover.',
+      },
+    ],
+  },
+  {
+    slug: 'custom-hotel-furniture-dubai',
+    title: 'Custom Furniture for Hotels in Dubai: What Procurement Teams Should Ask Before They Order',
+    excerpt:
+      'Custom furniture for hotels in Dubai — sofas, beds, dining sets, curtains and marble, made to your drawings and finish schedule. Consultation, site visit, quotation and installation by Humble Home.',
+    image: 'assets/images/hero-bg-image.jpg',
+    date: '2026-12-11',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'A hotel is not a home. The same sofa, the same bed, the same curtain has to repeat room after room and still look new after years of daily use. That is why hotels in Dubai order custom furniture instead of buying ready-made pieces.',
+      },
+      { type: 'heading', text: 'What is in a hotel furniture package?' },
+      {
+        type: 'paragraph',
+        text: 'A hotel furniture package — often called an FF&E schedule — is the room-by-room list of everything the hotel needs: guest-room furniture, lobby and lounge seating, restaurant tables and chairs, curtains and marble pieces, with quantities, sizes, materials and finishes for each item.',
+      },
+      {
+        type: 'list',
+        items: [
+          'Guest rooms: custom beds and headboards, bedside tables, dining tables and chairs, sofas and lounge chairs.',
+          "Lobby and lounge: custom sofas, armchairs, coffee tables and console pieces made to the lobby's size and style.",
+          'Restaurants: dining tables, dining chairs and banquette seating built for daily commercial use.',
+          'Curtains for every window: made-to-measure curtains cut to each window, in the same fabric room after room — sheer, blackout or a double layer, as the room needs.',
+          'Marble pieces: marble dining tables, coffee tables and vanity tops, chosen from the actual slab so the stone matches across rooms.',
+        ],
+      },
+      { type: 'heading', text: 'How to order custom hotel furniture — step by step' },
+      {
+        type: 'list',
+        items: [
+          'Consultation — tell us about the project: the hotel type, the number of rooms, the room types and the style you want. Bring your drawings, your FF&E schedule or reference pictures if you have them.',
+          'Site visit and measurement — we visit the site and measure the rooms, so the furniture is made to the real space, not to a plan alone.',
+          'Design and selection — furniture, curtains and marble are designed around the measured rooms. You choose the fabric, timber finish and marble from real samples, not from a catalogue picture.',
+          'Quotation and approval — you receive a quotation for approval before production starts. Prices are by quotation only, because every hotel project is different in size, material and finish.',
+          'Production — the furniture is made to the approved sizes, fabrics and finishes, with the same finish schedule repeated across every room, so the first room and the hundredth room match.',
+          'Delivery and installation — delivery and installation are staged around the hotel’s fit-out and handover plan, room by room, so furniture arrives when the room is ready for it.',
+          'Final handover — the finished rooms are checked with you before handover, so any snag is fixed before the hotel opens.',
+        ],
+      },
+      { type: 'heading', text: 'What to ask before you order' },
+      {
+        type: 'list',
+        items: [
+          'Can you work from our drawings and FF&E schedule? A custom maker should build to your approved drawings and finish schedule, not ask you to pick from a catalogue.',
+          'Can we approve a sample room first? One finished room — a mock-up room — approved before the full production run settles the finishes, sizes and details while changes are still easy.',
+          'Are samples approved before production? Fabric, timber and marble samples should be signed off first, so there are no surprises at delivery.',
+          'What is included in the quotation? Ask what the price covers — fabric, lining, curtain track and fitting, marble cutouts and edges, delivery and installation — and what aftercare covers.',
+          'Can delivery be staged to our opening date? Hotel opening dates do not move. Delivery should be planned backwards from handover, in stages, not all at once.',
+          'Can you repeat the same finish months later? A damaged curtain or a scratched table should be replaceable to match. Ask whether the same fabric and finish can be re-ordered later.',
+        ],
+      },
+      { type: 'heading', text: 'Why one supplier for furniture, curtains and marble' },
+      {
+        type: 'paragraph',
+        text: 'When furniture, curtains and marble come from one supplier, one finish schedule runs through the whole hotel. The fabric in the guest room matches the curtain in the same room, and the marble on the vanity matches the marble on the coffee table. One team is responsible from the first drawing to the final handover, so nothing falls between two suppliers.',
+      },
+      { type: 'heading', text: 'Visit Humble Home' },
+      {
+        type: 'paragraph',
+        text: 'Humble Home showrooms are at GD-01, GD-45 and GC-47, Dragon Mart 2, International City, Dubai. Call +971 55 485 0711 or email enquiry@humblehomefurniture.com to book a consultation for your hotel or development project. Open Sunday to Thursday 10:00–22:00, Friday and Saturday 10:00–23:00.',
+      },
+      { type: 'heading', text: 'Frequently asked questions' },
+      { type: 'heading', text: 'What is hotel FF&E?' },
+      {
+        type: 'paragraph',
+        text: 'FF&E means furniture, fixtures and equipment — the room-by-room schedule of everything a hotel needs to open: beds, sofas, tables, chairs, curtains and marble pieces, listed with quantities, sizes, materials and finishes.',
+      },
+      { type: 'heading', text: 'Does Humble Home make custom furniture for hotels in Dubai?' },
+      {
+        type: 'paragraph',
+        text: 'Yes. Humble Home makes custom furniture, made-to-measure curtains and marble in Dubai for hotels, serviced apartments and developers, built to the project’s own drawings, sizes, fabrics and finishes.',
+      },
+      { type: 'heading', text: 'How does ordering custom hotel furniture work?' },
+      {
+        type: 'paragraph',
+        text: 'Consultation, site visit and measurement, design and selection, quotation and approval, production, delivery and installation, then final handover. Samples are approved before production, and delivery is staged around the hotel’s handover plan.',
+      },
+      { type: 'heading', text: 'How much does custom hotel furniture cost in Dubai?' },
+      {
+        type: 'paragraph',
+        text: 'Prices are by quotation only. Every hotel project is different in size, material and finish, so contact Humble Home on +971 55 485 0711 or enquiry@humblehomefurniture.com for a quotation for your project.',
+      },
+      { type: 'heading', text: 'Where is Humble Home in Dubai?' },
+      {
+        type: 'paragraph',
+        text: 'Showrooms at GD-01, GD-45 and GC-47, Dragon Mart 2, International City, Dubai. Open Sunday to Thursday 10:00–22:00 and Friday to Saturday 10:00–23:00.',
+      },
+    ],
+  },
+  {
+    slug: 'made-to-measure-curtains-dubai',
+    title: 'Made-to-Measure Curtains in Dubai: How to Choose the Right Fabric, Style and Fit for Your Windows',
+    excerpt:
+      'Choosing made-to-measure curtains in Dubai? Learn how to pick the right fabric, style and fit for your windows — with free consultation and site measurement at Humble Home, Dragon Mart 2.',
+    image: 'assets/images/hh-1-02-600x600.jpg',
+    date: '2026-12-08',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      { type: 'heading', text: 'Why made-to-measure, not ready-made' },
+      {
+        type: 'paragraph',
+        text: 'Ready-made curtains come in fixed sizes. Made-to-measure curtains are cut and sewn for your exact windows — your width, your height, your ceiling.',
+      },
+      {
+        type: 'paragraph',
+        text: 'That matters in Dubai homes, where windows are often floor-to-ceiling, very wide, or in a bay or corner shape. A curtain that is a few centimetres too short looks wrong every day. Made-to-measure avoids that, because it starts from your measurements.',
+      },
+      { type: 'heading', text: '1. Measure first — width, drop, and the space around the window' },
+      {
+        type: 'paragraph',
+        text: 'Before you choose a fabric or a colour, measure:',
+      },
+      {
+        type: 'list',
+        items: [
+          'The width of the window, and how far the curtain should extend past it on each side.',
+          'The drop — from the top of the track or rod to the floor, or to the sill if the curtain stops there.',
+          'The ceiling height. Many Dubai villas and apartments have high ceilings, and a made-to-measure curtain can be made to the full height.',
+          'The space beside the window, so the curtain can open fully without covering the glass.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'At Humble Home, this is the site visit and measurement step. Our team visits your space, takes accurate measurements, and understands the requirements firsthand, before anything is made.',
+      },
+      { type: 'heading', text: '2. Choose the fabric for light, privacy, and daily life' },
+      {
+        type: 'paragraph',
+        text: 'The fabric decides how the room feels. Ask yourself:',
+      },
+      {
+        type: 'list',
+        items: [
+          'Do you want light or darkness? Sheers let soft daylight in and keep some privacy. Blackout curtains block the light for bedrooms and media rooms.',
+          'Is it for a bedroom, a living room, or a formal majlis? Bedrooms usually need blackout or a layered sheer and blackout pair. Living rooms often suit sheers, linen, or light drapes. A formal room suits a heavier fabric such as velvet.',
+          'How much sun does the window get? Strong afternoon sun needs a fabric and lining that can handle it.',
+          'Do you have children or pets? Choose a fabric that is easy to look after and stands up to daily use.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'Choose the fabric in your own light, against your own walls and floor, not only in a showroom. That is why Humble Home helps you choose the design, materials, fabrics, finishes, colours and details in the design and selection step.',
+      },
+      { type: 'heading', text: '3. Choose the style — how the curtain hangs' },
+      {
+        type: 'paragraph',
+        text: 'The heading style changes the whole look of the window:',
+      },
+      {
+        type: 'list',
+        items: [
+          'Pleated drapes: neat folds, a classic look, good for living rooms and bedrooms.',
+          'Ripple-fold / wave: smooth, even waves, a modern look, good for wide and open-plan windows.',
+          'Side panels with voile: a sheer layer for daylight with heavier panels at the sides for the evening.',
+          'Floor-to-ceiling sheers: light and airy, good for large windows and villa living rooms.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'Choose a style that moves easily on its track or rod, and suits how you open and close the curtains every day.',
+      },
+      { type: 'heading', text: '4. Check the lining, track, and finish — not only the fabric' },
+      {
+        type: 'paragraph',
+        text: 'A curtain that looks good on day one should still hang well after a year. Before you order, ask about the lining and light control, the track or rod and whether it is strong enough for the weight, how the curtain is finished, and who measures, makes, and installs it.',
+      },
+      {
+        type: 'paragraph',
+        text: 'A clear written quotation helps here. At Humble Home you receive a clear quotation based on your selected design and materials, and you approve it before production starts. Starting prices are shown with each curtain product — the final price depends on your window size, fabric, lining, and style.',
+      },
+      { type: 'heading', text: '5. Order in the right steps' },
+      {
+        type: 'paragraph',
+        text: 'Our process at Humble Home is:',
+      },
+      {
+        type: 'list',
+        items: [
+          'Consultation — tell us what you have in mind: style, requirements, budget and space.',
+          'Site visit and measurement — we visit, measure, and understand the windows firsthand.',
+          'Design and selection — choose design, materials, fabrics, finishes, colours and details.',
+          'Quotation and approval — clear quotation, approved by you.',
+          'Production — your curtains are carefully prepared to your specifications.',
+          'Delivery and installation — we deliver and install them, ensuring they fit and finish beautifully.',
+          'Final handover — we make sure you are happy, and everything is completed.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'Do not skip the measurement and approval steps. They are what make made-to-measure curtains fit the first time.',
+      },
+      { type: 'heading', text: 'Visit Humble Home' },
+      {
+        type: 'paragraph',
+        text: 'Humble Home — custom furniture, curtains and marble in Dubai. Showrooms: GD-01, GD-45 and GC-47, Dragon Mart 2, International City, Dubai. Phone / WhatsApp: +971 55 485 0711. Email: enquiry@humblehomefurniture.com. Hours: Sunday to Thursday 10:00–22:00, Friday to Saturday 10:00–23:00. Book a free visit and consultation.',
+      },
+      { type: 'heading', text: 'Frequently asked questions' },
+      { type: 'heading', text: 'How much do made-to-measure curtains cost in Dubai?' },
+      {
+        type: 'paragraph',
+        text: 'Starting prices are shown with each product. The final cost depends on your window size, the fabric, the lining, the heading style, and the track. Humble Home gives a clear written quotation after a free consultation and site measurement.',
+      },
+      { type: 'heading', text: 'What is the difference between sheer and blackout curtains?' },
+      {
+        type: 'paragraph',
+        text: 'Sheer curtains let soft daylight through while keeping some privacy. Blackout curtains block the light and are best for bedrooms, media rooms, and anyone who works night shifts.',
+      },
+      { type: 'heading', text: 'Can made-to-measure curtains fit floor-to-ceiling windows?' },
+      {
+        type: 'paragraph',
+        text: 'Yes. Made-to-measure curtains are cut to your exact window height, including full-height windows in Dubai villas and apartments with high ceilings.',
+      },
+      { type: 'heading', text: 'Does Humble Home measure, make, and install the curtains?' },
+      {
+        type: 'paragraph',
+        text: 'Yes. Humble Home visits your space to measure, makes the curtains to your specifications, then delivers and installs them, and completes a final handover.',
+      },
+    ],
+  },
   {
     slug: 'custom-sofa-dubai-choosing-size-fabric-shape',
     title: 'Custom Sofa in Dubai: How to Choose the Right Size, Fabric and Shape for Your Living Room',
@@ -114,7 +759,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: 'heading', text: 'Does Humble Home deliver and install a custom sofa?' },
       {
         type: 'paragraph',
-        text: 'Yes. Humble Home delivers and installs your pieces, ensuring they fit and finish beautifully, then completes a final handover. Visit us at Dragon Mart 2, International City, Dubai — showrooms GD-01, GD-45 and GC-47 — or call +971 55 485 0711, or email enquiry@humblehomefurniture.com. Prices are by quotation after a free consultation and measurement.',
+        text: 'Yes. Humble Home delivers and installs your pieces, ensuring they fit and finish beautifully, then completes a final handover. Visit us at Dragon Mart 2, International City, Dubai — showrooms GD-01, GD-45 and GC-47 — or call +971 55 485 0711, or email enquiry@humblehomefurniture.com. Starting prices are shown with each product; the final price is confirmed by quotation after a free consultation and measurement.',
       },
     ],
   },
@@ -158,7 +803,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        text: 'Visit Humble Home at Dragon Mart 2, International City, Dubai — showrooms GD-01, GD-45 and GC-47 — or call +971 55 485 0711, or email enquiry@humblehomefurniture.com. Book a free visit and consultation. Prices are by quotation after a free consultation and measurement.',
+        text: 'Visit Humble Home at Dragon Mart 2, International City, Dubai — showrooms GD-01, GD-45 and GC-47 — or call +971 55 485 0711, or email enquiry@humblehomefurniture.com. Book a free visit and consultation. Starting prices are shown with each product; the final price is confirmed by quotation after a free consultation and measurement.',
       },
     ],
   },
@@ -204,7 +849,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        text: 'Visit Humble Home at Dragon Mart 2, International City, Dubai — showrooms GD-01, GD-45 and GC-47 — or call +971 55 485 0711, or email enquiry@humblehomefurniture.com. Book a free visit and consultation. Prices are by quotation after a free consultation and measurement.',
+        text: 'Visit Humble Home at Dragon Mart 2, International City, Dubai — showrooms GD-01, GD-45 and GC-47 — or call +971 55 485 0711, or email enquiry@humblehomefurniture.com. Book a free visit and consultation. Starting prices are shown with each product; the final price is confirmed by quotation after a free consultation and measurement.',
       },
     ],
   },
@@ -295,7 +940,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        text: 'At Humble Home, we believe every home deserves furniture that combines comfort, beauty, and modern craftsmanship. Our collections are designed to transform your spaces into elegant and functional living environments. Visit us at Dragon Mart 2, International City, Dubai — showrooms GD-01, GD-45 and GC-47 — or call +971 55 485 0711, or email enquiry@humblehomefurniture.com. Prices are by quotation after a free consultation and measurement.',
+        text: 'At Humble Home, we believe every home deserves furniture that combines comfort, beauty, and modern craftsmanship. Our collections are designed to transform your spaces into elegant and functional living environments. Visit us at Dragon Mart 2, International City, Dubai — showrooms GD-01, GD-45 and GC-47 — or call +971 55 485 0711, or email enquiry@humblehomefurniture.com. Starting prices are shown with each product; the final price is confirmed by quotation after a free consultation and measurement.',
       },
     ],
   },
