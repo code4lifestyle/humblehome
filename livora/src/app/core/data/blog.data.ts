@@ -97,7 +97,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        text: 'Prices are by quotation only — rooms, sizes, fabrics and stone all change the price. No fixed price list, and no discount on custom work.',
+        text: 'Starting prices are shown with each product. Rooms, sizes, fabrics and stone change the final price, which is confirmed in a written quotation — no discount on custom work.',
       },
       { type: 'heading', text: 'One supplier, or many?' },
       {
@@ -128,7 +128,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: 'heading', text: 'How much does it cost to furnish a whole villa in Dubai?' },
       {
         type: 'paragraph',
-        text: 'It depends on rooms, sizes, fabrics, timbers and marble, so pricing is by quotation only after a free measurement visit.',
+        text: 'It depends on rooms, sizes, fabrics, timbers and marble, so starting prices are shown with each product and the final price is confirmed by quotation after a free measurement visit.',
       },
       { type: 'heading', text: 'Does Humble Home measure the villa before making the furniture?' },
       {
@@ -237,7 +237,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        text: 'Prices are by quotation only, because every table is different. There is no fixed price list, and no discount is offered on custom work.',
+        text: 'Starting prices are shown with each table. Every table is different, so the final price is confirmed by quotation — no discount is offered on custom work.',
       },
       { type: 'heading', text: 'Dining tables for villas, developers and hotels' },
       {
@@ -268,7 +268,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: 'heading', text: 'How much does a custom dining table cost in Dubai?' },
       {
         type: 'paragraph',
-        text: 'The price depends on the size, the top material (marble or timber), the base and the finish, so Humble Home gives a price by quotation only. Send your room measurements, or book a free site visit, and you will receive a quotation for the table as specified.',
+        text: 'The price depends on the size, the top material (marble or timber), the base and the finish, so Humble Home shows a starting price with each product and confirms the final price by quotation. Send your room measurements, or book a free site visit, and you will receive a quotation for the table as specified.',
       },
       { type: 'heading', text: 'Can Humble Home make a dining table to fit my dining room?' },
       {
@@ -393,7 +393,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        text: 'Prices are by quotation only, because every piece is different — the stone, the size and the base all change the price. There is no fixed price list, and no discount is offered on custom work.',
+        text: 'Starting prices are shown with each piece. Every piece is different — the stone, the size and the base all change the final price, confirmed by quotation. No discount is offered on custom work.',
       },
       { type: 'heading', text: 'Marble for villas, developers and hotels' },
       {
@@ -418,7 +418,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: 'heading', text: 'How much does a custom marble dining table cost in Dubai?' },
       {
         type: 'paragraph',
-        text: 'The price depends on the stone, the size, the thickness and the base, so Humble Home gives a price by quotation only. Send your measurements, or book a free site visit, and you will receive a quotation for the piece as specified.',
+        text: 'The price depends on the stone, the size, the thickness and the base, so Humble Home shows a starting price with each product and confirms the final price by quotation. Send your measurements, or book a free site visit, and you will receive a quotation for the piece as specified.',
       },
       { type: 'heading', text: 'Is real marble better than marble-effect porcelain?' },
       {
@@ -614,7 +614,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        text: 'A clear written quotation helps here. At Humble Home you receive a clear quotation based on your selected design and materials, and you approve it before production starts. Prices are by quotation only — they depend on your window size, fabric, lining, and style.',
+        text: 'A clear written quotation helps here. At Humble Home you receive a clear quotation based on your selected design and materials, and you approve it before production starts. Starting prices are shown with each curtain product — the final price depends on your window size, fabric, lining, and style.',
       },
       { type: 'heading', text: '5. Order in the right steps' },
       {
@@ -646,7 +646,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { type: 'heading', text: 'How much do made-to-measure curtains cost in Dubai?' },
       {
         type: 'paragraph',
-        text: 'Prices are by quotation only. The cost depends on your window size, the fabric, the lining, the heading style, and the track. Humble Home gives a clear written quotation after a free consultation and site measurement.',
+        text: 'Starting prices are shown with each product. The final cost depends on your window size, the fabric, the lining, the heading style, and the track. Humble Home gives a clear written quotation after a free consultation and site measurement.',
       },
       { type: 'heading', text: 'What is the difference between sheer and blackout curtains?' },
       {

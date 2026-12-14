@@ -64,6 +64,10 @@
       <a [routerLink]="link()">{{ product().name }}</a>
     </h3>
 
+    @if (product().price) {
+      <p class="price">From {{ product().price | currency: 'AED' : 'symbol' : '1.0-0' }}</p>
+    }
+
     @if (layout() === 'list') {
       <p class="excerpt">{{ product().excerpt }}</p>
       <div class="row-actions">
