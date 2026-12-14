@@ -19,10 +19,129 @@ export const BLOG_TAGS: BlogTag[] = [
  * order for equal dates — except the first five entries below, new original Humble Home posts dated 2026-12-07
  * ("Custom Sofa in Dubai"), 2026-12-08 ("Made-to-Measure Curtains in Dubai"), 2026-12-11
  * ("Custom Furniture for Hotels in Dubai"), 2026-12-12 ("Custom Marble Furniture in Dubai") and 2026-12-13
- * ("Custom Dining Tables in Dubai"), written for Humble Home's own services. They are not part of the
+ * ("Custom Dining Tables in Dubai") and 2026-12-14 ("Furnishing a Whole Villa in Dubai"),
+ * written for Humble Home's own services. They are not part of the
  * original Livora set.
  */
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: 'furnishing-whole-villa-dubai',
+    title: 'Furnishing a Whole Villa in Dubai: Bespoke Furniture, Curtains and Marble from One Supplier',
+    excerpt:
+      'Furnishing a whole villa in Dubai? Plan bespoke furniture, made-to-measure curtains and marble room by room with one supplier. Free consultation and site measurement at Humble Home, Dragon Mart 2.',
+    image: 'assets/images/hh-3-17-600x600.jpg',
+    date: '2026-12-14',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'Furnishing a whole villa in Dubai is a different job from buying one sofa. A villa has a majlis, family living room, dining room, bedrooms and bathrooms — each with different sizes, light and use. Bought piece by piece from different shops, rooms rarely sit well together. Planned as one project, the same fabrics, timbers and stone run through the home, so it reads as one design.',
+      },
+      {
+        type: 'paragraph',
+        text: 'That is the case for bespoke furniture for a villa: each piece is made to the measurements of its room, and the furniture, curtains and marble are agreed together, not one after another.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Humble Home furnishes villas in Dubai with bespoke furniture, made-to-measure curtains and marble furniture — one supplier, one finish schedule, one delivery sequence.',
+      },
+      { type: 'heading', text: 'Start with a room-by-room list, not a shopping list' },
+      {
+        type: 'paragraph',
+        text: 'List every room and what it must do. How many people sit in the majlis on a Friday? Does the dining table seat eight daily, or twelve when family gathers? Which bedrooms need blackout curtains, and which only sheers?',
+      },
+      {
+        type: 'paragraph',
+        text: 'Commission the pieces that carry daily life and define a room: majlis and living-room sofas, dining table and chairs, beds and headboards, curtains for every window, and marble coffee tables, tops, consoles and vanities. Exact size matters most here, and ready-made sizes often fail in larger, taller villa rooms.',
+      },
+      { type: 'heading', text: 'Set one palette for the whole villa' },
+      {
+        type: 'paragraph',
+        text: 'Mixed-source rooms usually look mixed because of the order they were bought in. Set the palette first: two or three timber finishes, one metal finish, a family of fabrics, and one or two marble stones. Then make every piece inside that palette.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Choose sofa, curtain and dining-chair fabrics side by side, not months apart. Match coffee-table marble to the dining top and vanities. Keep curtain tracks and headings consistent, even when fabrics change. One palette makes a large villa feel calm, not busy.',
+      },
+      { type: 'heading', text: 'Measure every room before anything is made' },
+      {
+        type: 'paragraph',
+        text: 'Villa rooms punish guesswork. A showroom sofa can look small against a long majlis wall; curtains ordered from window size alone can fall short or pool. Ceiling heights, window widths, door swings and access routes decide what can be made and brought in.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Measure the whole villa room by room before production. Draw sizes to the room — sofa to the wall, dining table to the guest list, curtain drop to the finished floor. Approve fabric, timber and marble samples first, so there are no surprises at delivery.',
+      },
+      { type: 'heading', text: 'Curtains and marble belong in the same plan' },
+      {
+        type: 'paragraph',
+        text: 'Living rooms usually want sheers for daylight and privacy, with heavier drapes where sun is strong. Bedrooms want blackout lining for real sleep. Agreeing every window in one plan keeps headings, tracks and drops consistent.',
+      },
+      {
+        type: 'paragraph',
+        text: 'One stone family for dining table, coffee tables, consoles and vanities ties the ground floor and bathrooms together. See the actual slab before it is cut — no two pieces of natural marble are alike.',
+      },
+      { type: 'heading', text: 'How furnishing a whole villa works at Humble Home' },
+      {
+        type: 'list',
+        items: [
+          'Consultation — the rooms, how you live in them, and the look you want.',
+          'Site visit and measurement — room by room, including windows and access.',
+          'Design and selection — sizes, fabrics, timbers and marble inside one palette.',
+          'Quotation and approval — production starts only after you approve the quotation.',
+          'Production — made to your measurements and finishes.',
+          'Delivery and installation — room by room, each room finished as a room.',
+          'Final handover — checked with you, with care explained for each piece.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'Prices are by quotation only — rooms, sizes, fabrics and stone all change the price. No fixed price list, and no discount on custom work.',
+      },
+      { type: 'heading', text: 'One supplier, or many?' },
+      {
+        type: 'paragraph',
+        text: 'For developers and hotels, the same logic repeats one specification across units, with delivery staged around handover. For a villa owner, one supplier means one measurement visit, one palette, one quotation and one team to call after handover.',
+      },
+      { type: 'heading', text: 'Visit Humble Home' },
+      {
+        type: 'paragraph',
+        text: 'Visit Humble Home at GD-01, GD-45, GC-47 and Dragon Mart 2, International City. Open Sunday to Thursday 10:00–22:00, Friday to Saturday 10:00–23:00. Call or WhatsApp +971 55 485 0711, or email enquiry@humblehomefurniture.com. Consultation is free; book a site visit to measure your villa.',
+      },
+      { type: 'heading', text: 'Frequently asked questions' },
+      { type: 'heading', text: 'Can Humble Home furnish a whole villa in Dubai?' },
+      {
+        type: 'paragraph',
+        text: 'Yes — bespoke furniture, made-to-measure curtains and marble for living rooms, majlis, dining rooms, bedrooms and bathrooms, planned room by room with one palette.',
+      },
+      { type: 'heading', text: 'What should be made to measure first in a villa?' },
+      {
+        type: 'paragraph',
+        text: 'Sofas, dining table and chairs, beds and headboards, curtains for every window, and marble tables, tops and vanities.',
+      },
+      { type: 'heading', text: 'Why use one supplier for furniture, curtains and marble?' },
+      {
+        type: 'paragraph',
+        text: 'One measurement visit, one palette across every room, one quotation, and room-by-room delivery — so the villa reads as one design.',
+      },
+      { type: 'heading', text: 'How much does it cost to furnish a whole villa in Dubai?' },
+      {
+        type: 'paragraph',
+        text: 'It depends on rooms, sizes, fabrics, timbers and marble, so pricing is by quotation only after a free measurement visit.',
+      },
+      { type: 'heading', text: 'Does Humble Home measure the villa before making the furniture?' },
+      {
+        type: 'paragraph',
+        text: 'Yes — walls, windows, ceiling heights and access, room by room. Samples are approved before production.',
+      },
+      { type: 'heading', text: 'Does Humble Home deliver and install villa furniture?' },
+      {
+        type: 'paragraph',
+        text: 'Yes, planned room by room, with a final handover check with you.',
+      },
+    ],
+  },
   {
     slug: 'custom-dining-tables-dubai',
     title: 'Custom Dining Tables in Dubai: How to Choose the Right Size, Shape and Top for Your Dining Room',
