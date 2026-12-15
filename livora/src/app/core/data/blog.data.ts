@@ -19,14 +19,176 @@ export const BLOG_TAGS: BlogTag[] = [
  * order for equal dates — except the first five entries below, new original Humble Home posts dated 2026-12-07
  * ("Custom Sofa in Dubai"), 2026-12-08 ("Made-to-Measure Curtains in Dubai"), 2026-12-11
  * ("Custom Furniture for Hotels in Dubai"), 2026-12-12 ("Custom Marble Furniture in Dubai") and 2026-12-13
- * ("Custom Dining Tables in Dubai") and 2026-12-14 ("Furnishing a Whole Villa in Dubai"),
+ * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai"),
  * written for Humble Home's own services. They are not part of the
  * original Livora set.
  */
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'custom-majlis-seating-dubai',
+    title:
+      'Custom Majlis Seating in Dubai: How to Plan a Made-to-Measure Majlis Sofa for Your Room',
+    excerpt:
+      'Custom majlis seating in Dubai, made to measure for your room: plan the layout, seat depth, fabric and cushions, with curtains and marble in the same plan. Free consultation and site measurement at Humble Home, Dragon Mart 2.',
+    image: 'assets/images/hh-2-12-600x600.jpg',
+    date: '2026-12-15',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      {
+        type: 'paragraph',
+        text: 'A majlis is not a normal sofa placed against a wall. It is seating planned around the room itself — long runs along two or three walls, so family and guests can sit together, face each other and stay for hours. That is why custom majlis seating in Dubai is almost always made to measure: no ready-made sofa follows your walls, your corners and your door openings exactly.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Humble Home makes custom majlis seating in Dubai, with made-to-measure curtains and marble planned in the same room, by the same team.',
+      },
+      {
+        type: 'heading',
+        text: 'Start with how the majlis will be used',
+      },
+      {
+        type: 'paragraph',
+        text: "Before sizes, decide the job of the room. How many people sit there on a normal Friday, and how many at a family gathering? Is it formal, for guests, or also the family's everyday sitting room?",
+      },
+      {
+        type: 'paragraph',
+        text: 'Those answers set the layout: a U shape along three walls for a formal room, an L shape for a smaller room, or two facing runs in a long, narrow room. Count the seats you truly need first, then design the seating to that number.',
+      },
+      {
+        type: 'heading',
+        text: 'Measure the walls, corners and openings',
+      },
+      {
+        type: 'paragraph',
+        text: 'Majlis seating lives or dies on measurement. Each wall run must be measured end to end, including corners, columns, window positions, door swings, sockets and air-conditioning vents. A run that is even a few centimetres too long will not sit tight; too short, and the gap shows every day.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Access matters too: long seating is delivered in sections, so doorways, corridors, stairs and lifts decide how large each section can be. This is checked at the site visit, before anything is made.',
+      },
+      {
+        type: 'heading',
+        text: 'Seat depth, height and firmness',
+      },
+      {
+        type: 'paragraph',
+        text: 'Guests sit upright for a long time, often with a cup in hand, so the seat should support the back rather than swallow the sitter. Choose seat depth, height and firmness together: too deep and shorter guests cannot reach the backrest; too soft and people sink.',
+      },
+      {
+        type: 'paragraph',
+        text: 'Back cushions and arm cushions (bolsters) complete the run, supporting the back and marking each seat. Matching ottomans in the centre add flexible seating and a place for trays.',
+      },
+      {
+        type: 'heading',
+        text: 'Choose fabric for real use',
+      },
+      {
+        type: 'paragraph',
+        text: 'Light fabrics — white, cream, beige, soft grey — feel calm and formal, but show marks sooner. If children use the majlis daily, a mid-tone or textured fabric hides wear better.',
+      },
+      {
+        type: 'paragraph',
+        text: "Look at the fabric in the room's own light, next to the curtain fabric and carpet — the three largest surfaces in the room. Chosen together, they read as one design.",
+      },
+      {
+        type: 'heading',
+        text: 'Curtains, carpet and marble in the same plan',
+      },
+      {
+        type: 'paragraph',
+        text: 'A majlis window often needs two layers: sheers for daylight and privacy, heavier drapes for evening and strong sun. Made-to-measure curtains follow the full window, including arched openings ready-made curtains cannot cover cleanly.',
+      },
+      {
+        type: 'paragraph',
+        text: 'In the centre, a marble coffee table gives the room its serving surface; using the same stone family as the dining top or vanities ties the rooms together.',
+      },
+      {
+        type: 'heading',
+        text: 'How custom majlis seating works at Humble Home',
+      },
+      {
+        type: 'list',
+        items: [
+          'Consultation — the room, how many people it must seat, and the look you want.',
+          'Site visit and measurement — every wall run, corner, window, door and access route.',
+          'Design and selection — layout, seat depth and height, fabric, cushions and ottomans.',
+          'Quotation and approval — production starts only after you approve the quotation.',
+          'Production — made to your measurements and finishes.',
+          'Delivery and installation — sections brought in, fitted tight to the walls, cushions placed.',
+          'Final handover — checked with you, with care explained for the fabric.',
+        ],
+      },
+      {
+        type: 'paragraph',
+        text: 'The final price depends on the total length of seating, the layout, the fabric and the cushions and ottomans included, so it is confirmed in a written quotation after measurement.',
+      },
+      {
+        type: 'heading',
+        text: 'Visit Humble Home',
+      },
+      {
+        type: 'paragraph',
+        text: 'Visit Humble Home at GD-01, GD-45, GC-47, Dragon Mart 2, International City. Open Sunday to Thursday 10:00–22:00, Friday to Saturday 10:00–23:00. Call or WhatsApp +971 55 485 0711, or email enquiry@humblehomefurniture.com. Consultation is free; book a site visit to measure your majlis room.',
+      },
+      {
+        type: 'heading',
+        text: 'Frequently asked questions',
+      },
+      {
+        type: 'heading',
+        text: 'Can Humble Home make custom majlis seating in Dubai?',
+      },
+      {
+        type: 'paragraph',
+        text: 'Yes — majlis sofas made to measure for your room, in straight, L-shaped or U-shaped layouts along two or three walls, with matching back cushions, arm cushions and ottomans.',
+      },
+      {
+        type: 'heading',
+        text: 'Why does majlis seating need to be made to measure?',
+      },
+      {
+        type: 'paragraph',
+        text: 'Because it follows the walls of one specific room. Wall lengths, corners, columns, doors and windows differ in every home, so ready-made sizes leave gaps or block openings.',
+      },
+      {
+        type: 'heading',
+        text: 'How many people can a majlis seat?',
+      },
+      {
+        type: 'paragraph',
+        text: 'It depends on the total length of the seating runs and the layout. At the consultation, tell the team how many guests the room must hold, and the layout is planned to that number.',
+      },
+      {
+        type: 'heading',
+        text: 'What fabric is best for a majlis sofa?',
+      },
+      {
+        type: 'paragraph',
+        text: "Light, formal fabrics suit a guest majlis; a mid-tone or textured fabric hides daily wear better in a family room. Choose the fabric in the room's light, together with the curtains and carpet.",
+      },
+      {
+        type: 'heading',
+        text: 'Can curtains and a marble table be made with the majlis?',
+      },
+      {
+        type: 'paragraph',
+        text: 'Yes — made-to-measure curtains for the majlis windows and a marble coffee table can be planned, quoted and delivered as one room project.',
+      },
+      {
+        type: 'heading',
+        text: 'How much does custom majlis seating cost in Dubai?',
+      },
+      {
+        type: 'paragraph',
+        text: 'It depends on the length of the runs, layout, fabric, cushions and ottomans, so the final price is confirmed by written quotation after a free measurement visit.',
+      },
+    ],
+  },
+  {
     slug: 'furnishing-whole-villa-dubai',
-    title: 'Furnishing a Whole Villa in Dubai: Bespoke Furniture, Curtains and Marble from One Supplier',
+    title:
+      'Furnishing a Whole Villa in Dubai: Bespoke Furniture, Curtains and Marble from One Supplier',
     excerpt:
       'Furnishing a whole villa in Dubai? Plan bespoke furniture, made-to-measure curtains and marble room by room with one supplier. Free consultation and site measurement at Humble Home, Dragon Mart 2.',
     image: 'assets/images/hh-3-17-600x600.jpg',
@@ -144,7 +306,8 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: 'custom-dining-tables-dubai',
-    title: 'Custom Dining Tables in Dubai: How to Choose the Right Size, Shape and Top for Your Dining Room',
+    title:
+      'Custom Dining Tables in Dubai: How to Choose the Right Size, Shape and Top for Your Dining Room',
     excerpt:
       'A custom dining table in Dubai, made to measure: choose the right size for your guests, the right shape for your room, and a marble or timber top that lasts. Free consultation and site measurement at Humble Home, Dragon Mart 2.',
     image: 'assets/images/hh-2-08-600x600.jpg',
@@ -284,7 +447,8 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: 'custom-marble-furniture-dubai',
-    title: 'Custom Marble Furniture in Dubai: Dining Tables, Coffee Tables and Vanities Made to Measure',
+    title:
+      'Custom Marble Furniture in Dubai: Dining Tables, Coffee Tables and Vanities Made to Measure',
     excerpt:
       'Custom marble furniture in Dubai, made to measure: marble dining tables, coffee tables, console tables and vanities. See how Humble Home designs, measures and installs natural stone for villas and hotels.',
     image: 'assets/images/product-image-27-600x600.jpg',
@@ -444,7 +608,8 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: 'custom-hotel-furniture-dubai',
-    title: 'Custom Furniture for Hotels in Dubai: What Procurement Teams Should Ask Before They Order',
+    title:
+      'Custom Furniture for Hotels in Dubai: What Procurement Teams Should Ask Before They Order',
     excerpt:
       'Custom furniture for hotels in Dubai — sofas, beds, dining sets, curtains and marble, made to your drawings and finish schedule. Consultation, site visit, quotation and installation by Humble Home.',
     image: 'assets/images/hero-bg-image.jpg',
@@ -536,7 +701,8 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: 'made-to-measure-curtains-dubai',
-    title: 'Made-to-Measure Curtains in Dubai: How to Choose the Right Fabric, Style and Fit for Your Windows',
+    title:
+      'Made-to-Measure Curtains in Dubai: How to Choose the Right Fabric, Style and Fit for Your Windows',
     excerpt:
       'Choosing made-to-measure curtains in Dubai? Learn how to pick the right fabric, style and fit for your windows — with free consultation and site measurement at Humble Home, Dragon Mart 2.',
     image: 'assets/images/hh-1-02-600x600.jpg',
@@ -667,7 +833,8 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: 'custom-sofa-dubai-choosing-size-fabric-shape',
-    title: 'Custom Sofa in Dubai: How to Choose the Right Size, Fabric and Shape for Your Living Room',
+    title:
+      'Custom Sofa in Dubai: How to Choose the Right Size, Fabric and Shape for Your Living Room',
     excerpt:
       'Choosing a custom sofa in Dubai? Measure your room, pick the right shape and fabric, and order in the right steps — free consultation and site measurement at Humble Home, Dragon Mart 2.',
     image: 'assets/images/custom-sofa-cream.jpg',
