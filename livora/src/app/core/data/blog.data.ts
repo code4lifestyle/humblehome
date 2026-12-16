@@ -19,11 +19,78 @@ export const BLOG_TAGS: BlogTag[] = [
  * order for equal dates — except the first five entries below, new original Humble Home posts dated 2026-12-07
  * ("Custom Sofa in Dubai"), 2026-12-08 ("Made-to-Measure Curtains in Dubai"), 2026-12-11
  * ("Custom Furniture for Hotels in Dubai"), 2026-12-12 ("Custom Marble Furniture in Dubai") and 2026-12-13
- * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai"),
+ * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai"),
  * written for Humble Home's own services. They are not part of the
  * original Livora set.
  */
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: 'custom-beds-dubai',
+    title: 'Custom Beds in Dubai: How to Choose the Right Size, Headboard, Storage and Fabric',
+    excerpt:
+      'Custom beds in Dubai, made to measure for your room and mattress: choose the size, headboard, storage and fabric, with curtains in the same plan. Free consultation and site measurement at Humble Home, Dragon Mart 2.',
+    image: 'assets/images/hh-1-06.jpg',
+    date: '2026-12-16',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      { type: 'paragraph', text: 'A bed is the largest piece of furniture in the bedroom, and the one you use longest every day. Yet most ready-made beds come in fixed sizes, with a fixed headboard and no storage. If your room is wider, narrower or taller than standard — as many Dubai bedrooms are — the bed leaves awkward gaps or takes over the room. A custom bed in Dubai is made the other way round: frame to your room and mattress, headboard to your wall, storage to what you need to put away.' },
+      { type: 'paragraph', text: 'Humble Home makes custom beds in Dubai — upholstered, storage and full bedroom suites — with made-to-measure curtains in the same plan.' },
+      { type: 'heading', text: 'Mattress size first, then the room' },
+      { type: 'paragraph', text: 'The frame must fit your mattress exactly — no gap at the sides, no squeeze at the ends — so the first measurement is the mattress: single, queen, king or larger.' },
+      { type: 'paragraph', text: 'Then measure the room: walking space on both sides and at the foot, room for bedside tables, doors and curtains opening fully. A tall, wide headboard fills a large villa bedroom wall; a slimmer frame keeps a smaller room open. Access matters too: a large bed arrives in sections, so doorways, stairs and lifts decide section size — checked at the site visit.' },
+      { type: 'heading', text: 'Choose the headboard' },
+      { type: 'paragraph', text: 'The headboard is what you see first, and what you lean on when you read in bed. The main styles are:' },
+      {
+        type: 'list',
+        items: [
+          'Channel headboard — vertical padded channels, clean and hotel-like.',
+          'Padded panel or bubble frame — soft, rounded sections wrapping frame and head.',
+          'Scalloped headboard — a curved shape, popular for children\'s and guest rooms.',
+          'Tall statement headboard — higher, or wider than the bed, for high ceilings.',
+        ],
+      },
+      { type: 'paragraph', text: 'Choose the height with the room: comfortably above the pillows, without fighting the window, curtains or wall panelling behind it. If two single beds share a room, matching headboards make it read as one design.' },
+      { type: 'heading', text: 'Storage under the bed, or a clean platform?' },
+      { type: 'paragraph', text: 'Under the bed is the largest unused storage space in most bedrooms. A lift-up base opens the whole platform, so duvets, suitcases and winter clothes disappear without another cabinet — ideal where storage is tight, and in children\'s rooms.' },
+      { type: 'paragraph', text: 'A platform bed gives a lower, cleaner look where storage is planned elsewhere. Decide first: storage changes the base construction.' },
+      { type: 'heading', text: 'Choose fabric for sleep, not just for looks' },
+      { type: 'paragraph', text: 'An upholstered bed softens the room, but its fabric is touched daily. Cream, beige and soft grey feel calm and hotel-like; blush and deeper tones make the bed the colour feature. Textured fabrics hide marks better than flat, pale ones.' },
+      { type: 'paragraph', text: 'Choose fabric in the bedroom\'s own light, next to curtains and bedding — the room\'s three largest surfaces, read as one design when chosen together.' },
+      { type: 'heading', text: 'Curtains in the same plan' },
+      { type: 'paragraph', text: 'Most bedrooms want two layers: sheers for daylight and privacy, blackout drapes for real sleep. Made-to-measure curtains follow the full window, including tall, wide openings ready-made curtains cannot cover cleanly.' },
+      { type: 'paragraph', text: 'Planning bed and curtains together settles headboard height against curtain drop, colours side by side, and bedside tables sized to the room.' },
+      { type: 'heading', text: 'How it works at Humble Home' },
+      {
+        type: 'list',
+        items: [
+          'Consultation — the room, size and look you want.',
+          'Site visit and measurement — room, windows, doors and access.',
+          'Design and selection — frame, headboard, storage or platform, fabric.',
+          'Quotation and approval — production starts only after you approve it.',
+          'Production — made to your measurements and finishes.',
+          'Delivery and installation — assembled in the room, headboard fitted.',
+          'Final handover — checked with you, fabric care explained.',
+        ],
+      },
+      { type: 'paragraph', text: 'Final price depends on size, headboard, storage and fabric, so it is confirmed by written quotation after measurement.' },
+      { type: 'heading', text: 'Visit Humble Home' },
+      { type: 'paragraph', text: 'Visit GD-01, GD-45, GC-47, Dragon Mart 2, International City. Open Sunday to Thursday 10:00–22:00, Friday to Saturday 10:00–23:00. Call or WhatsApp +971 55 485 0711, or email enquiry@humblehomefurniture.com. Consultation is free; book a site visit to measure your bedroom.' },
+      { type: 'heading', text: 'Frequently asked questions' },
+      { type: 'heading', text: 'Can Humble Home make a custom bed in Dubai?' },
+      { type: 'paragraph', text: 'Yes — upholstered beds, lift-up storage beds and bedroom suites made to measure, in single, queen, king and larger sizes, with your headboard style, fabric and finish.' },
+      { type: 'heading', text: 'What size custom bed should I choose?' },
+      { type: 'paragraph', text: 'Start from your mattress, then check walking space on both sides and at the foot, room for bedside tables, and doors and curtains opening fully. A site measurement settles the exact size.' },
+      { type: 'heading', text: 'Is a storage bed worth it?' },
+      { type: 'paragraph', text: 'If storage is tight, yes — a lift-up base stores duvets, suitcases and seasonal clothes under the mattress, with no extra cabinet. In a large bedroom, a clean platform bed may suit better.' },
+      { type: 'heading', text: 'What headboard style is best?' },
+      { type: 'paragraph', text: 'Channel for a clean, hotel-like look; padded or bubble frames for softness; scalloped for children\'s and guest rooms; tall for a high wall. Choose the height against pillows, window and curtains.' },
+      { type: 'heading', text: 'Can curtains be made with the bed?' },
+      { type: 'paragraph', text: 'Yes — made-to-measure sheers and blackout curtains can be planned, quoted and installed as one room project with the bed.' },
+      { type: 'heading', text: 'How much does a custom bed cost in Dubai?' },
+      { type: 'paragraph', text: 'It depends on the size, headboard design, storage and fabric, so the final price is confirmed by written quotation after a free measurement visit.' },
+    ],
+  },
   {
     slug: 'custom-majlis-seating-dubai',
     title:
