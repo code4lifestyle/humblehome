@@ -118,15 +118,57 @@ export class ProductDetailComponent implements OnDestroy {
           imageWidth: 1200,
           imageHeight: 1200,
           imageAlt: `${product.name} by Humble Home in Dubai`,
-          jsonLd: {
-            '@context': 'https://schema.org',
-            '@type': 'Product',
-            name: product.name,
-            description: product.excerpt,
-            image: SITE_ORIGIN + '/' + product.images[0].replace(/^[/]/, ''),
-            url: SITE_ORIGIN + '/product/' + product.slug,
-            category: this.views()[0]?.category?.name ?? product.categories[0],
-          },
+          jsonLd: [
+            {
+              '@type': 'Product',
+              name: product.name,
+              description: product.excerpt,
+              image: SITE_ORIGIN + '/' + product.images[0].replace(/^[/]/, ''),
+              url: SITE_ORIGIN + '/product/' + product.slug,
+              category: this.views()[0]?.category?.name ?? product.categories[0],
+              ...(product.sku ? { sku: product.sku } : {}),
+              brand: { '@type': 'Brand', name: 'Humble Home' },
+              // Same "From AED" starting price shown on the page; final price by size/fabric/finish.
+              ...(product.price
+                ? {
+                    offers: {
+                      '@type': 'AggregateOffer',
+                      priceCurrency: 'AED',
+                      lowPrice: product.price,
+                      url: SITE_ORIGIN + '/product/' + product.slug,
+                      seller: { '@type': 'Organization', name: 'Humble Home' },
+                    },
+                  }
+                : {}),
+            },
+            {
+              '@type': 'BreadcrumbList',
+              itemListElement: [
+                { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_ORIGIN + '/' },
+                ...(this.views()[0]?.category
+                  ? [
+                      {
+                        '@type': 'ListItem',
+                        position: 2,
+                        name: this.views()[0]!.category!.name,
+                        item:
+                          SITE_ORIGIN +
+                          (Array.isArray(categoryLink(this.views()[0]!.category!.slug))
+                            ? '/' +
+                              (categoryLink(this.views()[0]!.category!.slug) as string[]).join('/')
+                            : (categoryLink(this.views()[0]!.category!.slug) as string)),
+                      },
+                    ]
+                  : []),
+                {
+                  '@type': 'ListItem',
+                  position: this.views()[0]?.category ? 3 : 2,
+                  name: product.name,
+                  item: SITE_ORIGIN + '/product/' + product.slug,
+                },
+              ],
+            },
+          ],
         });
       } else if (slug !== undefined) {
         // unknown product: render the 404 page in place (the address bar keeps the requested URL)

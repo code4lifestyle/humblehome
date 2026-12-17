@@ -37,6 +37,8 @@ export class BlogCardComponent {
   private readonly blog = inject(BlogService);
 
   protected readonly link = computed(() => ['/blog', this.post().slug]);
+  /** WebP variant generated beside every blog cover JPG. */
+  protected readonly imageWebp = computed(() => this.post().image.replace(/\.jpg$/i, '.webp'));
   protected readonly categories = computed(() =>
     this.post().categories.map((slug) => ({
       slug,

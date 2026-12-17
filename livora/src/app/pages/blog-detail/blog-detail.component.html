@@ -30,7 +30,10 @@
     <article class="post-section" [class.has-more]="nav().prev || nav().next || related().length">
       <div class="post-container">
         <figure class="post-image">
-          <img [src]="post.image" [alt]="post.title" width="1024" height="576" />
+          <picture>
+            <source [srcset]="postImageWebp()" type="image/webp" />
+            <img [src]="post.image" [alt]="post.title" width="1024" height="576" fetchpriority="high" decoding="async" />
+          </picture>
         </figure>
 
         <div class="post-content">
@@ -59,6 +62,16 @@
               }
             }
           </div>
+
+          <nav class="post-explore" aria-label="Explore Humble Home">
+            <p>
+              Explore Humble Home in Dubai:
+              <a routerLink="/furniture">custom furniture in Dubai</a> ·
+              <a routerLink="/curtains">made-to-measure curtains in Dubai</a> ·
+              <a routerLink="/marble">custom marble furniture in Dubai</a> ·
+              <a routerLink="/our-locations">visit GD-45, Dragon Mart 2</a>
+            </p>
+          </nav>
 
           <div class="post-footer">
             <div class="post-tags">

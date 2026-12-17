@@ -6,14 +6,17 @@
   <div class="media">
     <!-- decorative duplicate of the title link: one tab stop per card -->
     <a class="media-link" [routerLink]="link()" tabindex="-1" aria-hidden="true">
-      <img
+      <picture>
+        <source [srcset]="imageWebp()" type="image/webp" />
+        <img
         [src]="post().image"
         [alt]="post().title"
         width="1024"
         height="576"
         loading="lazy"
         decoding="async"
-      />
+        />
+      </picture>
     </a>
   </div>
 
