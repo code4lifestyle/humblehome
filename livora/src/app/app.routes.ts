@@ -32,6 +32,11 @@ export const routes: Routes = [
     data: {
       description:
         'Humble Home designs and makes custom furniture, curtains, and marble for homes in Dubai. Visit us at Dragon Mart 2 or call +971 55 485 0711.',
+      alternates: [
+        { hreflang: 'en-AE', href: 'https://humblehomefurniture.com/' },
+        { hreflang: 'ar-AE', href: 'https://humblehomefurniture.com/ar' },
+        { hreflang: 'x-default', href: 'https://humblehomefurniture.com/' },
+      ],
     },
     loadComponent: () => import('./pages/home/home.component').then((m) => m.HomeComponent),
   },
@@ -169,6 +174,60 @@ export const routes: Routes = [
   {
     path: 'blog/:slug',
     loadComponent: () => import('./pages/blog-detail/blog-detail.component').then((m) => m.BlogDetailComponent),
+  },
+
+  // Keyword landing pages (shared SeoLandingComponent, content in seo-landing.data.ts)
+  {
+    path: 'custom-majlis-dubai',
+    title: 'Custom Majlis Seating in Dubai',
+    data: {
+      page: 'majlis',
+      description:
+        'Custom majlis seating in Dubai, made to measure for your room — U, L and facing layouts, fabric and cushions. Humble Home, Dragon Mart 2. WhatsApp +971 55 485 0711.',
+    },
+    loadComponent: () =>
+      import('./pages/seo-landing/seo-landing.component').then((m) => m.SeoLandingComponent),
+  },
+  {
+    path: 'holiday-home-furnishing-dubai',
+    title: 'Holiday Home Furnishing in Dubai',
+    data: {
+      page: 'holiday-home',
+      description:
+        'Furnishing holiday homes and short-stay apartments in Dubai — bespoke furniture, made-to-measure curtains and marble by Humble Home, Dragon Mart 2. WhatsApp +971 55 485 0711.',
+    },
+    loadComponent: () =>
+      import('./pages/seo-landing/seo-landing.component').then((m) => m.SeoLandingComponent),
+  },
+  {
+    path: 'hotel-furniture-dubai',
+    title: 'Hotel Furniture in Dubai',
+    data: {
+      page: 'hotel',
+      description:
+        'Custom hotel furniture in Dubai — FF&E furniture, made-to-measure curtains and marble to your drawings and finish schedule. Humble Home, Dragon Mart 2. WhatsApp +971 55 485 0711.',
+    },
+    loadComponent: () =>
+      import('./pages/seo-landing/seo-landing.component').then((m) => m.SeoLandingComponent),
+  },
+  {
+    path: 'ar',
+    title: 'أثاث وستائر ورخام حسب الطلب في دبي | Humble Home',
+    data: {
+      page: 'ar',
+      lang: 'ar',
+      dir: 'rtl',
+      locale: 'ar_AE',
+      description:
+        'تصنع Humble Home أثاثًا وستائر ورخامًا حسب الطلب في دبي — تفصيل مجلس وأثاث وستائر مع القياس والتركيب. دراغون مارت 2، المدينة العالمية. واتساب +971 55 485 0711.',
+      alternates: [
+        { hreflang: 'en-AE', href: 'https://humblehomefurniture.com/' },
+        { hreflang: 'ar-AE', href: 'https://humblehomefurniture.com/ar' },
+        { hreflang: 'x-default', href: 'https://humblehomefurniture.com/' },
+      ],
+    },
+    loadComponent: () =>
+      import('./pages/seo-landing/seo-landing.component').then((m) => m.SeoLandingComponent),
   },
 
   // Content pages
