@@ -61,7 +61,9 @@ export const SITE_CONFIG: SiteConfig = {
     { label: 'Custom Curtains in Dubai', link: '/curtains' },
     { label: 'Marble Furniture in Dubai', link: '/marble' },
     { label: 'Dragon Mart 2 Shop', link: '/our-locations' },
-    { label: 'Contact Us', link: '/contact-us' },
+    { label: 'About Us', link: '/about-us' },
+      { label: 'Customer Reviews', link: '/testimonials' },
+      { label: 'Contact Us', link: '/contact-us' },
   ],
 
   footer: {
@@ -75,6 +77,8 @@ export const SITE_CONFIG: SiteConfig = {
       { label: 'Marble Furniture in Dubai', link: '/marble' },
       { label: 'Dragon Mart 2 Shop', link: '/our-locations' },
       { label: 'Blog', link: '/blog' },
+      { label: 'About Us', link: '/about-us' },
+      { label: 'Customer Reviews', link: '/testimonials' },
       { label: 'Contact Us', link: '/contact-us' },
     ],
     customerServicesTitle: 'Customer Services',
