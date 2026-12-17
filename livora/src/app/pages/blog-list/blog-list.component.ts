@@ -99,7 +99,7 @@ export class BlogListComponent {
       if (view) {
         const isBlogHome = view.pageTitle === 'Blog';
         this.pageTitle.set(
-          isBlogHome ? 'Design Stories & Home Inspiration' : `${view.pageTitle} Stories`,
+          isBlogHome ? 'Custom Furniture, Curtains & Marble Guides in Dubai' : `${view.pageTitle} Stories`,
           {
             description: isBlogHome
               ? 'Design stories and home inspiration from Humble Home in Dubai — furniture, curtains, and marble ideas.'

@@ -143,7 +143,7 @@ export const routes: Routes = [
   // Blog – list/archives share one component
   {
     path: 'blog',
-    title: 'Design Stories & Home Inspiration',
+    title: 'Custom Furniture, Curtains & Marble Guides in Dubai',
     data: {
       mode: 'blog',
       description: 'Design stories and home inspiration from Humble Home in Dubai — furniture, curtains, and marble ideas.',
@@ -174,10 +174,10 @@ export const routes: Routes = [
   // Content pages
   {
     path: 'our-locations',
-    title: 'Visit Our Showrooms in Dubai',
+    title: 'Furniture Shop in Dragon Mart 2, Dubai',
     data: {
       description:
-        'Visit Humble Home at Dragon Mart 2, International City, Dubai — GD-01, GD-45, GC-47. Call +971 55 485 0711.',
+        'Custom furniture, curtains and marble shop in Dragon Mart 2, International City, Dubai — GD-01, GD-45, GC-47. Call +971 55 485 0711.',
     },
     loadComponent: () => import('./pages/locations/locations.component').then((m) => m.LocationsComponent),
   },

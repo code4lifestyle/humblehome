@@ -23,4 +23,16 @@ Disallow: /my-account
 Disallow: /wishlist
 Disallow: /404
 
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
 Sitemap: https://humblehomefurniture.com/sitemap.xml
