@@ -19,11 +19,78 @@ export const BLOG_TAGS: BlogTag[] = [
  * order for equal dates — except the first five entries below, new original Humble Home posts dated 2026-12-07
  * ("Custom Sofa in Dubai"), 2026-12-08 ("Made-to-Measure Curtains in Dubai"), 2026-12-11
  * ("Custom Furniture for Hotels in Dubai"), 2026-12-12 ("Custom Marble Furniture in Dubai") and 2026-12-13
- * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai"),
+ * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai"),
  * written for Humble Home's own services. They are not part of the
  * original Livora set.
  */
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: 'custom-coffee-tables-dubai',
+    title: 'Custom Coffee Tables in Dubai: How to Choose the Right Size, Shape and Stone for Your Sofa',
+    excerpt:
+      'Custom coffee tables in Dubai, made to measure for your sofa and room: choose the size, shape, stone and base, with curtains in the same plan. Free consultation and site measurement at Humble Home, Dragon Mart 2.',
+    image: 'assets/images/hh-2-01.jpg',
+    date: '2026-12-17',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      { type: 'paragraph', text: 'A coffee table looks simple, but it is the piece your living room is arranged around. It sits between the sofa and the chairs, holds tea, books and the remote, and sets the distance everyone walks around. Buy one in a fixed shop size and it is often a little too high, too narrow, or too far from the sofa to reach. A custom coffee table in Dubai is made the other way round: sized to your sofa, your rug and your room first, then cut and finished to match.' },
+      { type: 'paragraph', text: 'Humble Home makes custom coffee tables in Dubai — marble, onyx and stone tables, with made-to-measure curtains and bespoke sofas planned in the same room.' },
+      { type: 'heading', text: 'Size it to the sofa, not the shop' },
+      { type: 'paragraph', text: 'Three measurements decide whether a coffee table works. Length: about two-thirds of the sofa length looks balanced and leaves room at both ends. Height: level with the sofa seat, or a little below it, so a cup is easy to reach and the table never blocks the view across the room. Distance: close enough to reach from the seat, far enough to stretch your legs and walk past.' },
+      { type: 'paragraph', text: 'In a large villa living room, a long, low table fills the centre without crowding it. In a smaller apartment, a compact round table keeps the walkway open. Measuring the room first — sofa, rug, chairs and doors — settles the size before any stone is cut.' },
+      { type: 'heading', text: 'Choose the shape for how you sit' },
+      {
+        type: 'list',
+        items: [
+          'Rectangular — the classic choice for a straight sofa; the most serving surface.',
+          'Round or oval — softer with curved and modular sofas, no sharp corners where people walk.',
+          'Organic / free-form — a sculptural stone shape that becomes the room\'s feature.',
+          'Square — suits a U-shaped or majlis arrangement, where every seat should reach the centre.',
+          'Block / plinth — a solid stone form, low and heavy-looking, for a calm, minimal room.',
+        ],
+      },
+      { type: 'paragraph', text: 'If children use the room every day, rounded corners and oval shapes are the safer, easier choice.' },
+      { type: 'heading', text: 'Choose the stone: marble, onyx or travertine' },
+      { type: 'paragraph', text: 'White marble with grey veining is bright and classic, and pairs with cream, beige and grey sofas. Honey-toned onyx is warmer and richer next to leather and dark wood. Travertine is softer and more matte, good for a calm, natural room. Dark stone makes a strong centre against pale upholstery.' },
+      { type: 'paragraph', text: 'Marble is natural, so no two pieces vein the same way. See the actual slab before it is cut, and check the veining in daylight — the pattern you approve is the pattern that arrives. The edge matters too: a straight edge is crisp, a rounded or bevelled edge is softer to touch and to walk past.' },
+      { type: 'heading', text: 'The base changes the whole look' },
+      { type: 'paragraph', text: 'A solid stone block or plinth gives weight and a sculptural feel. Slim metal legs keep the room light and show more floor, which helps a smaller space. A fluted stone base adds texture without pattern. A wood plinth warms a white marble top. Choose the base with the sofa fabric and curtain colour beside it, not from a photo alone.' },
+      { type: 'heading', text: 'Care: stone is easy if you act quickly' },
+      { type: 'paragraph', text: 'Wipe spills straight away, especially tea, coffee and citrus, use coasters under cups and mats under hot dishes, and clean with a soft cloth and clean water. Avoid harsh or acidic cleaners on natural stone. Sealed and looked after, a marble coffee table keeps its finish for years.' },
+      { type: 'heading', text: 'Plan the room as one project' },
+      { type: 'paragraph', text: 'A coffee table rarely arrives alone. The same stone family can run through the dining table, console and vanities. Curtains set the light the stone is seen in — sheers soften it by day, drapes frame it at night. Planning sofa, curtains and table together settles sizes, colours and delivery order in one go.' },
+      { type: 'heading', text: 'How it works at Humble Home' },
+      {
+        type: 'list',
+        items: [
+          'Consultation — the room, sofa and look you want.',
+          'Site visit and measurement — sofa, rug, walkways and access.',
+          'Design and selection — size, shape, stone, edge and base.',
+          'Quotation and approval — production starts only after you approve it.',
+          'Production — cut and finished to your measurements.',
+          'Delivery and installation — placed and levelled in the room.',
+          'Final handover — checked with you, stone care explained.',
+        ],
+      },
+      { type: 'paragraph', text: 'Final price depends on the stone, size, shape and base, so it is confirmed by written quotation after measurement.' },
+      { type: 'heading', text: 'Visit Humble Home' },
+      { type: 'paragraph', text: 'Visit GD-01, GD-45, GC-47, Dragon Mart 2, International City. Open Sunday to Thursday 10:00–22:00, Friday to Saturday 10:00–23:00. Call or WhatsApp +971 55 485 0711, or email enquiry@humblehomefurniture.com. Consultation is free; book a site visit to measure your living room.' },
+      { type: 'heading', text: 'Frequently asked questions' },
+      { type: 'heading', text: 'Can Humble Home make a custom coffee table in Dubai?' },
+      { type: 'paragraph', text: 'Yes — marble, onyx and stone coffee tables made to measure, in rectangular, round, oval, organic, square and block designs, with your stone, edge and base.' },
+      { type: 'heading', text: 'What size coffee table suits my sofa?' },
+      { type: 'paragraph', text: 'About two-thirds of the sofa length, level with or just below the seat height, and close enough to reach from the seat while leaving room to walk past. A site measurement settles the exact size.' },
+      { type: 'heading', text: 'Which stone is best for a coffee table?' },
+      { type: 'paragraph', text: 'White marble for a bright, classic room; honey onyx for warmth with leather and dark wood; travertine for a soft, matte, natural look. See the actual slab before it is cut, because veining is never repeated.' },
+      { type: 'heading', text: 'Round or rectangular coffee table?' },
+      { type: 'paragraph', text: 'Rectangular gives the most surface with a straight sofa. Round or oval suits curved and modular sofas and removes sharp corners where people walk.' },
+      { type: 'heading', text: 'How do I look after a marble coffee table?' },
+      { type: 'paragraph', text: 'Wipe spills straight away, use coasters and mats, clean with a soft cloth and clean water, and keep acidic cleaners off the stone.' },
+      { type: 'heading', text: 'How much does a custom coffee table cost in Dubai?' },
+      { type: 'paragraph', text: 'It depends on the stone, size, shape and base, so the final price is confirmed by written quotation after a free measurement visit.' },
+    ],
+  },
   {
     slug: 'custom-beds-dubai',
     title: 'Custom Beds in Dubai: How to Choose the Right Size, Headboard, Storage and Fabric',
