@@ -18,6 +18,14 @@ export interface SeoTags {
   imageHeight?: number;
   imageAlt?: string;
   robots?: string;
+  /** og:locale value; defaults to en_AE. */
+  locale?: string;
+  /** <html lang>; defaults to en. */
+  lang?: string;
+  /** <html dir>; defaults to ltr. */
+  dir?: string;
+  /** hreflang alternates for this page; cleared when a page sets none. */
+  alternates?: { hreflang: string; href: string }[];
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
 
@@ -87,7 +95,7 @@ export class SeoService {
     }
     this.meta.updateTag({ property: META.ogType, content: 'website' });
     this.meta.updateTag({ property: META.ogSite, content: SITE_NAME });
-    this.meta.updateTag({ property: META.ogLocale, content: 'en_AE' });
+    this.meta.updateTag({ property: META.ogLocale, content: tags.locale ?? 'en_AE' });
     this.meta.updateTag({ name: META.twCard, content: 'summary_large_image' });
     this.meta.updateTag({ name: META.twTitle, content: title });
     this.meta.updateTag({ name: META.twDescription, content: description });
@@ -96,6 +104,21 @@ export class SeoService {
       this.setJsonLd(tags.jsonLd);
     }
     this.setCanonical(url);
+    this.setAlternates(tags.alternates ?? []);
+    this.document.documentElement.setAttribute('lang', tags.lang ?? 'en');
+    this.document.documentElement.setAttribute('dir', tags.dir ?? 'ltr');
+  }
+
+  private setAlternates(alternates: { hreflang: string; href: string }[]): void {
+    const head = this.document.head;
+    head.querySelectorAll('link[rel="alternate"][hreflang]').forEach((link) => link.remove());
+    for (const alternate of alternates) {
+      const link = this.document.createElement('link');
+      link.setAttribute('rel', 'alternate');
+      link.setAttribute('hreflang', alternate.hreflang);
+      link.setAttribute('href', alternate.href);
+      head.appendChild(link);
+    }
   }
 
   private pageUrl(): string {

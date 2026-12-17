@@ -15,12 +15,28 @@ export class LivoraTitleStrategy extends TitleStrategy {
     const routeTitle = this.buildTitle(snapshot);
     let description: string | undefined;
     let robots: string | undefined;
+    let locale: string | undefined;
+    let lang: string | undefined;
+    let dir: string | undefined;
+    let alternates: SeoTags['alternates'];
     for (let route = snapshot.root; route; route = route.firstChild!) {
       if (typeof route.data['description'] === 'string') {
         description = route.data['description'];
       }
       if (typeof route.data['robots'] === 'string') {
         robots = route.data['robots'];
+      }
+      if (typeof route.data['locale'] === 'string') {
+        locale = route.data['locale'];
+      }
+      if (typeof route.data['lang'] === 'string') {
+        lang = route.data['lang'];
+      }
+      if (typeof route.data['dir'] === 'string') {
+        dir = route.data['dir'];
+      }
+      if (Array.isArray(route.data['alternates'])) {
+        alternates = route.data['alternates'];
       }
       if (!route.firstChild) {
         break;
@@ -30,6 +46,10 @@ export class LivoraTitleStrategy extends TitleStrategy {
       title: routeTitle ?? SITE_NAME,
       description,
       robots,
+      locale,
+      lang,
+      dir,
+      alternates,
     });
   }
 }
