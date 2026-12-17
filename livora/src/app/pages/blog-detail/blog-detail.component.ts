@@ -12,6 +12,7 @@ import { Router, RouterLink } from '@angular/router';
 import { BlogPost } from '@core/models';
 import { BlogService } from '@core/services/blog.service';
 import { PageTitleService } from '@core/services/page-title.service';
+import { SITE_ORIGIN } from '@core/services/seo.service';
 import { BlogCardComponent } from '@shared/components/blog-card/blog-card.component';
 import { SectionTitleComponent } from '@shared/components/section-title/section-title.component';
 
@@ -51,6 +52,11 @@ export class BlogDetailComponent {
   private readonly pageTitle = inject(PageTitleService);
 
   protected readonly post = computed(() => this.blog.bySlug(this.slug() ?? ''));
+
+  /** WebP variant generated beside every blog cover JPG (same image, smaller file). */
+  protected readonly postImageWebp = computed(() =>
+    this.post()?.image.replace(/\.jpg$/i, '.webp'),
+  );
 
   protected readonly categories = computed(() =>
     (this.post()?.categories ?? []).map((slug) => ({
@@ -103,6 +109,41 @@ export class BlogDetailComponent {
           imageWidth: 1024,
           imageHeight: 576,
           imageAlt: `${post.title} — Humble Home in Dubai`,
+          jsonLd: [
+            {
+              '@type': 'BlogPosting',
+              headline: post.title,
+              description: post.excerpt,
+              image: SITE_ORIGIN + '/' + post.image.replace(/^[/]/, ''),
+              datePublished: post.date,
+              dateModified: post.date,
+              mainEntityOfPage: SITE_ORIGIN + '/blog/' + post.slug,
+              author: post.author
+                ? { '@type': 'Person', name: post.author }
+                : { '@type': 'Organization', name: 'Humble Home', url: SITE_ORIGIN + '/' },
+              publisher: {
+                '@type': 'Organization',
+                name: 'Humble Home',
+                logo: {
+                  '@type': 'ImageObject',
+                  url: SITE_ORIGIN + '/assets/images/humble-home-logo.svg',
+                },
+              },
+            },
+            {
+              '@type': 'BreadcrumbList',
+              itemListElement: [
+                { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_ORIGIN + '/' },
+                { '@type': 'ListItem', position: 2, name: 'Blog', item: SITE_ORIGIN + '/blog' },
+                {
+                  '@type': 'ListItem',
+                  position: 3,
+                  name: post.title,
+                  item: SITE_ORIGIN + '/blog/' + post.slug,
+                },
+              ],
+            },
+          ],
         });
       } else {
         untracked(() => void this.router.navigateByUrl('/404', { skipLocationChange: true }));

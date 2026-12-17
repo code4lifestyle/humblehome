@@ -18,7 +18,7 @@ export interface SeoTags {
   imageHeight?: number;
   imageAlt?: string;
   robots?: string;
-  jsonLd?: Record<string, unknown>;
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
 
 const META = {
@@ -127,12 +127,12 @@ export class SeoService {
   }
 
   /** Insert (or replace) the page JSON-LD script. Removed again by clearJsonLd(). */
-  setJsonLd(data: Record<string, unknown>): void {
+  setJsonLd(data: Record<string, unknown> | Record<string, unknown>[]): void {
     this.clearJsonLd();
     const script = this.document.createElement('script');
     script.type = 'application/ld+json';
     script.setAttribute('data-json-ld', '');
-    script.textContent = JSON.stringify(data);
+    script.textContent = JSON.stringify(Array.isArray(data) ? { '@context': 'https://schema.org', '@graph': data } : data);
     this.document.head.appendChild(script);
   }
 
