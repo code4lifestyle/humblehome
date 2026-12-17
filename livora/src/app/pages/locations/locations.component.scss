@@ -111,3 +111,48 @@
     height: 320px;
   }
 }
+
+.locations__intro,
+.locations__services,
+.locations__faq {
+  width: 100%;
+  max-width: 860px;
+  margin: 0 auto 48px;
+  line-height: 1.75;
+
+  h2 {
+    margin: 0 0 16px;
+    font-size: 28px;
+    font-weight: 500;
+  }
+
+  a {
+    color: var(--color-accent);
+    font-weight: 600;
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+      text-decoration: underline;
+    }
+  }
+}
+
+.locations__services ul {
+  margin: 0 0 16px;
+  padding-left: 20px;
+
+  li {
+    margin-bottom: 10px;
+  }
+
+  span {
+    display: block;
+  }
+}
+
+.locations__qa h3 {
+  margin: 24px 0 8px;
+  font-size: 19px;
+  line-height: 1.4;
+}

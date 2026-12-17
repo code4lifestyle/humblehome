@@ -22,6 +22,11 @@ export interface CategoryContentFaq {
   answer: string;
 }
 
+export interface CategoryContentLink {
+  label: string;
+  href: string;
+}
+
 export interface CategoryContent {
   slug: 'furniture' | 'curtains' | 'marble';
   /** Keyword heading shown as the page H1. */
@@ -31,13 +36,15 @@ export interface CategoryContent {
   introText: string;
   sections: CategoryContentSection[];
   faqs: CategoryContentFaq[];
+  /** Internal links to relevant blog guides, the other collections and /our-locations. */
+  links: CategoryContentLink[];
   /** WhatsApp quote link, prefilled per collection. */
   whatsappHref: string;
   whatsappText: string;
 }
 
 const SHOWROOMS =
-  'Visit us at Dragon Mart 2, International City, Dubai — showrooms GD-01, GD-45 and GC-47. We are open 7 days: Sunday to Thursday 10 AM–10 PM, Friday and Saturday 10 AM–11 PM. Call +971 55 485 0711 or email enquiry@humblehomefurniture.com.';
+  'Visit us at Dragon Mart 2, International City, Dubai — our office is GD-45 and our workshop is GD-01. We are open 7 days: Sunday to Thursday 10:00–22:00, Friday and Saturday 10:00–23:00. Call +971 55 485 0711 or email enquiry@humblehomefurniture.com.';
 
 export const CATEGORY_CONTENT: Record<'furniture' | 'curtains' | 'marble', CategoryContent> = {
   furniture: {
@@ -46,7 +53,7 @@ export const CATEGORY_CONTENT: Record<'furniture' | 'curtains' | 'marble', Categ
     eyebrow: 'Bespoke Furniture',
     introTitle: 'Made for Your Space',
     introText:
-      'From statement pieces to practical storage, our furniture is designed around the way you live. We create custom furniture to your preferred dimensions, materials, colors, finishes, and style, giving you the freedom to create something truly yours.',
+      'Humble Home makes bespoke furniture in Dubai to your size, fabric and finish — sofas, beds, dining sets and storage, designed and made to order. Prices on this page are shown as “From AED” starting prices; your final price depends on size, fabric and finish and is confirmed in a written quotation after a free consultation and measurement. Visit our office at GD-45 or workshop at GD-01, Dragon Mart 2, International City, Dubai — open Sunday–Thursday 10:00–22:00 and Friday–Saturday 10:00–23:00 — or call +971 55 485 0711.',
     sections: [
       {
         heading: 'Furniture made for your home, not for a warehouse shelf',
@@ -84,10 +91,10 @@ export const CATEGORY_CONTENT: Record<'furniture' | 'curtains' | 'marble', Categ
         ],
       },
       {
-        heading: 'Visit our showrooms at Dragon Mart 2',
+        heading: 'Visit us at Dragon Mart 2, International City',
         paragraphs: [
           SHOWROOMS,
-          'If you are not sure where to start, start with a visit. Walk through the showrooms, sit on the pieces, feel the fabrics and talk to the team about your room. Bring your room measurements and a photo of the space if you have them — it makes the free consultation faster and the quotation more accurate. You can also message us on WhatsApp first and send photos of your room; we will take it from there.',
+          'If you are not sure where to start, start with a visit. Walk through, sit on the pieces, feel the fabrics and talk to the team about your room. Bring your room measurements and a photo of the space if you have them — it makes the free consultation faster and the quotation more accurate. You can also message us on WhatsApp first and send photos of your room; we will take it from there.',
         ],
       },
     ],
@@ -95,7 +102,7 @@ export const CATEGORY_CONTENT: Record<'furniture' | 'curtains' | 'marble', Categ
       {
         question: 'How much does custom furniture cost in Dubai?',
         answer:
-          'Every piece is priced by written quotation, because it is made to your size, design and materials. It starts with a free consultation and measurement, after which you receive a clear written quotation based on your selected design and materials. You approve the quotation before production starts, so there are no surprises. Message us on WhatsApp with your room size and what you need, and we will take it from there.',
+          'Prices on this page are “From AED” starting prices. Every piece is then priced by written quotation, because it is made to your size, fabric and finish. It starts with a free consultation and measurement, after which you receive a clear written quotation based on your selected design and materials. You approve the quotation before production starts, so there are no surprises. Message us on WhatsApp with your room size and what you need, and we will take it from there.',
       },
       {
         question: 'How long does custom furniture take?',
@@ -115,8 +122,23 @@ export const CATEGORY_CONTENT: Record<'furniture' | 'curtains' | 'marble', Categ
       {
         question: 'Do I need to visit the showroom first?',
         answer:
-          'No. You can book a free consultation and our team will visit your space, take accurate measurements and understand what you need. Or visit our showrooms at Dragon Mart 2, International City, Dubai — GD-01, GD-45 and GC-47 — open 7 days. You can also start on WhatsApp by sending photos of your room.',
+          'No. You can book a free consultation and our team will visit your space, take accurate measurements and understand what you need. Or visit us at Dragon Mart 2, International City, Dubai — office GD-45, workshop GD-01 — open 7 days. You can also start on WhatsApp by sending photos of your room.',
       },
+      {
+        question: 'Where can I see custom furniture in Dubai?',
+        answer:
+          'At Humble Home in Dragon Mart 2, International City, Dubai — our office is GD-45 and our workshop is GD-01. We are open 7 days: Sunday to Thursday 10:00–22:00, Friday and Saturday 10:00–23:00. Call +971 55 485 0711 or email enquiry@humblehomefurniture.com before you come if you want to discuss a specific piece.',
+      },
+    ],
+    links: [
+      { label: 'Custom sofa guide: choosing size, fabric and shape', href: '/blog/custom-sofa-dubai-choosing-size-fabric-shape' },
+      { label: 'Custom majlis seating in Dubai', href: '/blog/custom-majlis-seating-dubai' },
+      { label: 'Custom beds in Dubai', href: '/blog/custom-beds-dubai' },
+      { label: 'Custom dining tables in Dubai', href: '/blog/custom-dining-tables-dubai' },
+      { label: 'Custom coffee tables in Dubai', href: '/blog/custom-coffee-tables-dubai' },
+      { label: 'Made-to-measure curtains in Dubai', href: '/curtains' },
+      { label: 'Marble furniture and natural stone in Dubai', href: '/marble' },
+      { label: 'Visit us at Dragon Mart 2, International City', href: '/our-locations' },
     ],
     whatsappHref:
       'https://wa.me/971554850711?text=Hello%20Humble%20Home%2C%20I%20would%20like%20a%20quote%20for%20custom%20furniture.',
@@ -129,7 +151,7 @@ export const CATEGORY_CONTENT: Record<'furniture' | 'curtains' | 'marble', Categ
     eyebrow: 'Curtains',
     introTitle: 'Made to Measure. Made for Your Home.',
     introText:
-      'The right curtains can transform the atmosphere of an entire room. We offer custom-made curtains tailored to your windows, interior style, and lifestyle — from light and airy sheers to luxurious blackout and layered curtains.',
+      'Humble Home makes made-to-measure curtains in Dubai — sheer, blackout, wave, roller and pleated — measured, sewn and installed by our own team. Prices on this page are shown as “From AED” starting prices; your final price depends on size, fabric and finish and is confirmed in a written quotation after a free consultation and measurement. Visit our office at GD-45 or workshop at GD-01, Dragon Mart 2, International City, Dubai — open Sunday–Thursday 10:00–22:00 and Friday–Saturday 10:00–23:00 — or call +971 55 485 0711.',
     sections: [
       {
         heading: 'Curtains that fit your windows — and your room',
@@ -167,7 +189,7 @@ export const CATEGORY_CONTENT: Record<'furniture' | 'curtains' | 'marble', Categ
         ],
       },
       {
-        heading: 'Visit our showrooms at Dragon Mart 2',
+        heading: 'Visit us at Dragon Mart 2, International City',
         paragraphs: [
           SHOWROOMS,
           'If you are not sure where to start, start with a visit. See the fabrics, feel the weight of the cloth, and see how each heading hangs. Bring your window measurements and a photo of the room if you have them — it makes the free consultation faster and the quotation more accurate. You can also message us on WhatsApp first and send photos of your windows; we will take it from there.',
@@ -178,7 +200,7 @@ export const CATEGORY_CONTENT: Record<'furniture' | 'curtains' | 'marble', Categ
       {
         question: 'How much do custom curtains cost in Dubai?',
         answer:
-          'Every set is priced by written quotation, because it is made to your window size, fabric and heading. It starts with a free consultation and measurement, after which you receive a clear written quotation based on your selected design and materials. You approve the quotation before anything is made. Message us on WhatsApp with your window size and what you need, and we will take it from there.',
+          'Prices on this page are “From AED” starting prices. Every set is then priced by written quotation, because it is made to your window size, fabric and finish. It starts with a free consultation and measurement, after which you receive a clear written quotation based on your selected design and materials. You approve the quotation before anything is made. Message us on WhatsApp with your window size and what you need, and we will take it from there.',
       },
       {
         question: 'How do I measure my windows for curtains?',
@@ -200,6 +222,18 @@ export const CATEGORY_CONTENT: Record<'furniture' | 'curtains' | 'marble', Categ
         answer:
           'Yes. You choose the fabric, colour, heading, lining and finish with our team, and we help you match them to your walls, floor and furniture. Bring a photo of the room, or a fabric sample from your sofa or cushions, and we will work from that.',
       },
+      {
+        question: 'Where can I see curtain fabrics in Dubai?',
+        answer:
+          'At Humble Home in Dragon Mart 2, International City, Dubai — our office is GD-45 and our workshop is GD-01. See the fabrics and how each heading hangs, then book a free measurement at your home. We are open 7 days: Sunday to Thursday 10:00–22:00, Friday and Saturday 10:00–23:00. Call +971 55 485 0711 or email enquiry@humblehomefurniture.com.',
+      },
+    ],
+    links: [
+      { label: 'Made-to-measure curtains in Dubai: guide', href: '/blog/made-to-measure-curtains-dubai' },
+      { label: 'Furnishing a whole villa in Dubai', href: '/blog/furnishing-whole-villa-dubai' },
+      { label: 'Bespoke furniture in Dubai', href: '/furniture' },
+      { label: 'Marble furniture and natural stone in Dubai', href: '/marble' },
+      { label: 'Visit us at Dragon Mart 2, International City', href: '/our-locations' },
     ],
     whatsappHref:
       'https://wa.me/971554850711?text=Hello%20Humble%20Home%2C%20I%20would%20like%20a%20quote%20for%20custom%20curtains.',
@@ -212,7 +246,7 @@ export const CATEGORY_CONTENT: Record<'furniture' | 'curtains' | 'marble', Categ
     eyebrow: 'Marble & Natural Stone',
     introTitle: 'Naturally Unique',
     introText:
-      'No two pieces of natural stone are exactly alike. We offer carefully selected marble and natural stone for furniture, surfaces, and statement pieces — bringing natural character and timeless elegance into your home.',
+      'Humble Home makes marble furniture and natural stone pieces in Dubai — tables, kitchen islands, consoles and surfaces — cut and finished to your size from a slab you choose with our team. Prices on this page are shown as “From AED” starting prices; your final price depends on size, stone and finish and is confirmed in a written quotation after a free consultation and measurement. Visit our office at GD-45 or workshop at GD-01, Dragon Mart 2, International City, Dubai — open Sunday–Thursday 10:00–22:00 and Friday–Saturday 10:00–23:00 — or call +971 55 485 0711.',
     sections: [
       {
         heading: 'Natural stone, chosen slab by slab',
@@ -250,7 +284,7 @@ export const CATEGORY_CONTENT: Record<'furniture' | 'curtains' | 'marble', Categ
         ],
       },
       {
-        heading: 'Visit our showrooms at Dragon Mart 2',
+        heading: 'Visit us at Dragon Mart 2, International City',
         paragraphs: [
           SHOWROOMS,
           'If you are not sure where to start, start with a visit. See the stone, feel the finish, and talk to the team about your room. Bring your measurements and a photo of the space if you have them — it makes the free consultation faster and the quotation more accurate. You can also message us on WhatsApp first and send photos of your room; we will take it from there.',
@@ -261,7 +295,7 @@ export const CATEGORY_CONTENT: Record<'furniture' | 'curtains' | 'marble', Categ
       {
         question: 'How much does a marble table cost in Dubai?',
         answer:
-          'Every piece is priced by written quotation, because it depends on the stone you choose, the size and the finish. It starts with a free consultation and measurement, after which you receive a clear written quotation based on your selected stone and design. You approve the quotation before anything is made. Message us on WhatsApp with your size and what you need, and we will take it from there.',
+          'Prices on this page are “From AED” starting prices. Every piece is then priced by written quotation, because it depends on the stone you choose, the size and the finish. It starts with a free consultation and measurement, after which you receive a clear written quotation based on your selected stone and design. You approve the quotation before anything is made. Message us on WhatsApp with your size and what you need, and we will take it from there.',
       },
       {
         question: 'Is every marble piece really different?',
@@ -283,6 +317,19 @@ export const CATEGORY_CONTENT: Record<'furniture' | 'curtains' | 'marble', Categ
         answer:
           'Yes — that is the point of working with natural stone to order. A table, island, console or surface is cut and finished to your size, so it fits the room it was made for instead of leaving gaps or blocking a walkway.',
       },
+      {
+        question: 'Where can I see marble slabs in Dubai?',
+        answer:
+          'At Humble Home in Dragon Mart 2, International City, Dubai — our office is GD-45 and our workshop is GD-01. You choose your slab with our team, so you see the veining and colour before anything is cut. We are open 7 days: Sunday to Thursday 10:00–22:00, Friday and Saturday 10:00–23:00. Call +971 55 485 0711 or email enquiry@humblehomefurniture.com.',
+      },
+    ],
+    links: [
+      { label: 'Custom marble furniture in Dubai: guide', href: '/blog/custom-marble-furniture-dubai' },
+      { label: 'Custom coffee tables in Dubai', href: '/blog/custom-coffee-tables-dubai' },
+      { label: 'Custom dining tables in Dubai', href: '/blog/custom-dining-tables-dubai' },
+      { label: 'Bespoke furniture in Dubai', href: '/furniture' },
+      { label: 'Made-to-measure curtains in Dubai', href: '/curtains' },
+      { label: 'Visit us at Dragon Mart 2, International City', href: '/our-locations' },
     ],
     whatsappHref:
       'https://wa.me/971554850711?text=Hello%20Humble%20Home%2C%20I%20would%20like%20a%20quote%20for%20marble.',

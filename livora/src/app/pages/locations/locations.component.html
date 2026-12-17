@@ -3,6 +3,26 @@
 
   <section class="locations__body">
     <div class="container">
+      <div class="locations__intro">
+        <p>
+          Humble Home is a bespoke furniture, curtains and marble studio at Dragon Mart 2,
+          International City, Dubai. Our office is <strong>GD-45</strong> and our workshop is
+          <strong>GD-01</strong>, both inside Dragon Mart 2. We are open 7 days — Sunday to
+          Thursday 10:00–22:00 and Friday and Saturday 10:00–23:00. Call
+          <a href="tel:+971554850711">+971 55 485 0711</a> or email
+          <a href="mailto:enquiry@humblehomefurniture.com">enquiry@humblehomefurniture.com</a>.
+        </p>
+        <p>
+          Visit us to sit on the furniture, feel the curtain fabrics and see marble and natural
+          stone before you order. Everything is made to your size, fabric and finish, with prices
+          shown as “From AED” starting prices and your final price confirmed in a written
+          quotation after a free consultation and measurement at your home. If you are coming from
+          elsewhere in Dubai, search “Dragon Mart 2, International City” in your maps app, or use
+          the map and “Get directions” links below — and call us on +971 55 485 0711 if you need
+          help finding GD-45 or GD-01 once you arrive.
+        </p>
+      </div>
+
       <h2 class="locations__heading">Shops</h2>
 
       <ul class="locations__shops">
@@ -13,13 +33,15 @@
                 <img
                   class="locations__photo"
                   [src]="shop.image"
-                  [alt]="shop.name + ' showroom'"
+                  [alt]="shop.alt"
                   width="640"
                   height="480"
+                  loading="lazy"
+                  decoding="async"
                 />
               }
               <address>
-                <span class="locations__number">{{ shop.name }}</span>
+                <span class="locations__number">{{ shop.name }} · {{ shop.role }}</span>
                 <span>{{ shop.address }}</span>
                 @if (shop.phone) {
                   <a class="locations__meta" [href]="shop.phoneHref">{{ shop.phone }}</a>
@@ -43,7 +65,36 @@
         }
       </ul>
 
+      <div class="locations__services">
+        <h2>What we make at Dragon Mart 2</h2>
+        <ul>
+          @for (service of services; track service.href) {
+            <li>
+              <a [routerLink]="service.href">{{ service.label }}</a>
+              <span>{{ service.text }}</span>
+            </li>
+          }
+        </ul>
+        <p>
+          Not sure where to start? Read our
+          <a routerLink="/blog/custom-sofa-dubai-choosing-size-fabric-shape">custom sofa guide</a>,
+          <a routerLink="/blog/made-to-measure-curtains-dubai">curtains guide</a> or
+          <a routerLink="/blog/custom-marble-furniture-dubai">marble guide</a>, then visit us or
+          book a free consultation at your home.
+        </p>
+      </div>
+
       <a class="btn-default btn-plain" routerLink="/contact-us">Book a Free Visit</a>
+
+      <div class="locations__faq">
+        <h2>Frequently asked questions</h2>
+        @for (faq of faqs; track faq.question) {
+          <div class="locations__qa">
+            <h3>{{ faq.question }}</h3>
+            <p>{{ faq.answer }}</p>
+          </div>
+        }
+      </div>
 
       <div class="locations__map">
         <iframe
