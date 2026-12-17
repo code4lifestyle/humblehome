@@ -16,7 +16,7 @@
       <div class="product__columns">
         <app-product-gallery
           [images]="view.product.images"
-          [alt]="view.product.name"
+          [alt]="view.product.name + ' by Humble Home in Dubai'"
           [badge]="badge()"
           [variation]="variation()"
         />
@@ -24,6 +24,20 @@
       </div>
 
       <app-product-tabs class="product__tabs" [product]="view.product" />
+
+      <nav class="product__guides" aria-label="Guides and related services">
+        <h2>Planning your piece?</h2>
+        <p>
+          Every Humble Home piece is made to your size, fabric and finish. Prices are shown as
+          “From AED” starting prices; your final price is confirmed in a written quotation after
+          a free consultation and measurement.
+        </p>
+        <ul>
+          @for (guide of view.guides; track guide.href) {
+            <li><a [routerLink]="guide.href">{{ guide.label }}</a></li>
+          }
+        </ul>
+      </nav>
     </div>
 
     @if (view.related.length) {

@@ -187,6 +187,15 @@
             }
           </div>
 
+          <nav class="category-content__links" aria-label="Guides and related services">
+            <h2>Guides and related services</h2>
+            <ul>
+              @for (link of content.links; track link.href) {
+                <li><a [routerLink]="link.href">{{ link.label }}</a></li>
+              }
+            </ul>
+          </nav>
+
           <div class="category-content__cta">
             <p>{{ content.whatsappText }}</p>
             <a

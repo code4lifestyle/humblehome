@@ -27,7 +27,7 @@
     @for (tile of data().tiles; track tile.title) {
       <a class="mega__tile" [routerLink]="tile.link">
         <span class="mega__image"
-          ><img [src]="tile.image" alt="" width="228" height="178" loading="lazy"
+          ><img [src]="tile.image" [alt]="tile.title + ' by Humble Home in Dubai'" width="228" height="178" loading="lazy"
         /></span>
         <span class="mega__tile-title">{{ tile.title }}</span>
         <span class="mega__tile-text">{{ tile.text }}</span>

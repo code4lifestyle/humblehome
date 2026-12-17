@@ -78,6 +78,7 @@ export class ProductDetailComponent implements OnDestroy {
         product,
         category: categorySlug ? this.catalog.categoryBySlug(categorySlug) : undefined,
         related: this.catalog.related(product, 3),
+        guides: guideLinks(product),
       },
     ];
   });
@@ -176,4 +177,45 @@ export class ProductDetailComponent implements OnDestroy {
       }
     });
   }
+}
+
+/** Internal links from a product to its service collection, relevant blog guides and the shop. */
+function guideLinks(product: Product): { label: string; href: string }[] {
+  const name = product.name.toLowerCase();
+  const cats = product.categories;
+  const locations = { label: 'Visit us at Dragon Mart 2, International City', href: '/our-locations' };
+  if (cats.includes('curtains')) {
+    return [
+      { label: 'Made-to-measure curtains in Dubai', href: '/curtains' },
+      { label: 'Curtains guide: fabric, heading and measuring', href: '/blog/made-to-measure-curtains-dubai' },
+      { label: 'Bespoke furniture in Dubai', href: '/furniture' },
+      locations,
+    ];
+  }
+  if (cats.includes('marble')) {
+    return [
+      { label: 'Marble furniture and natural stone in Dubai', href: '/marble' },
+      { label: 'Custom marble furniture guide', href: '/blog/custom-marble-furniture-dubai' },
+      name.includes('coffee')
+        ? { label: 'Custom coffee tables in Dubai', href: '/blog/custom-coffee-tables-dubai' }
+        : { label: 'Custom dining tables in Dubai', href: '/blog/custom-dining-tables-dubai' },
+      locations,
+    ];
+  }
+  const guide = name.includes('majlis')
+    ? { label: 'Custom majlis seating in Dubai', href: '/blog/custom-majlis-seating-dubai' }
+    : name.includes('bed')
+      ? { label: 'Custom beds in Dubai', href: '/blog/custom-beds-dubai' }
+      : name.includes('dining')
+        ? { label: 'Custom dining tables in Dubai', href: '/blog/custom-dining-tables-dubai' }
+        : name.includes('coffee')
+          ? { label: 'Custom coffee tables in Dubai', href: '/blog/custom-coffee-tables-dubai' }
+          : { label: 'Custom sofa guide: size, fabric and shape', href: '/blog/custom-sofa-dubai-choosing-size-fabric-shape' };
+  return [
+    { label: 'Bespoke furniture in Dubai', href: '/furniture' },
+    guide,
+    { label: 'Made-to-measure curtains in Dubai', href: '/curtains' },
+    { label: 'Marble furniture and natural stone in Dubai', href: '/marble' },
+    locations,
+  ];
 }

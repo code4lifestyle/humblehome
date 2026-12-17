@@ -70,6 +70,25 @@ $filter-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' 
     line-height: 1.4;
   }
 
+  .category-content__links {
+    ul {
+      margin: 0;
+      padding-left: 20px;
+      line-height: 2;
+    }
+
+    a {
+      color: var(--color-accent);
+      font-weight: 600;
+      text-decoration: none;
+
+      &:hover,
+      &:focus-visible {
+        text-decoration: underline;
+      }
+    }
+  }
+
   .category-content__cta {
     margin-top: 48px;
     padding: 32px;
