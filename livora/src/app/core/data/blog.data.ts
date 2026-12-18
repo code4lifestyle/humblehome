@@ -19,11 +19,78 @@ export const BLOG_TAGS: BlogTag[] = [
  * order for equal dates — except the first five entries below, new original Humble Home posts dated 2026-12-07
  * ("Custom Sofa in Dubai"), 2026-12-08 ("Made-to-Measure Curtains in Dubai"), 2026-12-11
  * ("Custom Furniture for Hotels in Dubai"), 2026-12-12 ("Custom Marble Furniture in Dubai") and 2026-12-13
- * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai"),
+ * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai"),
  * written for Humble Home's own services. They are not part of the
  * original Livora set.
  */
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: 'custom-dining-chairs-dubai',
+    title: 'Custom Dining Chairs in Dubai: How to Choose Comfort, Fabric and Size for Your Table',
+    excerpt:
+      'Custom dining chairs in Dubai, made to measure for your table and room: choose seat height, back shape, fabric and leg finish, with marble tables and curtains in the same plan. Free consultation at Humble Home, Dragon Mart 2.',
+    image: 'assets/images/hh-2-11.jpg',
+    date: '2026-12-18',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      { type: 'paragraph', text: 'A dining table gets the attention, but the chairs decide whether people stay at it. A chair too low, too hard or too wide makes every meal shorter. Buy chairs separately and seat height, arm height and width are guesswork. Custom dining chairs in Dubai are measured against your table and room first, then upholstered in your chosen fabric and finish.' },
+      { type: 'paragraph', text: 'Humble Home makes custom dining chairs in Dubai — boucle and velvet chairs for marble and stone tables, with curtains planned in the same room.' },
+      { type: 'heading', text: 'Start with the table, not the chair' },
+      { type: 'paragraph', text: 'Three measurements decide whether a chair works. Seat height: comfortably below the table top, with leg room under the apron. Width: enough table edge per person to eat without touching elbows, so chair count must match table length. Clearance: room behind each chair to pull it out and walk past, which matters most in apartment dining corners.' },
+      { type: 'paragraph', text: 'If you own the table, measure its top height, apron height and length first. If the table is also being made, design both together so heights, widths and legs never clash.' },
+      { type: 'heading', text: 'Choose the back shape for how long you sit' },
+      {
+        type: 'list',
+        items: [
+          'Curved / barrel back — wraps around you, comfortable for long dinners, looks soft with round and oval tables.',
+          'High back — formal and supportive, good for long dining rooms and classic marble sets.',
+          'Low back — keeps sight lines open in open-plan rooms and slides neatly under many tables.',
+          'Armless — the easiest fit where space is tight, and the simplest to move in and out.',
+          'With arms — relaxed for the two end chairs; check the arm height clears the table apron.',
+        ],
+      },
+      { type: 'paragraph', text: 'Armless chairs along the sides with two armchairs at the ends is a balanced set. Sit in the shape before committing — back angle and seat depth are felt, not seen in a photo.' },
+      { type: 'heading', text: 'Choose the fabric: boucle, velvet or woven' },
+      { type: 'paragraph', text: 'Cream boucle is soft and calm next to marble. Velvet, such as rose or deep green, is richer with gold or dark legs. A tight woven fabric is most forgiving for daily family use and hides marks better than plain pale cloth.' },
+      { type: 'paragraph', text: 'For children and daily meals, choose a mid-tone woven fabric. For a formal guest dining room, boucle and velvet give the finish. See samples in your own light, next to the table stone and curtains, before the set is cut.' },
+      { type: 'heading', text: 'Legs and frame: the part that must last' },
+      { type: 'paragraph', text: 'Dining chairs take full body weight on four legs, thousands of times, so frame and joints matter more than fabric. Sit, shift your weight, and lift the chair — a well-built one feels solid. Leg finish sets the style: black sharpens cream, gold warms marble, wood softens a family room.' },
+      { type: 'heading', text: 'How many chairs does your table really seat?' },
+      { type: 'paragraph', text: 'Count by comfort, not squeezing. A round table suits four to six curved chairs; a long table seats six to eight with room to serve. Two extra matching chairs stored elsewhere beat a crowded set every day.' },
+      { type: 'heading', text: 'Plan the dining room as one project' },
+      { type: 'paragraph', text: 'Chairs, table and curtains are seen together. The same stone can run from dining table to coffee table. Curtains set the light the fabric is seen in. Choosing fabric, stone and curtain colour in one plan settles the room in one decision.' },
+      { type: 'heading', text: 'How it works at Humble Home' },
+      {
+        type: 'list',
+        items: [
+          'Consultation — the table, room and look you want.',
+          'Site visit and measurement — table size, chair count and walkway clearance.',
+          'Design and selection — back shape, fabric, leg finish and seat height.',
+          'Quotation and approval — production starts only after you approve it.',
+          'Production — made to your measurements and chosen fabric.',
+          'Delivery and installation — placed and checked around your table.',
+          'Final handover — checked with you, fabric care explained.',
+        ],
+      },
+      { type: 'paragraph', text: 'Final price depends on the chair design, fabric, leg finish and number of chairs, so it is confirmed by written quotation after measurement.' },
+      { type: 'heading', text: 'Visit Humble Home' },
+      { type: 'paragraph', text: 'Visit GD-01, GD-45, GC-47, Dragon Mart 2, International City. Sunday–Thursday 10:00–22:00, Friday–Saturday 10:00–23:00. Call or WhatsApp +971 55 485 0711, or email enquiry@humblehomefurniture.com. Consultation is free.' },
+      { type: 'heading', text: 'Frequently asked questions' },
+      { type: 'heading', text: 'Can Humble Home make custom dining chairs in Dubai?' },
+      { type: 'paragraph', text: 'Yes — upholstered dining chairs made to measure for your table, in boucle, velvet and woven fabrics, with your back shape, seat height and leg finish.' },
+      { type: 'heading', text: 'How do I choose the right dining chair size?' },
+      { type: 'paragraph', text: 'Match seat height to table top and apron, give each person enough table edge, and leave room to pull chairs out. A site measurement settles size and count.' },
+      { type: 'heading', text: 'Which fabric is best for dining chairs?' },
+      { type: 'paragraph', text: 'Boucle for a soft, calm look with marble; velvet for a rich, formal set; a mid-tone woven fabric for daily family use, because it hides marks better than plain white.' },
+      { type: 'heading', text: 'Can I order chairs for a table I already own?' },
+      { type: 'paragraph', text: 'Yes. Measure the table top height, apron height and length, or book a free site visit and Humble Home will measure it and design chairs to fit.' },
+      { type: 'heading', text: 'How many dining chairs should I buy?' },
+      { type: 'paragraph', text: 'As many as the table seats comfortably — usually four to six for a round table and six to eight for a long table — with walkway clearance behind every chair.' },
+      { type: 'heading', text: 'How much do custom dining chairs cost in Dubai?' },
+      { type: 'paragraph', text: 'It depends on the design, fabric, leg finish and number of chairs, so the final price is confirmed by written quotation after a free measurement visit.' },
+    ],
+  },
   {
     slug: 'custom-coffee-tables-dubai',
     title: 'Custom Coffee Tables in Dubai: How to Choose the Right Size, Shape and Stone for Your Sofa',
