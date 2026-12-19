@@ -19,11 +19,93 @@ export const BLOG_TAGS: BlogTag[] = [
  * order for equal dates — except the first five entries below, new original Humble Home posts dated 2026-12-07
  * ("Custom Sofa in Dubai"), 2026-12-08 ("Made-to-Measure Curtains in Dubai"), 2026-12-11
  * ("Custom Furniture for Hotels in Dubai"), 2026-12-12 ("Custom Marble Furniture in Dubai") and 2026-12-13
- * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai"),
+ * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai") and 2026-12-19 ("Blackout Curtains in Dubai"),
  * written for Humble Home's own services. They are not part of the
  * original Livora set.
  */
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: 'blackout-curtains-dubai',
+    title: 'Blackout Curtains in Dubai: How to Make a Bedroom Dark, Cool and Quiet',
+    excerpt:
+      'Blackout curtains in Dubai, made to measure for bedrooms and media rooms: choose the lining, heading, track position and sheer layer so light does not leak at the edges. Free consultation at Humble Home, Dragon Mart 2.',
+    image: 'assets/images/hh-1-13-600x600.jpg',
+    date: '2026-12-19',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      { type: 'paragraph', text: "Dubai light is strong and starts early. A bedroom facing the sunrise, a nursery, or a media room needs the light stopped, not just softened. Blackout curtains in Dubai do that when the cloth blocks the light and the fitting stops it leaking around the edges." },
+      { type: 'paragraph', text: "Humble Home makes made-to-measure blackout curtains in Dubai — sheer, blackout, wave and pleated — measured, sewn and installed by our own team, with bedroom furniture and marble planned in the same room if you want it." },
+      { type: 'heading', text: "How a curtain becomes blackout" },
+      { type: 'paragraph', text: "There are two ways. A blackout lining is sewn behind the face fabric you choose, so the room side can be any colour or texture while the lining does the darkening. Or the face fabric itself is a dense, room-darkening cloth, like a heavy velvet or a thick woven drape." },
+      { type: 'paragraph', text: "A lining is usually the safer bedroom choice, because you are not forced into a dark colour to get a dark room. A pale taupe drape with a blackout lining looks calm in the day and still closes the room down at night. Hold fabric and lining together against your own window before deciding." },
+      { type: 'heading', text: "The fitting decides how dark the room gets" },
+      { type: 'paragraph', text: "Most light escapes around the cloth: at the top, sides, centre and hem. Ready-made curtains often fail here — too narrow, too short, hung too low. Made-to-measure blackout curtains fix the edges:" },
+      {
+        type: 'list',
+        items: [
+          "Track high — close to the ceiling, so light cannot spill over the top.",
+          "Track wide — running past the window frame on both sides, so the closed curtain covers the wall edge, not just the glass.",
+          "Centre overlap — the two panels cross where they meet instead of leaving a bright line.",
+          "Floor length — finishing at the floor, not above the sill, so light does not run underneath.",
+          "Enough fullness — fabric gathered properly across the track, so folds stay closed instead of pulling flat and thin.",
+        ],
+      },
+      { type: 'heading', text: "Layer it: sheer for the day, blackout for the night" },
+      { type: 'paragraph', text: "Most bedrooms want two layers: a white sheer for daylight and privacy, the blackout drape closing over it for sleep — the combination in the photo above, taupe bedroom drapes over a full white sheer. The sheer also takes direct sun first, so the heavier fabric fades more slowly." },
+      { type: 'heading', text: "Choose the heading" },
+      {
+        type: 'list',
+        items: [
+          "Wave / ripple fold — even S-folds on a ceiling track, clean and modern, good for tall apartment windows.",
+          "Pinch pleat — tailored, structured folds, good for formal bedrooms and villas.",
+          "Eyelet — deep rounded folds on a rod, simpler and more casual; check the top gap, because rings can let light through above the fabric.",
+        ],
+      },
+      { type: 'paragraph', text: "For the darkest room, a ceiling track with wave or pleated heading usually beats a rod, because the fabric starts higher and closer to the wall." },
+      { type: 'heading', text: "Blackout is also about heat and quiet" },
+      { type: 'paragraph', text: "A lined, heavy curtain also holds back sun heat at the glass, so the room stays cooler, and softens street noise a little. On a west-facing bedroom the difference is felt every afternoon." },
+      { type: 'heading', text: "Which rooms need blackout?" },
+      {
+        type: 'list',
+        items: [
+          "Bedrooms facing sunrise or street lights, and nurseries for daytime naps.",
+          "Media and cinema rooms where screen glare ruins the picture.",
+          "Guest rooms where guests sleep at odd hours.",
+          "Living rooms with strong afternoon sun — layered, so blackout is there when needed.",
+        ],
+      },
+      { type: 'heading', text: "How it works at Humble Home" },
+      {
+        type: 'list',
+        items: [
+          "Consultation — the room, the light problem and the look you want.",
+          "Site visit and measurement — window width, drop, track position and side clearance.",
+          "Design and selection — face fabric, blackout lining, heading and sheer layer.",
+          "Quotation and approval — production starts only after you approve it.",
+          "Production — sewn to your measurements.",
+          "Delivery and installation — track fitted, curtains hung and dressed.",
+          "Final handover — checked with you, care explained.",
+        ],
+      },
+      { type: 'paragraph', text: "Final price depends on the window size, fabric, lining, heading and track, so it is confirmed by written quotation after measurement." },
+      { type: 'heading', text: "Visit Humble Home" },
+      { type: 'paragraph', text: "Visit GD-01, GD-45, GC-47, Dragon Mart 2, International City. Sunday–Thursday 10:00–22:00, Friday–Saturday 10:00–23:00. Call or WhatsApp +971 55 485 0711, or email enquiry@humblehomefurniture.com. Consultation is free." },
+      { type: 'heading', text: "Frequently asked questions" },
+      { type: 'heading', text: "Does Humble Home make blackout curtains in Dubai?" },
+      { type: 'paragraph', text: "Yes — made-to-measure blackout curtains for bedrooms, nurseries and media rooms, measured, sewn and installed by our own team, with a sheer layer if you want soft light in the day." },
+      { type: 'heading', text: "Why is light still coming around my blackout curtains?" },
+      { type: 'paragraph', text: "Usually the fitting, not the cloth. Light leaks at the top, sides, centre and hem when the track is low or narrow, the panels do not overlap, or the drop is short. A high, wide track and floor-length panels close those gaps." },
+      { type: 'heading', text: "Blackout lining or blackout fabric — which is better?" },
+      { type: 'paragraph', text: "A blackout lining behind your chosen face fabric gives the most freedom: any colour on the room side, darkness from the lining. A dense room-darkening fabric can work too, especially in heavier drapes. Test both against your window." },
+      { type: 'heading', text: "Can blackout curtains be a light colour?" },
+      { type: 'paragraph', text: "Yes. With a blackout lining, the face fabric can be pale taupe, sand or cream and the room can still go dark when the curtains are closed." },
+      { type: 'heading', text: "Do blackout curtains help with heat?" },
+      { type: 'paragraph', text: "Yes, a lined heavy curtain holds back sun heat at the glass and helps the room stay cooler, especially on windows with strong afternoon sun. It also softens noise a little." },
+      { type: 'heading', text: "How much do blackout curtains cost in Dubai?" },
+      { type: 'paragraph', text: "It depends on the window size, fabric, lining, heading and track, so the final price is confirmed by written quotation after a free consultation and measurement." },
+    ],
+  },
   {
     slug: 'custom-dining-chairs-dubai',
     title: 'Custom Dining Chairs in Dubai: How to Choose Comfort, Fabric and Size for Your Table',
