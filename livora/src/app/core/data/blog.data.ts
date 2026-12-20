@@ -19,11 +19,92 @@ export const BLOG_TAGS: BlogTag[] = [
  * order for equal dates — except the first five entries below, new original Humble Home posts dated 2026-12-07
  * ("Custom Sofa in Dubai"), 2026-12-08 ("Made-to-Measure Curtains in Dubai"), 2026-12-11
  * ("Custom Furniture for Hotels in Dubai"), 2026-12-12 ("Custom Marble Furniture in Dubai") and 2026-12-13
- * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai") and 2026-12-19 ("Blackout Curtains in Dubai"),
+ * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai") and 2026-12-19 ("Blackout Curtains in Dubai") and 2026-12-20 ("Custom Console Tables in Dubai"),
  * written for Humble Home's own services. They are not part of the
  * original Livora set.
  */
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "custom-console-tables-dubai",
+    title: "Custom Console Tables in Dubai: How to Choose the Right Size, Stone and Shape for Your Entryway",
+    excerpt:
+      "Custom console tables in Dubai, made to measure for your entryway, hallway or living room: choose the length, depth, stone and base so the piece fits the wall and the walkway. Free consultation at Humble Home, Dragon Mart 2.",
+    image: "assets/images/hh-1-19-600x600.jpg",
+    date: '2026-12-20',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      { type: 'paragraph', text: "The entryway is the first thing guests see, and in many Dubai homes it is a blank wall with keys and shoes on the floor. A console table fixes that: a slim table against the wall that holds a mirror, a lamp, a vase and the small things you drop when you come in." },
+      { type: 'paragraph', text: "Humble Home makes custom console tables in Dubai — marble, travertine and wood — measured for your wall, made by our own team and delivered and installed in your home. Made to measure, its length, depth and height fit your entry, not a shop size." },
+      { type: 'heading', text: "Where a console table works" },
+      {
+        type: 'list',
+        items: [
+          "Entryway — under a mirror, for keys, mail and a first impression.",
+          "Hallway — a slim piece that dresses a long wall without blocking the walk.",
+          "Behind a sofa — lamps and books at sofa-back height, in an open-plan living room.",
+          "Living or dining room — against a feature wall, under art, for serving or display.",
+          "Bedroom — a narrow dressing-style console where a full vanity is too big.",
+        ],
+      },
+      { type: 'heading', text: "Get the size right first" },
+      { type: 'paragraph', text: "Measure the wall, then leave breathing room at both ends — a console that runs edge to edge looks squeezed. Depth is the measurement people get wrong: in a narrow entry, a deep table steals walking space and gets knocked by bags and doors. Made to measure means the depth can stay slim while the length still fills the wall." },
+      { type: 'paragraph', text: "Height should sit just below the mirror or art above it, and behind a sofa it should match the sofa back. Tell us what will live on top — lamp, vase, tray, books — and the size follows from that." },
+      { type: 'heading', text: "Choose the stone or wood" },
+      {
+        type: 'list',
+        items: [
+          "Marble — white with grey or gold veining for a bright, formal entry; every slab is different, so you choose your stone.",
+          "Travertine — warm, matte and calm, good with wood floors and neutral walls.",
+          "Marble top with a wood frame — stone where you see and touch it, warm oak below, with a drawer if you want hidden storage.",
+          "Solid wood — softer and warmer, easy to match with existing furniture.",
+        ],
+      },
+      { type: 'paragraph', text: "Stone does not wobble and handles keys and bottles better than thin veneer. Wipe spills quickly and use a tray under bottles, because acid can mark natural stone." },
+      { type: 'heading', text: "Choose the base" },
+      {
+        type: 'list',
+        items: [
+          "Slab legs — two solid stone panels, like the console in the photo above; sculptural and very steady.",
+          "Pedestal or block base — one strong form, good for a statement entry.",
+          "Slim metal or wood legs — lighter look, easier to clean under, good for small apartments.",
+          "Drawer console — one or two drawers for keys, chargers and mail, so the top stays clean.",
+        ],
+      },
+      { type: 'paragraph', text: "Check the floor too: a heavy stone console needs a level floor, and felt pads protect wood and marble flooring when the piece is placed." },
+      { type: 'heading', text: "Style it simply" },
+      { type: 'paragraph', text: "A mirror above, one lamp or vase for height, a tray for keys, and empty space — a console looks expensive when it is not crowded. In a dark entry, pale stone and a mirror bounce light back." },
+      { type: 'heading', text: "How it works at Humble Home" },
+      {
+        type: 'list',
+        items: [
+          "Consultation — the wall, the look and what the console must hold.",
+          "Site visit and measurement — wall length, walkway depth, door swing and floor level.",
+          "Design and selection — stone or wood, base shape, drawer or open, edge finish.",
+          "Quotation and approval — production starts only after you approve it.",
+          "Production — cut and finished to your measurements.",
+          "Delivery and installation — placed, levelled and checked in position.",
+          "Final handover — checked with you, care explained.",
+        ],
+      },
+      { type: 'paragraph', text: "Final price depends on the size, stone and base, so it is confirmed by written quotation after measurement." },
+      { type: 'heading', text: "Visit Humble Home" },
+      { type: 'paragraph', text: "Visit GD-01, GD-45, GC-47, Dragon Mart 2, International City. Sunday–Thursday 10:00–22:00, Friday–Saturday 10:00–23:00. Call or WhatsApp +971 55 485 0711, or email enquiry@humblehomefurniture.com. Consultation is free." },
+      { type: 'heading', text: "Frequently asked questions" },
+      { type: 'heading', text: "Does Humble Home make custom console tables in Dubai?" },
+      { type: 'paragraph', text: "Yes — made-to-measure console tables in marble, travertine and wood for entryways, hallways, living rooms and behind sofas, measured, made, delivered and installed by our own team." },
+      { type: 'heading', text: "What size console table suits a narrow entryway?" },
+      { type: 'paragraph', text: "Keep the depth slim so the walkway stays clear, and use length to fill the wall instead. We measure the wall, door swing and walkway at the site visit and size the piece to that space." },
+      { type: 'heading', text: "Marble or travertine — which is better for a console?" },
+      { type: 'paragraph', text: "Marble gives a brighter, more formal look with visible veining; travertine is warmer and more matte. Both are natural stone and both need spills wiped quickly. Choose by the colours already in your entry." },
+      { type: 'heading', text: "Can a console table have a drawer?" },
+      { type: 'paragraph', text: "Yes. A wood-frame console can include one or two drawers for keys and mail, and a stone top can sit on that frame, so you get storage and a stone surface together." },
+      { type: 'heading', text: "Can you match the console to my other furniture?" },
+      { type: 'paragraph', text: "Yes — bring a photo of the room or the marble and wood you already have, and we select stone and finishes to sit with them. Curtains and other furniture for the same space can be planned together." },
+      { type: 'heading', text: "How much does a custom console table cost in Dubai?" },
+      { type: 'paragraph', text: "It depends on the length, depth, stone and base, so the final price is confirmed by written quotation after a free consultation and measurement." },
+    ],
+  },
   {
     slug: 'blackout-curtains-dubai',
     title: 'Blackout Curtains in Dubai: How to Make a Bedroom Dark, Cool and Quiet',
