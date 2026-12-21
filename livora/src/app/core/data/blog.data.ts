@@ -19,11 +19,91 @@ export const BLOG_TAGS: BlogTag[] = [
  * order for equal dates — except the first five entries below, new original Humble Home posts dated 2026-12-07
  * ("Custom Sofa in Dubai"), 2026-12-08 ("Made-to-Measure Curtains in Dubai"), 2026-12-11
  * ("Custom Furniture for Hotels in Dubai"), 2026-12-12 ("Custom Marble Furniture in Dubai") and 2026-12-13
- * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai") and 2026-12-19 ("Blackout Curtains in Dubai") and 2026-12-20 ("Custom Console Tables in Dubai"),
+ * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai") and 2026-12-19 ("Blackout Curtains in Dubai") and 2026-12-20 ("Custom Console Tables in Dubai") and 2026-12-21 ("Custom Armchairs in Dubai"),
  * written for Humble Home's own services. They are not part of the
  * original Livora set.
  */
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "custom-armchairs-dubai",
+    title: "Custom Armchairs in Dubai: How to Choose the Right Size, Fabric and Shape for Your Room",
+    excerpt:
+      "Custom armchairs in Dubai, made to measure for your living room, bedroom or reading corner: choose the width, seat depth, fabric and shape so the chair fits you and the room. Free consultation at Humble Home, Dragon Mart 2.",
+    image: "assets/images/hh-3-10-600x600.jpg",
+    date: '2026-12-21',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      { type: 'paragraph', text: "A good armchair is the seat everyone wants: one person, one corner, a book or coffee. The problem with a shop armchair is size — too wide and it eats the room, too deep and your feet do not touch the floor." },
+      { type: 'paragraph', text: "Humble Home makes custom armchairs in Dubai — accent chairs and lounge chairs made to measure for your room and your body, made by our own team and delivered and installed in your home. Width, seat depth, back height and fabric are chosen with you, not picked from a shelf." },
+      { type: 'heading', text: "Where an armchair works" },
+      {
+        type: 'list',
+        items: [
+          "Living room — one or two chairs facing or angled to the sofa, to close the seating circle.",
+          "Reading corner — by a window or lamp, with a small side table for a book and coffee.",
+          "Bedroom — a soft chair by the window or dressing area, instead of clothes on a bench.",
+          "Entry or majlis — a single statement chair that sets the colour of the room.",
+          "Hotel and office lounges — matching pairs or sets, sized to the lobby layout.",
+        ],
+      },
+      { type: 'heading', text: "Get the size right first" },
+      { type: 'paragraph', text: "Measure the space, then think about the person. Seat depth decides comfort more than width: a deep lounge seat relaxes, but a shorter person needs a shallower seat or a back cushion so their feet rest flat. Back height changes the look — low and rounded for a modern room, higher for reading. Leave walking space, and check door and lift size before ordering a wide piece." },
+      { type: 'heading', text: "Choose the shape" },
+      {
+        type: 'list',
+        items: [
+          "Rounded boucle lounge chair — soft, sculptural, like the rust chair in the photo above; good as the one colour piece in a neutral room.",
+          "Classic armchair with arms — straight or rolled arms, easier to get in and out of, good for older parents.",
+          "Curved accent chair — a wrap-around back that feels private, good for a reading corner.",
+          "Wing or high-back chair — head and shoulder support, a formal look for a study or bedroom.",
+          "Pair of matching chairs — calmer and more formal than one statement piece; plan the rug and side table with them.",
+        ],
+      },
+      { type: 'heading', text: "Choose the fabric" },
+      {
+        type: 'list',
+        items: [
+          "Boucle — textured and warm, hides everyday marks well, the current look for lounge chairs.",
+          "Velvet — rich colour and a formal feel; choose a shade that works in daylight, not only under showroom light.",
+          "Linen and woven fabric — light and calm, good with sheers and pale sofas.",
+          "Leather — easy to wipe and ages well, warmer in colour over time.",
+        ],
+      },
+      { type: 'paragraph', text: "Think about who sits there: a daily family chair needs a fabric that cleans easily; a bedroom chair can be softer and paler. Bring a photo of your sofa, rug and curtains so the colour sits with them." },
+      { type: 'heading', text: "Comfort details people forget" },
+      { type: 'paragraph', text: "Sit in the shape before you commit — back angle, arm height and cushion firmness are felt, not seen in a photo. A firm seat keeps its shape and is easier to stand from; a soft seat can sag if the foam is poor. A lumbar cushion helps on a deep seat." },
+      { type: 'heading', text: "How it works at Humble Home" },
+      {
+        type: 'list',
+        items: [
+          "Consultation — the room, who sits in the chair, and the look you want.",
+          "Site visit and measurement — space, door and lift access, sofa and rug sizes.",
+          "Design and selection — shape, fabric, cushion firmness and leg or base finish.",
+          "Quotation and approval — production starts only after you approve it.",
+          "Production — frame, foam and upholstery made to your measurements.",
+          "Delivery and installation — placed and checked in position.",
+          "Final handover — checked with you, care explained.",
+        ],
+      },
+      { type: 'paragraph', text: "Final price depends on the size, shape and fabric, so it is confirmed by written quotation after measurement." },
+      { type: 'heading', text: "Visit Humble Home" },
+      { type: 'paragraph', text: "Visit GD-01, GD-45, GC-47, Dragon Mart 2, International City. Sunday–Thursday 10:00–22:00, Friday–Saturday 10:00–23:00. Call or WhatsApp +971 55 485 0711, or email enquiry@humblehomefurniture.com. Consultation is free." },
+      { type: 'heading', text: "Frequently asked questions" },
+      { type: 'heading', text: "Does Humble Home make custom armchairs in Dubai?" },
+      { type: 'paragraph', text: "Yes — made-to-measure armchairs and lounge chairs for living rooms, bedrooms, reading corners and majlis rooms, measured, made, delivered and installed by our own team." },
+      { type: 'heading', text: "What size armchair suits a small living room?" },
+      { type: 'paragraph', text: "Keep the width and depth in proportion to the sofa and leave clear walking space. A rounded or armless lounge shape looks lighter in a small room. We measure the space, door and lift at the site visit and size the chair to fit." },
+      { type: 'heading', text: "Boucle, velvet or leather — which fabric is best for an armchair?" },
+      { type: 'paragraph', text: "Boucle is warm, textured and hides marks well. Velvet gives rich colour. Leather wipes clean for daily family use. Choose by who sits there and the room colours." },
+      { type: 'heading', text: "Can you make a pair of matching armchairs?" },
+      { type: 'paragraph', text: "Yes. Matching pairs, or a chair with ottoman or side table, can be planned together. Curtains for the same room can be planned at the same time." },
+      { type: 'heading', text: "Can the chair match my existing sofa?" },
+      { type: 'paragraph', text: "It can sit with it without copying it. Bring a photo of the sofa, rug and curtains, and we choose a fabric that is a step darker, lighter or warmer, so the chair looks planned rather than matched by accident." },
+      { type: 'heading', text: "How much does a custom armchair cost in Dubai?" },
+      { type: 'paragraph', text: "It depends on the size, shape, fabric and cushion, so the final price is confirmed by written quotation after a free consultation and measurement." },
+    ],
+  },
   {
     slug: "custom-console-tables-dubai",
     title: "Custom Console Tables in Dubai: How to Choose the Right Size, Stone and Shape for Your Entryway",
