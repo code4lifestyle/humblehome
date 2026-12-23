@@ -19,11 +19,91 @@ export const BLOG_TAGS: BlogTag[] = [
  * order for equal dates — except the first five entries below, new original Humble Home posts dated 2026-12-07
  * ("Custom Sofa in Dubai"), 2026-12-08 ("Made-to-Measure Curtains in Dubai"), 2026-12-11
  * ("Custom Furniture for Hotels in Dubai"), 2026-12-12 ("Custom Marble Furniture in Dubai") and 2026-12-13
- * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai") and 2026-12-19 ("Blackout Curtains in Dubai") and 2026-12-20 ("Custom Console Tables in Dubai") and 2026-12-21 ("Custom Armchairs in Dubai"),
+ * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai") and 2026-12-19 ("Blackout Curtains in Dubai") and 2026-12-20 ("Custom Console Tables in Dubai") and 2026-12-21 ("Custom Armchairs in Dubai") and 2026-12-23 ("Custom L-Shaped Sofas in Dubai"),
  * written for Humble Home's own services. They are not part of the
  * original Livora set.
  */
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "custom-l-shaped-sofa-dubai",
+    title: "Custom L-Shaped Sofas in Dubai: How to Plan a Corner Sofa That Fits Your Room",
+    excerpt:
+      "Custom L-shaped sofas in Dubai, made to measure for your corner: choose the left or right chaise, seat depth, fabric and length of each side so the sofa fits the room and the door. Free consultation at Humble Home, Dragon Mart 2.",
+    image: "assets/images/hh-1-15-600x600.jpg",
+    date: '2026-12-23',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      { type: 'paragraph', text: "An L-shaped sofa is the hardest sofa to buy ready-made: the long side is too long, the short side blocks the balcony door, or the chaise is on the wrong side for your TV." },
+      { type: 'paragraph', text: "Humble Home makes custom L-shaped sofas in Dubai — corner sofas made to measure for your room, made by our own team and delivered and installed in your home. The length of each side, the chaise side, the seat depth and the fabric are chosen with you, not picked from a shelf." },
+      { type: 'heading', text: "Left chaise or right chaise?" },
+      { type: 'paragraph', text: "This is the first decision, and the one people get wrong in a shop. Sit facing the TV: the chaise should not block a door, walkway or window light. In an open-plan apartment, the return can also divide living from dining. We check this at the site visit, doors open, before anything is made." },
+      { type: 'heading', text: "Measure both sides, not just the wall" },
+      {
+        type: 'list',
+        items: [
+          "Long side — the main seating run, usually against the longest wall.",
+          "Return side — the chaise or second run; keep it clear of doors and curtains.",
+          "Seat depth — deep seats lounge well, like the cream corner sofa in the photo above, but a shorter person needs a shallower seat or back cushions so their feet rest flat.",
+          "Walking space — leave a clear path around the sofa; filling every centimetre makes the room feel smaller.",
+          "Door and lift — a large corner piece must come in sections that fit the lift and the corridor. This is checked before production, not on delivery day.",
+        ],
+      },
+      { type: 'heading', text: "Choose the shape" },
+      {
+        type: 'list',
+        items: [
+          "Chaise-end L — one long run with a stretched-out seat at one end; the classic apartment layout.",
+          "Corner sectional — seating along both sides of the corner, for families who all sit together.",
+          "Modular L — separate pieces that can be moved or added to later, good if you may change homes.",
+          "Low, deep lounge L — low back and deep cushions for a calm, modern room; add cushions for back support.",
+          "Majlis-style corner run — long seating along two walls for a majlis room, planned to the wall lengths.",
+        ],
+      },
+      { type: 'heading', text: "Choose the fabric" },
+      {
+        type: 'list',
+        items: [
+          "Woven fabric — calm and everyday, the cream look in the photo; choose a shade that works in your daylight.",
+          "Boucle — textured and warm, hides everyday marks well.",
+          "Velvet — rich colour and a formal feel for a villa living room.",
+          "Leather — easy to wipe for daily family use, warmer in colour over time.",
+        ],
+      },
+      { type: 'paragraph', text: "Think about who sits there daily. Bring a photo of your rug, curtains and floor so the colour sits with them." },
+      { type: 'heading', text: "Comfort details people forget" },
+      { type: 'paragraph', text: "The corner seat is the one everyone fights for, so it should be a real seat, not a hard join. A firm seat keeps its shape and is easier to stand from; a soft seat needs good foam so it does not sag. Plan a small side table at the open end for a book or cup." },
+      { type: 'heading', text: "How it works at Humble Home" },
+      {
+        type: 'list',
+        items: [
+          "Consultation — the room, who sits on the sofa, and the look you want.",
+          "Site visit and measurement — both walls, doors, balcony, TV position, lift and corridor access.",
+          "Design and selection — chaise side, seat depth, fabric, cushion firmness and leg finish.",
+          "Quotation and approval — production starts only after you approve it.",
+          "Production — frame, foam and upholstery made to your measurements, in sections that fit your lift.",
+          "Delivery and installation — placed, joined and checked in position.",
+          "Final handover — checked with you, care explained.",
+        ],
+      },
+      { type: 'paragraph', text: "Final price depends on the size of each side, the shape and the fabric, so it is confirmed by written quotation after measurement." },
+      { type: 'heading', text: "Visit Humble Home" },
+      { type: 'paragraph', text: "Visit GD-01, GD-45, GC-47, Dragon Mart 2, International City. Sunday–Thursday 10:00–22:00, Friday–Saturday 10:00–23:00. Call or WhatsApp +971 55 485 0711, or email enquiry@humblehomefurniture.com. Consultation is free." },
+      { type: 'heading', text: "Frequently asked questions" },
+      { type: 'heading', text: "Does Humble Home make custom L-shaped sofas in Dubai?" },
+      { type: 'paragraph', text: "Yes — made-to-measure L-shaped and corner sofas for apartments, villas and majlis rooms, measured, made, delivered and installed by our own team." },
+      { type: 'heading', text: "How do I know if I need a left or right chaise?" },
+      { type: 'paragraph', text: "Face your TV: the chaise goes on the side that does not block a door, walkway or window light. We check this with you at the site visit, with the doors open, before the sofa is made." },
+      { type: 'heading', text: "Can a large corner sofa fit in my apartment lift?" },
+      { type: 'paragraph', text: "It is made in sections sized to your lift and corridor, measured at the site visit and joined in position." },
+      { type: 'heading', text: "What fabric is best for a family corner sofa?" },
+      { type: 'paragraph', text: "A woven fabric or boucle hides everyday marks well; leather wipes clean. Choose by who sits there daily and the colours already in the room." },
+      { type: 'heading', text: "Can the sofa match my curtains and rug?" },
+      { type: 'paragraph', text: "Yes. Bring a photo of the rug, curtains and floor, and we choose a fabric that sits with them. Curtains for the same room can be planned at the same time." },
+      { type: 'heading', text: "How much does a custom L-shaped sofa cost in Dubai?" },
+      { type: 'paragraph', text: "It depends on the length of each side, the shape and the fabric, so the final price is confirmed by written quotation after a free consultation and measurement." },
+    ],
+  },
   {
     slug: "custom-armchairs-dubai",
     title: "Custom Armchairs in Dubai: How to Choose the Right Size, Fabric and Shape for Your Room",
