@@ -19,11 +19,92 @@ export const BLOG_TAGS: BlogTag[] = [
  * order for equal dates — except the first five entries below, new original Humble Home posts dated 2026-12-07
  * ("Custom Sofa in Dubai"), 2026-12-08 ("Made-to-Measure Curtains in Dubai"), 2026-12-11
  * ("Custom Furniture for Hotels in Dubai"), 2026-12-12 ("Custom Marble Furniture in Dubai") and 2026-12-13
- * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai") and 2026-12-19 ("Blackout Curtains in Dubai") and 2026-12-20 ("Custom Console Tables in Dubai") and 2026-12-21 ("Custom Armchairs in Dubai") and 2026-12-23 ("Custom L-Shaped Sofas in Dubai"),
+ * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai") and 2026-12-19 ("Blackout Curtains in Dubai") and 2026-12-20 ("Custom Console Tables in Dubai") and 2026-12-21 ("Custom Armchairs in Dubai") and 2026-12-23 ("Custom L-Shaped Sofas in Dubai") and 2026-12-24 ("Custom Side Tables in Dubai"),
  * written for Humble Home's own services. They are not part of the
  * original Livora set.
  */
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "custom-side-tables-dubai",
+    title: "Custom Side Tables in Dubai: How to Choose the Right Height, Size and Material for Your Sofa or Bed",
+    excerpt:
+      "Custom side tables in Dubai, made to measure for your sofa, armchair or bed: choose the height, size, marble, wood or metal base so the table fits your room. Free consultation at Humble Home, Dragon Mart 2.",
+    image: "assets/images/hh-3-13-600x600.jpg",
+    date: '2026-12-24',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      { type: 'paragraph', text: "A side table is a small piece that does a daily job: a cup, a book, a phone, a lamp, within reach of where you sit or sleep. Buy it ready-made and it is usually the wrong height — too low to reach from the sofa arm, or so wide it pushes into the walkway." },
+      { type: 'paragraph', text: "Humble Home makes custom side tables in Dubai — side tables, end tables and bedside tables made to measure for your sofa, armchair or bed, made by our own team and delivered and installed in your home. Height, top size, shape and material are chosen with you, not picked from a shelf." },
+      { type: 'heading', text: "Where a side table works" },
+      {
+        type: 'list',
+        items: [
+          "Beside a sofa — at the open end or between two seats, like the round oak table in the photo above.",
+          "Beside an armchair — a reading corner table for a book and coffee.",
+          "Beside a bed — a bedside table, single or a matching pair, sized to the bed height.",
+          "In a majlis or hotel lounge — small tables between seats, so guests are not holding their cup.",
+          "In an entry or hallway — a slim table under a mirror, where a console is too deep.",
+        ],
+      },
+      { type: 'heading', text: "Get the height right first" },
+      { type: 'paragraph', text: "Height is the decision that matters most. Beside a sofa or armchair, the top should sit close to the arm height, so you set a cup down without reaching up or down. Beside a bed, the top should sit close to the top of the mattress, so a lamp and phone are easy to reach at night. A tall bed needs a taller table; a low lounge sofa needs a lower one. This is measured in your room, with your furniture, before anything is made." },
+      { type: 'heading', text: "Choose the size and shape" },
+      {
+        type: 'list',
+        items: [
+          "Round — no sharp corners, easy to walk past, good beside a sofa end or armchair.",
+          "Square or rectangular — more top space for a lamp and books, sits flat against a wall or bed.",
+          "Slim end table — a narrow top for the small gap between sofa and wall.",
+          "Nesting tables — two or three tables that tuck together and separate when guests come.",
+          "Table with a lower shelf or drawer — storage for chargers, books and remotes, kept off the top.",
+        ],
+      },
+      { type: 'paragraph', text: "Leave walking space around it. A side table that fills every centimetre makes the room feel tight, and drawers and doors near it still need to open fully." },
+      { type: 'heading', text: "Choose the material" },
+      {
+        type: 'list',
+        items: [
+          "Marble or stone top — cool, heavy and easy to wipe; white, grey, black or warm-toned stone, matched to your coffee table or flooring.",
+          "Solid wood — warm and calm, like the oak table in the photo; pairs well with boucle, linen and light sofas.",
+          "Metal base — slim legs in black, brass or chrome keep a small room feeling open.",
+          "Matching pairs — two bedside tables made together, same size and finish, so the bedroom looks settled.",
+        ],
+      },
+      { type: 'paragraph', text: "Think about what sits on it every day. A hot cup, a water glass and a lamp ask for a top that wipes clean and does not mark easily." },
+      { type: 'heading', text: "Details people forget" },
+      { type: 'paragraph', text: "Plan the lamp and charging point with the table, not after it: the top needs room for both, and the cable should not cross the walkway. If the table stands on a rug, check the legs sit flat. And if it will move often — for guests or cleaning — a lighter table or one with a handle edge is easier to live with than a heavy stone block." },
+      { type: 'heading', text: "How it works at Humble Home" },
+      {
+        type: 'list',
+        items: [
+          "Consultation — where the table will stand, what it must hold, and the look you want.",
+          "Site visit and measurement — sofa arm or mattress height, the gap it must fit, doors and walkways.",
+          "Design and selection — shape, top material, base finish, shelf or drawer.",
+          "Quotation and approval — production starts only after you approve it.",
+          "Production — made to your measurements, single or as a matching pair.",
+          "Delivery and installation — placed and checked in position.",
+          "Final handover — checked with you, care explained.",
+        ],
+      },
+      { type: 'paragraph', text: "Final price depends on the size, the material and whether it is a single table or a pair, so it is confirmed by written quotation after measurement." },
+      { type: 'heading', text: "Visit Humble Home" },
+      { type: 'paragraph', text: "Visit GD-01, GD-45, GC-47, Dragon Mart 2, International City. Sunday–Thursday 10:00–22:00, Friday–Saturday 10:00–23:00. Call or WhatsApp +971 55 485 0711, or email enquiry@humblehomefurniture.com. Consultation is free." },
+      { type: 'heading', text: "Frequently asked questions" },
+      { type: 'heading', text: "Does Humble Home make custom side tables in Dubai?" },
+      { type: 'paragraph', text: "Yes — made-to-measure side tables, end tables and bedside tables in marble, wood and metal, measured, made, delivered and installed by our own team." },
+      { type: 'heading', text: "What height should a side table be?" },
+      { type: 'paragraph', text: "Beside a sofa or armchair, close to the arm height. Beside a bed, close to the top of the mattress. We measure your furniture at the site visit so the table is made to the right height." },
+      { type: 'heading', text: "Can I order a matching pair of bedside tables?" },
+      { type: 'paragraph', text: "Yes. A pair is made together in the same size, material and finish, so both sides of the bed match." },
+      { type: 'heading', text: "Marble or wood — which is better for a side table?" },
+      { type: 'paragraph', text: "Marble wipes clean and suits cups and glasses; wood is warmer and lighter to move. Choose by the room and what sits on the table daily." },
+      { type: 'heading', text: "Can the side table match my sofa, bed or coffee table?" },
+      { type: 'paragraph', text: "Yes. Bring a photo of the room and we choose a top and base finish that sit with your existing furniture. A sofa, armchair or bed for the same room can be planned at the same time." },
+      { type: 'heading', text: "How much does a custom side table cost in Dubai?" },
+      { type: 'paragraph', text: "It depends on the size, the material and whether it is a single table or a pair, so the final price is confirmed by written quotation after a free consultation and measurement." },
+    ],
+  },
   {
     slug: "custom-l-shaped-sofa-dubai",
     title: "Custom L-Shaped Sofas in Dubai: How to Plan a Corner Sofa That Fits Your Room",
