@@ -19,11 +19,90 @@ export const BLOG_TAGS: BlogTag[] = [
  * order for equal dates — except the first five entries below, new original Humble Home posts dated 2026-12-07
  * ("Custom Sofa in Dubai"), 2026-12-08 ("Made-to-Measure Curtains in Dubai"), 2026-12-11
  * ("Custom Furniture for Hotels in Dubai"), 2026-12-12 ("Custom Marble Furniture in Dubai") and 2026-12-13
- * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai") and 2026-12-19 ("Blackout Curtains in Dubai") and 2026-12-20 ("Custom Console Tables in Dubai") and 2026-12-21 ("Custom Armchairs in Dubai") and 2026-12-23 ("Custom L-Shaped Sofas in Dubai") and 2026-12-24 ("Custom Side Tables in Dubai"),
+ * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai") and 2026-12-19 ("Blackout Curtains in Dubai") and 2026-12-20 ("Custom Console Tables in Dubai") and 2026-12-21 ("Custom Armchairs in Dubai") and 2026-12-23 ("Custom L-Shaped Sofas in Dubai") and 2026-12-24 ("Custom Side Tables in Dubai") and 2026-12-25 ("Sheer Curtains in Dubai"),
  * written for Humble Home's own services. They are not part of the
  * original Livora set.
  */
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "sheer-curtains-dubai",
+    title: "Sheer Curtains in Dubai: How to Keep Daylight and Privacy at the Same Time",
+    excerpt:
+      "Sheer curtains in Dubai, made to measure: keep soft daylight and daytime privacy, choose voile or linen-look sheer, wave or pleated heading, alone or with a blackout layer. Free consultation at Humble Home, Dragon Mart 2.",
+    image: "assets/images/hh-3-16-600x600.jpg",
+    date: '2026-12-25',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      { type: 'paragraph', text: "Dubai homes have big glass and strong sun. Close a heavy curtain all day and the room goes dark; leave the window bare and the glare makes the sofa hard to sit on, while the tower opposite can see straight in." },
+      { type: 'paragraph', text: "Sheer curtains solve the daytime half of that problem. Humble Home makes sheer curtains in Dubai — voile and linen-look sheers made to measure, measured, made, delivered and installed by our own team, alone or layered with a heavier drape, like the white sheer and teal drape in the photo above." },
+      { type: 'heading', text: "What a sheer curtain actually does" },
+      { type: 'paragraph', text: "A sheer is a light, open-weave fabric. Daylight passes through it, but the direct beam is broken up, so the room stays bright without hard glare. The view out is softened, not blocked." },
+      { type: 'paragraph', text: "Privacy works by contrast. In the day it is brighter outside than inside, so people outside mostly see the bright fabric, while you can still see out. After dark, with lamps on inside, that reverses: a sheer alone gives little privacy at night. That is why bedrooms usually pair it with a second, heavier layer." },
+      { type: 'heading', text: "Choose the fabric" },
+      {
+        type: 'list',
+        items: [
+          "Voile — the finest, lightest sheer; the brightest room and softest view out.",
+          "Linen-look sheer — more texture and body; daytime privacy is usually a touch stronger.",
+          "Warmer tones — ivory and sand soften harsh midday light; pure white reads cooler and brighter.",
+        ],
+      },
+      { type: 'paragraph', text: "Judge the fabric at your own window, in your own light. A sheer that looks white in a shop can look grey or yellow against strong sun." },
+      { type: 'heading', text: "Choose the heading and the fullness" },
+      { type: 'paragraph', text: "The heading decides how the folds fall:" },
+      {
+        type: 'list',
+        items: [
+          "Wave / ripple fold — even, continuous S-shaped folds from ceiling to floor, like the sheer in the photo; a clean, modern line for wide glass.",
+          "Pinch pleat — grouped, tailored folds; a more classic, formal look.",
+          "Pencil pleat — many small gathered folds; softer and more traditional.",
+        ],
+      },
+      { type: 'paragraph', text: "Fullness is how much fabric is gathered into the track width. More fullness means deeper folds; too little and the sheer looks flat, with weak privacy. It is set when the curtain is made — it cannot be fixed later by pulling it wider." },
+      { type: 'heading', text: "One layer or two?" },
+      {
+        type: 'list',
+        items: [
+          "Sheer only — living rooms and majlis where daylight and the view matter most.",
+          "Sheer plus drape — the sheer works in the day; the heavier drape closes at night for privacy. Each layer hangs on its own track.",
+          "Sheer plus blackout — bedrooms, where the second layer must also block light for sleep.",
+        ],
+      },
+      { type: 'paragraph', text: "Plan both tracks together, before anything is made." },
+      { type: 'heading', text: "Fit: ceiling, floor and stack" },
+      { type: 'paragraph', text: "Hang the track high, close to the ceiling, and let the sheer fall to the floor: the window looks taller and light leaks are smaller. Check where the open curtain will stack — it needs wall space beside the glass, or it covers part of the window all day. At balcony doors, it must clear the handle and not drag where people walk." },
+      { type: 'heading', text: "How it works at Humble Home" },
+      {
+        type: 'list',
+        items: [
+          "Consultation — which rooms, how much light and privacy you need, and the look you want.",
+          "Site visit and measurement — window width and drop, track position, stack space and door clearance.",
+          "Design and selection — voile or linen-look sheer, colour, heading, and whether a drape or blackout layer is added.",
+          "Quotation and approval — production starts only after you approve it.",
+          "Production — made to your measurements.",
+          "Delivery and installation — tracks fitted, curtains hung and dressed so the folds fall evenly.",
+          "Final handover — checked with you, care explained.",
+        ],
+      },
+      { type: 'paragraph', text: "Final price depends on the window size, the fabric, the heading and whether a second layer is included, so it is confirmed by written quotation after measurement." },
+      { type: 'heading', text: "Visit Humble Home" },
+      { type: 'paragraph', text: "Visit GD-01, GD-45, GC-47, Dragon Mart 2, International City. Sunday–Thursday 10:00–22:00, Friday–Saturday 10:00–23:00. Call or WhatsApp +971 55 485 0711, or email enquiry@humblehomefurniture.com. Consultation is free." },
+      { type: 'heading', text: "Frequently asked questions" },
+      { type: 'heading', text: "Does Humble Home make sheer curtains in Dubai?" },
+      { type: 'paragraph', text: "Yes — made-to-measure sheer curtains in voile and linen-look fabrics, on their own or layered with a drape or blackout curtain, measured, made, delivered and installed by our own team." },
+      { type: 'heading', text: "Do sheer curtains give privacy?" },
+      { type: 'paragraph', text: "In the day, yes: it is brighter outside, so people outside mostly see the fabric while you keep daylight and a softened view. At night with lights on inside, a sheer alone gives little privacy, so bedrooms usually add a heavier second layer." },
+      { type: 'heading', text: "Voile or linen-look sheer — which is better?" },
+      { type: 'paragraph', text: "Voile is finer and brighter; linen-look sheer has more texture and body and usually a little more daytime privacy. Choose against your own glass, in your own light." },
+      { type: 'heading', text: "Can sheers be made in a wave or ripple fold?" },
+      { type: 'paragraph', text: "Yes. Wave, pinch pleat and pencil pleat headings are all made to measure; wave gives the even, continuous folds shown in the photo above." },
+      { type: 'heading', text: "Can I add a blackout layer behind the sheer?" },
+      { type: 'paragraph', text: "Yes — the sheer and the blackout hang on separate tracks, so the room has soft daylight in the day and darkness at night. It is best planned together at the measurement visit." },
+      { type: 'heading', text: "How much do sheer curtains cost in Dubai?" },
+      { type: 'paragraph', text: "It depends on the window size, fabric, heading and whether a second layer is included, so the final price is confirmed by written quotation after a free consultation and measurement." },
+    ],
+  },
   {
     slug: "custom-side-tables-dubai",
     title: "Custom Side Tables in Dubai: How to Choose the Right Height, Size and Material for Your Sofa or Bed",
