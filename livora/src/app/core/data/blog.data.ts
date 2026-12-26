@@ -19,11 +19,83 @@ export const BLOG_TAGS: BlogTag[] = [
  * order for equal dates — except the first five entries below, new original Humble Home posts dated 2026-12-07
  * ("Custom Sofa in Dubai"), 2026-12-08 ("Made-to-Measure Curtains in Dubai"), 2026-12-11
  * ("Custom Furniture for Hotels in Dubai"), 2026-12-12 ("Custom Marble Furniture in Dubai") and 2026-12-13
- * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai") and 2026-12-19 ("Blackout Curtains in Dubai") and 2026-12-20 ("Custom Console Tables in Dubai") and 2026-12-21 ("Custom Armchairs in Dubai") and 2026-12-23 ("Custom L-Shaped Sofas in Dubai") and 2026-12-24 ("Custom Side Tables in Dubai") and 2026-12-25 ("Sheer Curtains in Dubai"),
+ * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai") and 2026-12-19 ("Blackout Curtains in Dubai") and 2026-12-20 ("Custom Console Tables in Dubai") and 2026-12-21 ("Custom Armchairs in Dubai") and 2026-12-23 ("Custom L-Shaped Sofas in Dubai") and 2026-12-24 ("Custom Side Tables in Dubai") and 2026-12-25 ("Sheer Curtains in Dubai") and 2026-12-26 ("Marble Kitchen Island in Dubai"),
  * written for Humble Home's own services. They are not part of the
  * original Livora set.
  */
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "marble-kitchen-island-dubai",
+    title: "Marble Kitchen Island in Dubai: How to Plan a Waterfall Island That Works Every Day",
+    excerpt:
+      "A custom marble kitchen island in Dubai, made to measure: waterfall ends, seating overhang, sink cut-outs, honed or polished finish, and honest marble care. Free consultation at Humble Home, Dragon Mart 2.",
+    image: "assets/images/hh-4-10-600x600.jpg",
+    date: '2026-12-26',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      { type: 'paragraph', text: "In many Dubai villas and open-plan apartments, the kitchen island is where the day happens: coffee, homework, guests with a plate in the evening. A marble island makes that centrepiece feel calm and solid — if it is planned for how you really cook and sit." },
+      { type: 'paragraph', text: "Humble Home makes custom marble kitchen islands in Dubai, made to measure for your kitchen: the stone top, waterfall ends, seating overhang and sink cut-out planned together, measured, made, delivered and installed by our own team, like the white waterfall island in the photo above." },
+      { type: 'heading', text: "Start with how the island will be used" },
+      { type: 'paragraph', text: "Before choosing a slab, decide the island's job:" },
+      {
+        type: 'list',
+        items: [
+          "Preparation only — a clear worktop, storage below, no seating.",
+          "Breakfast bar — seating on one side, with knee space under the overhang.",
+          "Sink island — washing up facing the room, with plumbing and tap position planned first.",
+          "Serving island — a wide top between kitchen and dining area, kept clear of the hob.",
+        ],
+      },
+      { type: 'paragraph', text: "Each choice changes the size. Seating needs knee depth and stools that tuck away; a sink needs cabinet space below for plumbing." },
+      { type: 'heading', text: "The waterfall end" },
+      { type: 'paragraph', text: "A waterfall island continues the marble down the side to the floor, as in the photo. It looks like one solid block of stone and protects the cabinet end from kicks. The detail that matters is the vein: where top meets side, the pattern should be planned so the join reads as one piece. That is decided when the stone is cut, so agree it before production." },
+      { type: 'heading', text: "Size, overhang and support" },
+      { type: 'paragraph', text: "Measure the walkways first. Fridge and oven doors must open fully, and two people should pass without turning sideways. Then set the top size: long enough for your seats, deep enough for preparation and plates together." },
+      { type: 'paragraph', text: "Marble is heavy and can crack if it is left unsupported. A seating overhang, a sink cut-out and a waterfall end all need the right support underneath. This is checked at measurement, with the cabinet or base design, before the stone is cut." },
+      { type: 'heading', text: "Honed or polished?" },
+      {
+        type: 'list',
+        items: [
+          "Polished marble — shiny, reflective, veining looks strong; it shows fingerprints and etching more clearly.",
+          "Honed marble — matt, softer look, calmer in bright Dubai light; marks are usually less obvious.",
+        ],
+      },
+      { type: 'paragraph', text: "See samples in your own kitchen light. A white marble that looks clean in a showroom can look grey or yellow under warm ceiling lights." },
+      { type: 'heading', text: "Be honest about marble in a kitchen" },
+      { type: 'paragraph', text: "Natural marble is real stone, and a kitchen is hard on it. Lemon, vinegar, tomato and wine left sitting can etch or stain it. Hot pans go on a stand, spills are wiped promptly, and sealing helps but does not make marble stain-proof." },
+      { type: 'paragraph', text: "If you cook with citrus and spices daily and want a top you never think about, say so at consultation. If you love real stone and will care for it, marble rewards you every day." },
+      { type: 'heading', text: "How it works at Humble Home" },
+      {
+        type: 'list',
+        items: [
+          "Consultation — how the island will be used, seating, sink, and the look you want.",
+          "Site visit and measurement — island size, walkways, door swings, plumbing and access for delivery.",
+          "Design and selection — marble, honed or polished, waterfall ends, edge detail and base.",
+          "Quotation and approval — production starts only after you approve it.",
+          "Production — stone cut to your measurements, vein direction planned at the joins.",
+          "Delivery and installation — fitted, levelled and checked in your kitchen.",
+          "Final handover — checked with you, care explained.",
+        ],
+      },
+      { type: 'paragraph', text: "Final price depends on the island size, the marble chosen, waterfall ends, cut-outs and the base, so it is confirmed by written quotation after measurement." },
+      { type: 'heading', text: "Visit Humble Home" },
+      { type: 'paragraph', text: "Visit GD-01, GD-45, GC-47, Dragon Mart 2, International City. Sunday–Thursday 10:00–22:00, Friday–Saturday 10:00–23:00. Call or WhatsApp +971 55 485 0711, or email enquiry@humblehomefurniture.com. Consultation is free." },
+      { type: 'heading', text: "Frequently asked questions" },
+      { type: 'heading', text: "Does Humble Home make marble kitchen islands in Dubai?" },
+      { type: 'paragraph', text: "Yes — custom marble kitchen islands and breakfast bars made to measure, including waterfall ends, seating overhangs and sink cut-outs, measured, made, delivered and installed by our own team." },
+      { type: 'heading', text: "What is a waterfall marble island?" },
+      { type: 'paragraph', text: "The marble top continues down the side of the island to the floor, so it looks like one solid block of stone, as in the photo above. The vein pattern at the join is planned before the stone is cut." },
+      { type: 'heading', text: "Can people sit at a marble island?" },
+      { type: 'paragraph', text: "Yes, if the overhang and support are planned for it. Knee space, stool height and walkway width are measured in your kitchen before anything is made." },
+      { type: 'heading', text: "Honed or polished marble — which is better for a kitchen?" },
+      { type: 'paragraph', text: "Polished is shiny with stronger-looking veining and shows marks more; honed is matt, calmer in bright light, and marks are usually less obvious. Choose from samples in your own kitchen light." },
+      { type: 'heading', text: "Does marble stain in a kitchen?" },
+      { type: 'paragraph', text: "It can. Lemon, vinegar, tomato and wine left on the surface can etch or stain natural marble, and sealing helps but does not make it stain-proof. Wipe spills promptly and always use a stand for hot pans." },
+      { type: 'heading', text: "How much does a marble kitchen island cost in Dubai?" },
+      { type: 'paragraph', text: "It depends on the island size, the marble, waterfall ends, cut-outs and the base, so the final price is confirmed by written quotation after a free consultation and measurement." },
+    ],
+  },
   {
     slug: "sheer-curtains-dubai",
     title: "Sheer Curtains in Dubai: How to Keep Daylight and Privacy at the Same Time",
