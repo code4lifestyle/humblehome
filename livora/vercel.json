@@ -8,7 +8,17 @@
       "statusCode": 301
     },
     {
+      "source": "/product-category/marble/",
+      "destination": "/marble",
+      "statusCode": 301
+    },
+    {
       "source": "/product-category/curtains",
+      "destination": "/curtains",
+      "statusCode": 301
+    },
+    {
+      "source": "/product-category/curtains/",
       "destination": "/curtains",
       "statusCode": 301
     },
@@ -18,7 +28,17 @@
       "statusCode": 301
     },
     {
+      "source": "/product-category/furniture/",
+      "destination": "/furniture",
+      "statusCode": 301
+    },
+    {
       "source": "/contact",
+      "destination": "/contact-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/contact/",
       "destination": "/contact-us",
       "statusCode": 301
     },
@@ -28,8 +48,108 @@
       "statusCode": 301
     },
     {
+      "source": "/about/",
+      "destination": "/about-us",
+      "statusCode": 301
+    },
+    {
       "source": "/locations",
       "destination": "/our-locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/",
+      "destination": "/our-locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/wooden-furniture-shop-in-abbottabad",
+      "destination": "/our-locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/wooden-furniture-shop-in-abbottabad/",
+      "destination": "/our-locations",
+      "statusCode": 301
+    },
+    {
+      "source": "/product-category/bedroom-furniture",
+      "destination": "/product-category/bedroom",
+      "statusCode": 301
+    },
+    {
+      "source": "/product-category/bedroom-furniture/",
+      "destination": "/product-category/bedroom",
+      "statusCode": 301
+    },
+    {
+      "source": "/product-category/bedroom-furniture/beds",
+      "destination": "/product-category/bedroom",
+      "statusCode": 301
+    },
+    {
+      "source": "/product-category/bedroom-furniture/beds/",
+      "destination": "/product-category/bedroom",
+      "statusCode": 301
+    },
+    {
+      "source": "/product-category/bedroom-furniture/bed-sets",
+      "destination": "/product-category/bedroom",
+      "statusCode": 301
+    },
+    {
+      "source": "/product-category/bedroom-furniture/bed-sets/",
+      "destination": "/product-category/bedroom",
+      "statusCode": 301
+    },
+    {
+      "source": "/product-category/sofa",
+      "destination": "/product-category/living-room",
+      "statusCode": 301
+    },
+    {
+      "source": "/product-category/sofa/",
+      "destination": "/product-category/living-room",
+      "statusCode": 301
+    },
+    {
+      "source": "/product-category/center-tables",
+      "destination": "/product-category/living-room",
+      "statusCode": 301
+    },
+    {
+      "source": "/product-category/center-tables/",
+      "destination": "/product-category/living-room",
+      "statusCode": 301
+    },
+    {
+      "source": "/product/houston-sofa-set",
+      "destination": "/product-category/living-room",
+      "statusCode": 301
+    },
+    {
+      "source": "/product/houston-sofa-set/",
+      "destination": "/product-category/living-room",
+      "statusCode": 301
+    },
+    {
+      "source": "/product/houston-bed-set",
+      "destination": "/product-category/bedroom",
+      "statusCode": 301
+    },
+    {
+      "source": "/product/houston-bed-set/",
+      "destination": "/product-category/bedroom",
+      "statusCode": 301
+    },
+    {
+      "source": "/products",
+      "destination": "/shop",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/",
+      "destination": "/shop",
       "statusCode": 301
     }
   ],

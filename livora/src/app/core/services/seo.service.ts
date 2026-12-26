@@ -105,7 +105,7 @@ export class SeoService {
     }
     this.setCanonical(url);
     this.setAlternates(tags.alternates ?? []);
-    this.document.documentElement.setAttribute('lang', tags.lang ?? 'en');
+    this.document.documentElement.setAttribute('lang', tags.lang ?? 'en-AE');
     this.document.documentElement.setAttribute('dir', tags.dir ?? 'ltr');
   }
 
