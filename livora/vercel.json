@@ -151,11 +151,331 @@
       "source": "/products/",
       "destination": "/shop",
       "statusCode": 301
+    },
+    {
+      "source": "/product/modern-linen-fabric-sofa",
+      "destination": "/product/modern-wooden-table",
+      "statusCode": 301
+    },
+    {
+      "source": "/product/modern-linen-fabric-sofa/",
+      "destination": "/product/modern-wooden-table",
+      "statusCode": 301
+    },
+    {
+      "source": "/product/multi-purpose-shelf",
+      "destination": "/product/wooden-cabinet",
+      "statusCode": 301
+    },
+    {
+      "source": "/product/multi-purpose-shelf/",
+      "destination": "/product/wooden-cabinet",
+      "statusCode": 301
+    },
+    {
+      "source": "/product/wooden-coffee-table-2",
+      "destination": "/product/wooden-coffee-table",
+      "statusCode": 301
+    },
+    {
+      "source": "/product/wooden-coffee-table-2/",
+      "destination": "/product/wooden-coffee-table",
+      "statusCode": 301
+    },
+    {
+      "source": "/modern-interior-trends",
+      "destination": "/blog/modern-interior-trends",
+      "statusCode": 301
+    },
+    {
+      "source": "/modern-interior-trends/",
+      "destination": "/blog/modern-interior-trends",
+      "statusCode": 301
+    },
+    {
+      "source": "/home-styling-tips",
+      "destination": "/blog/home-styling-tips",
+      "statusCode": 301
+    },
+    {
+      "source": "/home-styling-tips/",
+      "destination": "/blog/home-styling-tips",
+      "statusCode": 301
+    },
+    {
+      "source": "/furniture-care-guides",
+      "destination": "/blog/furniture-care-guides",
+      "statusCode": 301
+    },
+    {
+      "source": "/furniture-care-guides/",
+      "destination": "/blog/furniture-care-guides",
+      "statusCode": 301
+    },
+    {
+      "source": "/space-saving-ideas",
+      "destination": "/blog/space-saving-ideas",
+      "statusCode": 301
+    },
+    {
+      "source": "/space-saving-ideas/",
+      "destination": "/blog/space-saving-ideas",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/policy/privacy-policy",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacy-policy/",
+      "destination": "/policy/privacy-policy",
+      "statusCode": 301
+    },
+    {
+      "source": "/terms-conditions",
+      "destination": "/policy/terms-conditions",
+      "statusCode": 301
+    },
+    {
+      "source": "/terms-conditions/",
+      "destination": "/policy/terms-conditions",
+      "statusCode": 301
+    },
+    {
+      "source": "/cancellation-policy",
+      "destination": "/policy/cancellation-policy",
+      "statusCode": 301
+    },
+    {
+      "source": "/cancellation-policy/",
+      "destination": "/policy/cancellation-policy",
+      "statusCode": 301
+    },
+    {
+      "source": "/delivery-policy",
+      "destination": "/policy/delivery-policy",
+      "statusCode": 301
+    },
+    {
+      "source": "/delivery-policy/",
+      "destination": "/policy/delivery-policy",
+      "statusCode": 301
+    },
+    {
+      "source": "/refunds-returns-policy",
+      "destination": "/policy/refunds-returns-policy",
+      "statusCode": 301
+    },
+    {
+      "source": "/refunds-returns-policy/",
+      "destination": "/policy/refunds-returns-policy",
+      "statusCode": 301
+    },
+    {
+      "source": "/terms-and-conditions",
+      "destination": "/policy/terms-conditions",
+      "statusCode": 301
+    },
+    {
+      "source": "/terms-and-conditions/",
+      "destination": "/policy/terms-conditions",
+      "statusCode": 301
+    },
+    {
+      "source": "/shop/page/:page",
+      "destination": "/shop",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/page/:page",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/product-category/:slug/page/:page",
+      "destination": "/product-category/:slug",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/:slug/page/:page",
+      "destination": "/category/:slug",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/:slug/page/:page",
+      "destination": "/tag/:slug",
+      "statusCode": 301
+    },
+    {
+      "source": "/brand/:slug/page/:page",
+      "destination": "/brand/:slug",
+      "statusCode": 301
+    },
+    {
+      "source": "/product-category/uncategorized",
+      "destination": "/shop",
+      "statusCode": 301
+    },
+    {
+      "source": "/product-category/uncategorized/",
+      "destination": "/shop",
+      "statusCode": 301
+    },
+    {
+      "source": "/my-account/orders",
+      "destination": "/my-account",
+      "statusCode": 301
+    },
+    {
+      "source": "/my-account/orders/",
+      "destination": "/my-account",
+      "statusCode": 301
+    },
+    {
+      "source": "/my-account/downloads",
+      "destination": "/my-account",
+      "statusCode": 301
+    },
+    {
+      "source": "/my-account/downloads/",
+      "destination": "/my-account",
+      "statusCode": 301
+    },
+    {
+      "source": "/my-account/edit-address",
+      "destination": "/my-account",
+      "statusCode": 301
+    },
+    {
+      "source": "/my-account/edit-address/",
+      "destination": "/my-account",
+      "statusCode": 301
+    },
+    {
+      "source": "/my-account/edit-account",
+      "destination": "/my-account",
+      "statusCode": 301
+    },
+    {
+      "source": "/my-account/edit-account/",
+      "destination": "/my-account",
+      "statusCode": 301
+    },
+    {
+      "source": "/my-account/customer-logout",
+      "destination": "/my-account",
+      "statusCode": 301
+    },
+    {
+      "source": "/my-account/customer-logout/",
+      "destination": "/my-account",
+      "statusCode": 301
+    },
+    {
+      "source": "/lost-password",
+      "destination": "/my-account/lost-password",
+      "statusCode": 301
+    },
+    {
+      "source": "/lost-password/",
+      "destination": "/my-account/lost-password",
+      "statusCode": 301
+    },
+    {
+      "source": "/login",
+      "destination": "/my-account",
+      "statusCode": 301
+    },
+    {
+      "source": "/login/",
+      "destination": "/my-account",
+      "statusCode": 301
+    },
+    {
+      "source": "/register",
+      "destination": "/my-account",
+      "statusCode": 301
+    },
+    {
+      "source": "/register/",
+      "destination": "/my-account",
+      "statusCode": 301
+    },
+    {
+      "source": "/wishlist",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/wishlist/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/feed",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/feed/",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/home",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/home/",
+      "destination": "/",
+      "statusCode": 301
     }
   ],
   "rewrites": [
     {
-      "source": "/(.*)",
+      "source": "/cart",
+      "destination": "/index.csr.html"
+    },
+    {
+      "source": "/cart/",
+      "destination": "/index.csr.html"
+    },
+    {
+      "source": "/checkout",
+      "destination": "/index.csr.html"
+    },
+    {
+      "source": "/checkout/",
+      "destination": "/index.csr.html"
+    },
+    {
+      "source": "/my-account",
+      "destination": "/index.csr.html"
+    },
+    {
+      "source": "/my-account/",
+      "destination": "/index.csr.html"
+    },
+    {
+      "source": "/my-account/lost-password",
+      "destination": "/index.csr.html"
+    },
+    {
+      "source": "/my-account/lost-password/",
+      "destination": "/index.csr.html"
+    },
+    {
+      "source": "/admin",
+      "destination": "/index.csr.html"
+    },
+    {
+      "source": "/admin/(.*)",
+      "destination": "/index.csr.html"
+    },
+    {
+      "source": "/product/(.*)",
       "destination": "/index.csr.html"
     }
   ]

@@ -12,9 +12,10 @@ import { PRODUCTS } from './core/data/products.data';
  * The site is deployed fully static (`outputMode: "static"` in angular.json),
  * so there is no Node server at runtime: prerendered pages are plain HTML
  * files served by Vercel, and Client routes fall back to the SPA shell
- * (vercel.json rewrites everything else to /index.csr.html — the empty
- * client shell — so a cart / checkout / admin URL never briefly shows the
- * prerendered home page before the app takes over).
+ * (vercel.json rewrites only the client routes — cart / checkout / account /
+ * admin, plus /product/* for admin-added products — to /index.csr.html, so
+ * they never briefly show the prerendered home page. Any other unknown URL
+ * returns a true 404 with public/404.html instead of a soft-404 shell.)
  *
  *  - Prerender: every public marketing / catalog page, including all
  *    parameterized pages whose slugs exist in the bundled data files.
