@@ -215,7 +215,7 @@ export const routes: Routes = [
     title: 'أثاث وستائر ورخام حسب الطلب في دبي | Humble Home',
     data: {
       page: 'ar',
-      lang: 'ar',
+      lang: 'ar-AE',
       dir: 'rtl',
       locale: 'ar_AE',
       description:

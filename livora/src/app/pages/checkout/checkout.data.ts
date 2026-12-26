@@ -32,8 +32,9 @@ export interface Country {
   name: string;
 }
 
-/** Country / Region select of the checkout. The first entry is the default (the store is in New York). */
+/** Country / Region select of the checkout. The first entry is the default (the store is in Dubai, UAE). */
 export const COUNTRIES: readonly Country[] = [
+  { code: 'AE', name: 'United Arab Emirates' },
   { code: 'US', name: 'United States (US)' },
   { code: 'AU', name: 'Australia' },
   { code: 'AT', name: 'Austria' },
@@ -62,6 +63,5 @@ export const COUNTRIES: readonly Country[] = [
   { code: 'ES', name: 'Spain' },
   { code: 'SE', name: 'Sweden' },
   { code: 'CH', name: 'Switzerland' },
-  { code: 'AE', name: 'United Arab Emirates' },
   { code: 'GB', name: 'United Kingdom (UK)' },
 ];
