@@ -116,7 +116,20 @@ const ALLOW = new Set([
   "/wooden-furniture-shop-in-abbottabad",
   "/wooden-furniture-shop-in-abbottabad/"
 ]);
-const PATTERNS = ["^/admin(/.*)?$", "^/product/[^/]+/?$", "^/product-category/[^/]+/?$", "^/brand/[^/]+/?$", "^/blog/[^/]+/?$", "^/category/[^/]+/?$", "^/tag/[^/]+/?$", "^/policy/[^/]+/?$", "^/(shop|blog)/page/[^/]+/?$", "^/(product-category|category|tag|brand)/[^/]+/page/[^/]+/?$"].map((p) => new RegExp(p));
+// Blog/product slugs stay pattern-allowed (daily blog posts, admin-added
+// products). Stable slug sets are listed exactly so unknown ones 404 too.
+const PATTERNS = [
+  "^/admin(/.*)?$",
+  "^/product/[^/]+/?$",
+  "^/blog/[^/]+/?$",
+  "^/product-category/(bedroom|dining-room|living-room|luxury-collection|office-furniture)/?$",
+  "^/brand/humble-home/?$",
+  "^/category/uncategorized/?$",
+  "^/tag/(luxury|performance|quality)/?$",
+  "^/policy/(privacy-policy|terms-conditions|cancellation-policy|delivery-policy|refunds-returns-policy)/?$",
+  "^/(shop|blog)/page/[^/]+/?$",
+  "^/(product-category|category|tag|brand)/[^/]+/page/[^/]+/?$",
+].map((p) => new RegExp(p));
 let cached404 = null;
 
 export default async function middleware(request) {
