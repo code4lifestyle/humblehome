@@ -19,11 +19,88 @@ export const BLOG_TAGS: BlogTag[] = [
  * order for equal dates — except the first five entries below, new original Humble Home posts dated 2026-12-07
  * ("Custom Sofa in Dubai"), 2026-12-08 ("Made-to-Measure Curtains in Dubai"), 2026-12-11
  * ("Custom Furniture for Hotels in Dubai"), 2026-12-12 ("Custom Marble Furniture in Dubai") and 2026-12-13
- * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai") and 2026-12-19 ("Blackout Curtains in Dubai") and 2026-12-20 ("Custom Console Tables in Dubai") and 2026-12-21 ("Custom Armchairs in Dubai") and 2026-12-23 ("Custom L-Shaped Sofas in Dubai") and 2026-12-24 ("Custom Side Tables in Dubai") and 2026-12-25 ("Sheer Curtains in Dubai") and 2026-12-26 ("Marble Kitchen Island in Dubai"),
+ * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai") and 2026-12-19 ("Blackout Curtains in Dubai") and 2026-12-20 ("Custom Console Tables in Dubai") and 2026-12-21 ("Custom Armchairs in Dubai") and 2026-12-23 ("Custom L-Shaped Sofas in Dubai") and 2026-12-24 ("Custom Side Tables in Dubai") and 2026-12-25 ("Sheer Curtains in Dubai") and 2026-12-26 ("Marble Kitchen Island in Dubai") and 2026-12-27 ("Marble Bathroom Vanity in Dubai"),
  * written for Humble Home's own services. They are not part of the
  * original Livora set.
  */
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "marble-bathroom-vanity-dubai",
+    title: "Marble Bathroom Vanity in Dubai: How to Choose a Basin, Top and Finish That Last",
+    excerpt:
+      "Custom marble bathroom vanity in Dubai, made to measure: vessel or undermount basin, single or double, honed or polished marble, and honest care. Free consultation at Humble Home, Dragon Mart 2.",
+    image: "assets/images/hh-4-16-600x600.jpg",
+    date: '2026-12-27',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      { type: 'paragraph', text: "A bathroom vanity is the first thing you touch in the morning. In a Dubai villa or apartment, a marble vanity makes that routine calm and solid — if basin, top and finish are chosen for real water and toothpaste, not only for a photo." },
+      { type: 'paragraph', text: "Humble Home makes custom marble bathroom vanities in Dubai, made to measure for your bathroom: a carved marble vessel basin like the rosso marble basin in the photo above, a marble top with an undermount basin, or a double vanity for a master bathroom — measured, made and installed by our own team." },
+      { type: 'heading', text: "Three ways to build a marble vanity" },
+      {
+        type: 'list',
+        items: [
+          "Vessel basin — a carved marble bowl sitting on the counter, as in the photo. The stone is the statement; the counter below can stay simple.",
+          "Undermount basin — the basin sits below a marble top, so the counter wipes straight into the bowl. Easy to clean, calmer look.",
+          "Integrated basin — basin and top cut from one piece of marble, with no join to trap water. The most seamless, and the most stone work.",
+        ],
+      },
+      { type: 'paragraph', text: "None is always better. A vessel basin needs a lower counter, because the bowl adds height. An undermount needs cabinet space for plumbing. Decide this with the tap position." },
+      { type: 'heading', text: "Single or double?" },
+      { type: 'paragraph', text: "Measure the wall first, then be honest about mornings. Two basins only help if two people get ready together and each still has counter space. In a guest bathroom, one generous basin usually feels better than two small ones squeezed together." },
+      { type: 'heading', text: "Tap position decides more than you think" },
+      {
+        type: 'list',
+        items: [
+          "Wall-mounted tap — clean counter, as in the photo, but the water point must be fixed in the wall before the basin is set.",
+          "Counter-mounted tap — easier to change later; the hole position is cut in the marble, so agree it before production.",
+          "Splash check — a tall vessel basin with a short tap splashes; tap reach and basin depth are planned together.",
+        ],
+      },
+      { type: 'heading', text: "Which marble, and honed or polished?" },
+      { type: 'paragraph', text: "White marble with grey veining suits almost every tile. A stronger stone, like the rosso marble in the photo, can carry a plain bathroom alone — one statement piece, everything else quiet." },
+      {
+        type: 'list',
+        items: [
+          "Polished marble — shiny, veining looks strong, water marks and fingerprints show more.",
+          "Honed marble — matt, softer under bright bathroom lights, marks usually less obvious.",
+        ],
+      },
+      { type: 'paragraph', text: "See samples in your own bathroom light — it is harsher than showroom light, and white marble can look grey or yellow under the wrong bulb." },
+      { type: 'heading', text: "Be honest about marble and water" },
+      { type: 'paragraph', text: "Natural marble is real stone. It needs sealing, and sealing helps but does not make it stain-proof. Perfume, hair dye, toothpaste left sitting and harsh acidic cleaners can etch or mark it. Wipe standing water, use a tray under bottles, and clean with a soft cloth and a stone-safe cleaner." },
+      { type: 'paragraph', text: "If children use the bathroom hard and you want a top you never think about, say so at consultation. If you love real stone, a marble vanity rewards you every morning." },
+      { type: 'heading', text: "Support, plumbing and access" },
+      { type: 'paragraph', text: "Marble is heavy. A floating vanity and a long double top need the right support, checked at measurement before the stone is cut. Plumbing points, mirror height and delivery access are measured at the same visit — a one-piece top must fit through the door and lift." },
+      { type: 'heading', text: "How it works at Humble Home" },
+      {
+        type: 'list',
+        items: [
+          "Consultation — basin style, single or double, tap position and the look you want.",
+          "Site visit and measurement — wall width, plumbing points, mirror and light positions, delivery access.",
+          "Design and selection — marble, honed or polished, basin shape, edge detail and cabinet.",
+          "Quotation and approval — production starts only after you approve it.",
+          "Production — stone cut and finished to your measurements.",
+          "Delivery and installation — fitted, levelled and checked in your bathroom.",
+          "Final handover — checked with you, care explained.",
+        ],
+      },
+      { type: 'paragraph', text: "Final price depends on the vanity size, the marble chosen, basin style and the cabinet, so it is confirmed by written quotation after measurement." },
+      { type: 'heading', text: "Visit Humble Home" },
+      { type: 'paragraph', text: "Visit GD-01, GD-45, GC-47, Dragon Mart 2, International City. Sunday–Thursday 10:00–22:00, Friday–Saturday 10:00–23:00. Call or WhatsApp +971 55 485 0711, or email enquiry@humblehomefurniture.com. Consultation is free." },
+      { type: 'heading', text: "Frequently asked questions" },
+      { type: 'heading', text: "Does Humble Home make marble bathroom vanities in Dubai?" },
+      { type: 'paragraph', text: "Yes — custom marble vanities made to measure, including carved vessel basins like the rosso marble basin in the photo, marble tops with undermount basins, and single or double vanities, measured, made and installed by our own team." },
+      { type: 'heading', text: "Vessel basin or undermount basin — which is better?" },
+      { type: 'paragraph', text: "A vessel basin makes the stone the statement and needs a lower counter; an undermount basin wipes clean more easily and looks calmer. The right choice depends on counter height, tap position and how the bathroom is used." },
+      { type: 'heading', text: "Does marble stain in a bathroom?" },
+      { type: 'paragraph', text: "It can. Perfume, hair dye and acidic cleaners can etch or mark natural marble, and sealing helps but does not make it stain-proof. Wipe standing water, keep bottles on a tray, and use a stone-safe cleaner." },
+      { type: 'heading', text: "Honed or polished marble for a vanity?" },
+      { type: 'paragraph', text: "Polished is shiny with stronger-looking veining and shows water marks more; honed is matt, softer under bright bathroom light, and marks are usually less obvious. Choose from samples in your own bathroom light." },
+      { type: 'heading', text: "How much does a marble bathroom vanity cost in Dubai?" },
+      { type: 'paragraph', text: "It depends on the size, the marble, basin style and cabinet, so the final price is confirmed by written quotation after a free consultation and measurement." },
+    ],
+  },
   {
     slug: "marble-kitchen-island-dubai",
     title: "Marble Kitchen Island in Dubai: How to Plan a Waterfall Island That Works Every Day",
