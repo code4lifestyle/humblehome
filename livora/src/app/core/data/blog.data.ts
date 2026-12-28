@@ -19,11 +19,81 @@ export const BLOG_TAGS: BlogTag[] = [
  * order for equal dates — except the first five entries below, new original Humble Home posts dated 2026-12-07
  * ("Custom Sofa in Dubai"), 2026-12-08 ("Made-to-Measure Curtains in Dubai"), 2026-12-11
  * ("Custom Furniture for Hotels in Dubai"), 2026-12-12 ("Custom Marble Furniture in Dubai") and 2026-12-13
- * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai") and 2026-12-19 ("Blackout Curtains in Dubai") and 2026-12-20 ("Custom Console Tables in Dubai") and 2026-12-21 ("Custom Armchairs in Dubai") and 2026-12-23 ("Custom L-Shaped Sofas in Dubai") and 2026-12-24 ("Custom Side Tables in Dubai") and 2026-12-25 ("Sheer Curtains in Dubai") and 2026-12-26 ("Marble Kitchen Island in Dubai") and 2026-12-27 ("Marble Bathroom Vanity in Dubai"),
+ * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai") and 2026-12-19 ("Blackout Curtains in Dubai") and 2026-12-20 ("Custom Console Tables in Dubai") and 2026-12-21 ("Custom Armchairs in Dubai") and 2026-12-23 ("Custom L-Shaped Sofas in Dubai") and 2026-12-24 ("Custom Side Tables in Dubai") and 2026-12-25 ("Sheer Curtains in Dubai") and 2026-12-26 ("Marble Kitchen Island in Dubai") and 2026-12-27 ("Marble Bathroom Vanity in Dubai") and 2026-12-28 ("Curved Sofas in Dubai"),
  * written for Humble Home's own services. They are not part of the
  * original Livora set.
  */
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "curved-sofas-dubai",
+    title: "Curved Sofas in Dubai: How to Plan a Sculptural Sofa That Still Seats Comfortably",
+    excerpt:
+      "Curved sofas in Dubai, made to measure: plan the curve, seat depth, back height, boucle or velvet fabric, coffee table and rug so the shape works every day. Free consultation at Humble Home, Dragon Mart 2.",
+    image: "assets/images/hh-1-04-600x600.jpg",
+    date: '2026-12-28',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      { type: 'paragraph', text: "A curved sofa changes a room before anyone sits down. Its soft line breaks up straight walls and square windows, which is why curved and cloud sofas are now asked for in Dubai villas and large apartments. But a beautiful curve can also waste seats or block a walkway. The shape has to be planned, not only liked in a photo." },
+      { type: 'paragraph', text: "Humble Home makes curved sofas in Dubai made to measure for your room: a gentle curved three-seater like the cream cloud sofa in the photo above, a longer serpentine sofa for a villa living room, or a curved chaise end for reading and stretching out — measured, made, delivered and installed by our own team." },
+      { type: 'heading', text: "First decide what the curve is for" },
+      {
+        type: 'list',
+        items: [
+          "Conversation — a gentle curve turns people slightly towards each other, good for a formal living room or majlis-style seating.",
+          "Flow — a curved back softens the edge between living and dining areas in an open-plan room, without a straight sofa acting like a wall.",
+          "Chaise comfort — one rounded, extended end gives a place to put your legs up without a separate ottoman.",
+          "Statement — in a large, plain room, the sofa itself becomes the feature, so everything else can stay quiet.",
+        ],
+      },
+      { type: 'paragraph', text: "Each purpose gives a different depth and back height: proper support for conversation, or a low cloud shape for relaxed sitting." },
+      { type: 'heading', text: "Measure the curve, not just the length" },
+      { type: 'paragraph', text: "A curved sofa is deeper at the ends than in the middle, so length alone is not enough. Measure the wall, walkway, door swings and curtain stack, and tape the outline on the floor to test it. Then check the route in: lift, stairs and doors decide whether it arrives in one piece or in sections." },
+      { type: 'heading', text: "Seat depth, back height and comfort" },
+      {
+        type: 'list',
+        items: [
+          "Seat depth — deeper seats feel relaxed but can leave shorter legs unsupported; scatter cushions can adjust this.",
+          "Back height — a low, sculptural back suits a calm modern room; a higher back supports reading and longer sitting.",
+          "Firmness — soft foam gives the cloud look, but too soft and the curve loses its shape when people sit.",
+          "Arms — many curved sofas have no separate arms; the rounded end itself becomes the arm, so its height matters.",
+        ],
+      },
+      { type: 'heading', text: "Fabric for a curved shape" },
+      { type: 'paragraph', text: "Curves show fabric clearly. Boucle and textured weaves, like the cream fabric in the photo, emphasise the soft shape. Velvet gives a richer, more formal curve. Linen-look fabric keeps the room calm, but a pale colour needs more care in a busy home. Choose samples in your own light." },
+      { type: 'heading', text: "Coffee table, rug and side tables" },
+      { type: 'paragraph', text: "Plan the pieces around the curve together. A round or organic-shaped coffee table usually sits better inside a curve than a sharp rectangle, and a round rug, as in the photo, echoes the shape. Leave space at one end for a side table and lamp, because a curved sofa often has no flat side for a drink." },
+      { type: 'heading', text: "How it works at Humble Home" },
+      {
+        type: 'list',
+        items: [
+          "Consultation — the look you want, how the room is used, and how many people must sit comfortably.",
+          "Site visit and measurement — room size, walkways, curtain and door clearance, and the delivery route in.",
+          "Design and selection — curve shape, length, seat depth, back height, fabric and cushions.",
+          "Quotation and approval — production starts only after you approve it.",
+          "Production — made to your measurements.",
+          "Delivery and installation — placed, levelled and checked in your room.",
+          "Final handover — checked with you, care explained.",
+        ],
+      },
+      { type: 'paragraph', text: "Final price depends on the size, the shape, the fabric and the cushions included, so it is confirmed by written quotation after measurement." },
+      { type: 'heading', text: "Visit Humble Home" },
+      { type: 'paragraph', text: "Visit GD-01, GD-45, GC-47, Dragon Mart 2, International City. Sunday–Thursday 10:00–22:00, Friday–Saturday 10:00–23:00. Call or WhatsApp +971 55 485 0711, or email enquiry@humblehomefurniture.com. Consultation is free." },
+      { type: 'heading', text: "Frequently asked questions" },
+      { type: 'heading', text: "Does Humble Home make curved sofas in Dubai?" },
+      { type: 'paragraph', text: "Yes — curved, cloud and chaise-end sofas made to measure for your room, like the cream curved sofa in the photo, measured, made, delivered and installed by our own team." },
+      { type: 'heading', text: "Is a curved sofa comfortable for everyday sitting?" },
+      { type: 'paragraph', text: "Yes, if seat depth, back height and firmness suit how you sit. A higher back and firmer seat suit daily family use." },
+      { type: 'heading', text: "How much space does a curved sofa need?" },
+      { type: 'paragraph', text: "More than its length suggests, because the ends are deeper and need walkway space. Tape the outline on your floor and check it at measurement." },
+      { type: 'heading', text: "What fabric is best for a curved sofa?" },
+      { type: 'paragraph', text: "Boucle and textured weaves emphasise the soft shape, velvet looks richer and more formal, and linen-look fabric keeps the room calm. Choose from samples in your own light, especially in cream and sand colours." },
+      { type: 'heading', text: "What coffee table goes with a curved sofa?" },
+      { type: 'paragraph', text: "A round or organic-shaped table usually fits the curve best, with a side table at one end for drinks and a lamp. Plan the rug size with the sofa so the arrangement does not look lost." },
+      { type: 'heading', text: "How much does a curved sofa cost in Dubai?" },
+      { type: 'paragraph', text: "It depends on the size, shape, fabric and cushions, so the final price is confirmed by written quotation after a free consultation and measurement." },
+    ],
+  },
   {
     slug: "marble-bathroom-vanity-dubai",
     title: "Marble Bathroom Vanity in Dubai: How to Choose a Basin, Top and Finish That Last",
