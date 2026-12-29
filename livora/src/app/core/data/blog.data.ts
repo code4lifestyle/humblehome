@@ -19,11 +19,82 @@ export const BLOG_TAGS: BlogTag[] = [
  * order for equal dates — except the first five entries below, new original Humble Home posts dated 2026-12-07
  * ("Custom Sofa in Dubai"), 2026-12-08 ("Made-to-Measure Curtains in Dubai"), 2026-12-11
  * ("Custom Furniture for Hotels in Dubai"), 2026-12-12 ("Custom Marble Furniture in Dubai") and 2026-12-13
- * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai") and 2026-12-19 ("Blackout Curtains in Dubai") and 2026-12-20 ("Custom Console Tables in Dubai") and 2026-12-21 ("Custom Armchairs in Dubai") and 2026-12-23 ("Custom L-Shaped Sofas in Dubai") and 2026-12-24 ("Custom Side Tables in Dubai") and 2026-12-25 ("Sheer Curtains in Dubai") and 2026-12-26 ("Marble Kitchen Island in Dubai") and 2026-12-27 ("Marble Bathroom Vanity in Dubai") and 2026-12-28 ("Curved Sofas in Dubai"),
+ * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai") and 2026-12-19 ("Blackout Curtains in Dubai") and 2026-12-20 ("Custom Console Tables in Dubai") and 2026-12-21 ("Custom Armchairs in Dubai") and 2026-12-23 ("Custom L-Shaped Sofas in Dubai") and 2026-12-24 ("Custom Side Tables in Dubai") and 2026-12-25 ("Sheer Curtains in Dubai") and 2026-12-26 ("Marble Kitchen Island in Dubai") and 2026-12-27 ("Marble Bathroom Vanity in Dubai") and 2026-12-28 ("Curved Sofas in Dubai") and 2026-12-29 ("Modular Sofas in Dubai"),
  * written for Humble Home's own services. They are not part of the
  * original Livora set.
  */
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "modular-sofas-dubai",
+    title: "Modular Sofas in Dubai: How to Plan Sections That Fit Your Room and Your Lift",
+    excerpt:
+      "Modular sofas in Dubai, made to measure in sections: plan the layout, chaise, seat depth and fabric so it fits your room, your lift and your life. Free consultation at Humble Home, Dragon Mart 2.",
+    image: "assets/images/hh-2-18.jpg",
+    date: '2026-12-29',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      { type: 'paragraph', text: "A modular sofa is built in separate sections — a corner piece, a straight seat, a chaise, an ottoman — that join together in your room. It is the right answer when a normal one-piece sofa is too big for the lift, too fixed for an open-plan room, or too small for a large villa living room. The cream tufted modular sofa in the photo, in our showroom, shows the idea: deep padded sections with a wide chaise end." },
+      { type: 'paragraph', text: "Humble Home makes modular sofas in Dubai made to measure: you choose how many sections, how deep each seat is, and which fabric covers them — measured, made, delivered and installed by our own team." },
+      { type: 'heading', text: "Why modular, not one fixed sofa" },
+      {
+        type: 'list',
+        items: [
+          "Access — sections pass through apartment doors, corridors and lifts that a one-piece sofa cannot, then join inside the room.",
+          "Layout freedom — straight today, L-shape tomorrow, two smaller sofas if you move home.",
+          "Exact fit — add a section to fill a long wall, or a chaise where you actually stretch out.",
+          "Growth — a family that grows can add a seat or ottoman later instead of replacing the whole sofa.",
+        ],
+      },
+      { type: 'heading', text: "Plan the layout before the look" },
+      { type: 'paragraph', text: "Start with the room, not the catalogue. Measure the wall, the walkway behind and beside the sofa, door swings and curtain stack. Tape the outline on the floor and walk around it. Then decide the shape: a straight run with a chaise for a family room, an L or U for a villa majlis-style living room, or two facing runs for conversation. Count real seats — how many people must sit comfortably every day, not only on Eid." },
+      { type: 'heading', text: "Sections, chaise and ottoman" },
+      {
+        type: 'list',
+        items: [
+          "Corner section — turns the run and is usually the most sat-in seat, so its depth matters.",
+          "Chaise section — a long seat for legs-up comfort; choose the side by your room, not by a photo.",
+          "Armless middle sections — add length without adding bulk, good for long walls.",
+          "Ottoman — extra seat, footrest or tray table, and it moves where guests need it.",
+        ],
+      },
+      { type: 'heading', text: "Seat depth, height and firmness" },
+      { type: 'paragraph', text: "Modular sofas are often deep and low, like the cloud style in the photo. Deep seats feel relaxed but can leave shorter legs unsupported — scatter cushions adjust this. A low back looks calm and modern; a higher back supports reading and longer sitting. Foam that is too soft loses its shape where sections join, so firmness should suit daily family use, not only the showroom sit." },
+      { type: 'heading', text: "Fabric for sections that move" },
+      { type: 'paragraph', text: "Sections rub against each other every time you rearrange them, so choose a fabric that handles movement: boucle and textured weaves hide wear and give the soft cloud look, velvet looks richer and more formal, and linen-look fabric keeps a large sofa calm. In cream and sand colours, see samples in your own light before you decide, and ask how the fabric cleans." },
+      { type: 'heading', text: "Check the route in: lift, doors, stairs" },
+      { type: 'paragraph', text: "This is where modular earns its money. At the site visit we measure the lift, stair turns, corridor and apartment door, then size each section to pass through them. A sofa designed in sections from the start arrives cleanly; a one-piece sofa that does not fit is a problem on delivery day." },
+      { type: 'heading', text: "How it works at Humble Home" },
+      {
+        type: 'list',
+        items: [
+          "Consultation — the look you want, how the room is used, and how many people must sit comfortably.",
+          "Site visit and measurement — room size, walkways, curtain and door clearance, and the delivery route in.",
+          "Design and selection — sections, chaise side, seat depth, back height, fabric and cushions.",
+          "Quotation and approval — production starts only after you approve it.",
+          "Production — made to your measurements.",
+          "Delivery and installation — sections carried in, joined, levelled and checked in your room.",
+          "Final handover — checked with you, care explained.",
+        ],
+      },
+      { type: 'paragraph', text: "Final price depends on the number of sections, the size, the fabric and the cushions included, so it is confirmed by written quotation after measurement." },
+      { type: 'heading', text: "Visit Humble Home" },
+      { type: 'paragraph', text: "Visit GD-01, GD-45, GC-47, Dragon Mart 2, International City. Sunday–Thursday 10:00–22:00, Friday–Saturday 10:00–23:00. Call or WhatsApp +971 55 485 0711, or email enquiry@humblehomefurniture.com. Consultation is free." },
+      { type: 'heading', text: "Frequently asked questions" },
+      { type: 'heading', text: "Does Humble Home make modular sofas in Dubai?" },
+      { type: 'paragraph', text: "Yes — modular sofas made to measure in sections for your room, like the cream tufted modular sofa in the photo, measured, made, delivered and installed by our own team." },
+      { type: 'heading', text: "What is the advantage of a modular sofa?" },
+      { type: 'paragraph', text: "Sections fit through lifts and doors, rearrange when your room or home changes, and can grow with an added seat or ottoman later." },
+      { type: 'heading', text: "Can I add sections later?" },
+      { type: 'paragraph', text: "Yes, if the layout and fabric are planned for it from the start. Tell us at consultation if you may add a chaise or seat later." },
+      { type: 'heading', text: "Is a deep modular sofa comfortable for everyday sitting?" },
+      { type: 'paragraph', text: "Yes, if seat depth, back height and firmness suit how you sit. Scatter cushions help shorter legs on a deep seat." },
+      { type: 'heading', text: "What fabric is best for a modular sofa?" },
+      { type: 'paragraph', text: "Boucle and textured weaves hide wear where sections move, velvet looks richer, and linen-look fabric keeps a large sofa calm. Choose from samples in your own light." },
+      { type: 'heading', text: "How much does a modular sofa cost in Dubai?" },
+      { type: 'paragraph', text: "It depends on the number of sections, size, fabric and cushions, so the final price is confirmed by written quotation after a free consultation and measurement." },
+    ],
+  },
   {
     slug: "curved-sofas-dubai",
     title: "Curved Sofas in Dubai: How to Plan a Sculptural Sofa That Still Seats Comfortably",
