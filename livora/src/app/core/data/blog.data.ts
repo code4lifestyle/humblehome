@@ -19,11 +19,81 @@ export const BLOG_TAGS: BlogTag[] = [
  * order for equal dates — except the first five entries below, new original Humble Home posts dated 2026-12-07
  * ("Custom Sofa in Dubai"), 2026-12-08 ("Made-to-Measure Curtains in Dubai"), 2026-12-11
  * ("Custom Furniture for Hotels in Dubai"), 2026-12-12 ("Custom Marble Furniture in Dubai") and 2026-12-13
- * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai") and 2026-12-19 ("Blackout Curtains in Dubai") and 2026-12-20 ("Custom Console Tables in Dubai") and 2026-12-21 ("Custom Armchairs in Dubai") and 2026-12-23 ("Custom L-Shaped Sofas in Dubai") and 2026-12-24 ("Custom Side Tables in Dubai") and 2026-12-25 ("Sheer Curtains in Dubai") and 2026-12-26 ("Marble Kitchen Island in Dubai") and 2026-12-27 ("Marble Bathroom Vanity in Dubai") and 2026-12-28 ("Curved Sofas in Dubai") and 2026-12-29 ("Modular Sofas in Dubai"),
+ * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai") and 2026-12-19 ("Blackout Curtains in Dubai") and 2026-12-20 ("Custom Console Tables in Dubai") and 2026-12-21 ("Custom Armchairs in Dubai") and 2026-12-23 ("Custom L-Shaped Sofas in Dubai") and 2026-12-24 ("Custom Side Tables in Dubai") and 2026-12-25 ("Sheer Curtains in Dubai") and 2026-12-26 ("Marble Kitchen Island in Dubai") and 2026-12-27 ("Marble Bathroom Vanity in Dubai") and 2026-12-28 ("Curved Sofas in Dubai") and 2026-12-29 ("Modular Sofas in Dubai") and 2026-12-30 ("Custom Sideboards in Dubai"),
  * written for Humble Home's own services. They are not part of the
  * original Livora set.
  */
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "custom-sideboards-dubai",
+    title: "Custom Sideboards in Dubai: How to Choose the Right Length, Storage and Finish",
+    excerpt:
+      "Custom sideboards in Dubai, made to measure for dining and living rooms: plan length, depth, doors, drawers, shelves and walnut, oak or marble finish. Free consultation at Humble Home, Dragon Mart 2.",
+    image: "assets/images/hh-1-01-600x600.jpg",
+    date: '2026-12-30',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      { type: 'paragraph', text: "A sideboard does quiet, useful work. It stores serving dishes, table linen, games, chargers and the things that otherwise live on the dining table, and its top gives you a calm surface for a lamp, a bowl or art. In a Dubai villa or apartment, the problem is rarely finding a sideboard — it is finding one that is the right length for the wall, deep enough for what you own, and in a finish that sits well with your floor and curtains." },
+      { type: 'paragraph', text: "Humble Home makes custom sideboards in Dubai made to measure, like the fluted walnut sideboard in the photo: measured for your wall, built with the doors, drawers and shelves you actually need, and delivered and installed by our own team." },
+      { type: 'heading', text: "Start with what must go inside" },
+      { type: 'paragraph', text: "Before the look, list what the sideboard must hold. Large serving platters and trays need depth and tall shelf space. Cutlery and table linen suit shallow drawers. Bottles, board games and children's things need doors that close fully so the room looks tidy. Measure your largest items and tell us at consultation — the inside should be planned around them, not guessed after the piece arrives." },
+      {
+        type: 'list',
+        items: [
+          "Doors — best for large items and a clean, unbroken front; adjustable shelves inside change with your needs.",
+          "Drawers — best for cutlery, linen, documents and small things you reach for often.",
+          "Open shelves — good for books and display, but everything on them must look tidy every day.",
+          "A mix — many families choose doors at the ends and drawers in the middle, so both large and small storage are covered.",
+        ],
+      },
+      { type: 'heading', text: "Length, height and depth that fit the room" },
+      { type: 'paragraph', text: "Length should answer to the wall and the furniture near it. In a dining room, a sideboard a little shorter than the dining table usually looks balanced and leaves walking space at both ends. Height matters too: a low sideboard keeps sight lines open under art or a mirror, while a taller piece holds more but can crowd a small room. Depth is the measurement people forget — too shallow and platters will not fit, too deep and it eats the walkway behind dining chairs. At the site visit we measure the wall, skirting, sockets, door swings and curtain stack, so the piece sits flush instead of a centimetre short or proud." },
+      { type: 'heading', text: "Finish: walnut, oak, painted or marble top" },
+      { type: 'paragraph', text: "Walnut, like the sideboard in the photo, brings warm depth and pairs well with cream sofas and beige curtains. Oak is lighter and calmer, good in bright rooms. A painted finish can match your wall colour for a quiet, built-in look, or contrast with it as a feature. A marble top adds a cool, hard surface that handles serving dishes and drinks well and ties the piece to a marble dining or coffee table. Fluted or reeded fronts, plain flat doors and framed doors each change the character — fluting adds shadow and craft, plain fronts look modern and calm. See finish samples in your own light before you decide, because Dubai daylight changes colour through the day." },
+      { type: 'heading', text: "Handles, legs and the details you touch daily" },
+      {
+        type: 'list',
+        items: [
+          "Handles — slim metal, timber pulls, or push-to-open for a handle-free front; choose what your hand likes, not only what photographs well.",
+          "Legs or plinth — legs make a long piece look lighter and let a robot vacuum pass; a plinth looks solid and built-in.",
+          "Soft-close doors and drawers — quieter in a majlis or open-plan room, and kinder to the piece over years of use.",
+          "Cable holes — worth planning if a lamp, speaker or charger will live on or in the sideboard.",
+        ],
+      },
+      { type: 'heading', text: "Check the route in" },
+      { type: 'paragraph', text: "A long sideboard must also reach the room. At measurement we check lift size, stair turns, corridor width and door openings. If a one-piece sideboard cannot pass, it can be planned in sections that join neatly in the room — decided before production, not discovered on delivery day." },
+      { type: 'heading', text: "How it works at Humble Home" },
+      {
+        type: 'list',
+        items: [
+          "Consultation — the look you want, what must be stored, and where the sideboard will sit.",
+          "Site visit and measurement — wall length, skirting, sockets, walkways and the delivery route in.",
+          "Design and selection — length, height, depth, doors, drawers, shelves, finish, top and handles.",
+          "Quotation and approval — production starts only after you approve it.",
+          "Production — made to your measurements.",
+          "Delivery and installation — carried in, levelled, doors and drawers checked in your room.",
+          "Final handover — checked with you, care explained.",
+        ],
+      },
+      { type: 'paragraph', text: "Final price depends on length, depth, finish, top material and the internal layout, so it is confirmed by written quotation after measurement." },
+      { type: 'heading', text: "Visit Humble Home" },
+      { type: 'paragraph', text: "Visit GD-01, GD-45, GC-47, Dragon Mart 2, International City. Sunday–Thursday 10:00–22:00, Friday–Saturday 10:00–23:00. Call or WhatsApp +971 55 485 0711, or email enquiry@humblehomefurniture.com. Consultation is free." },
+      { type: 'heading', text: "Frequently asked questions" },
+      { type: 'heading', text: "Does Humble Home make custom sideboards in Dubai?" },
+      { type: 'paragraph', text: "Yes — sideboards made to measure for your wall and storage, like the fluted walnut sideboard in the photo, measured, made, delivered and installed by our own team." },
+      { type: 'heading', text: "What size sideboard should I choose?" },
+      { type: 'paragraph', text: "Let the wall, the dining table length and the walkway decide. Measure your largest stored items first, then set length, height and depth around them and the room." },
+      { type: 'heading', text: "Doors or drawers — which is better?" },
+      { type: 'paragraph', text: "Doors suit large items like platters and trays; drawers suit cutlery, linen and small things. Many homes choose a mix of both." },
+      { type: 'heading', text: "Can the sideboard have a marble top?" },
+      { type: 'paragraph', text: "Yes. A marble top gives a hard, cool serving surface and can match a marble dining or coffee table in the same room." },
+      { type: 'heading', text: "What if a long sideboard will not fit in the lift?" },
+      { type: 'paragraph', text: "We measure the lift, stairs and doors at the site visit. If needed, the sideboard is planned in sections that join in the room." },
+      { type: 'heading', text: "How much does a custom sideboard cost in Dubai?" },
+      { type: 'paragraph', text: "It depends on length, depth, finish, top material and internal layout, so the final price is confirmed by written quotation after a free consultation and measurement." },
+    ],
+  },
   {
     slug: "modular-sofas-dubai",
     title: "Modular Sofas in Dubai: How to Plan Sections That Fit Your Room and Your Lift",
