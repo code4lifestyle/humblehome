@@ -19,11 +19,84 @@ export const BLOG_TAGS: BlogTag[] = [
  * order for equal dates — except the first five entries below, new original Humble Home posts dated 2026-12-07
  * ("Custom Sofa in Dubai"), 2026-12-08 ("Made-to-Measure Curtains in Dubai"), 2026-12-11
  * ("Custom Furniture for Hotels in Dubai"), 2026-12-12 ("Custom Marble Furniture in Dubai") and 2026-12-13
- * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai") and 2026-12-19 ("Blackout Curtains in Dubai") and 2026-12-20 ("Custom Console Tables in Dubai") and 2026-12-21 ("Custom Armchairs in Dubai") and 2026-12-23 ("Custom L-Shaped Sofas in Dubai") and 2026-12-24 ("Custom Side Tables in Dubai") and 2026-12-25 ("Sheer Curtains in Dubai") and 2026-12-26 ("Marble Kitchen Island in Dubai") and 2026-12-27 ("Marble Bathroom Vanity in Dubai") and 2026-12-28 ("Curved Sofas in Dubai") and 2026-12-29 ("Modular Sofas in Dubai") and 2026-12-30 ("Custom Sideboards in Dubai"),
+ * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai") and 2026-12-19 ("Blackout Curtains in Dubai") and 2026-12-20 ("Custom Console Tables in Dubai") and 2026-12-21 ("Custom Armchairs in Dubai") and 2026-12-23 ("Custom L-Shaped Sofas in Dubai") and 2026-12-24 ("Custom Side Tables in Dubai") and 2026-12-25 ("Sheer Curtains in Dubai") and 2026-12-26 ("Marble Kitchen Island in Dubai") and 2026-12-27 ("Marble Bathroom Vanity in Dubai") and 2026-12-28 ("Curved Sofas in Dubai") and 2026-12-29 ("Modular Sofas in Dubai") and 2026-12-30 ("Custom Sideboards in Dubai") and 2026-12-31 ("Choosing a Marble Slab in Dubai"),
  * written for Humble Home's own services. They are not part of the
  * original Livora set.
  */
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "choosing-marble-slab-dubai",
+    title: "Choosing a Marble Slab in Dubai: How to Pick Colour, Veining and Finish for Custom Furniture",
+    excerpt:
+      "Choosing a marble slab in Dubai for a custom table, console or vanity: compare colour, veining, polished or honed finish, thickness and edge before cutting. Free consultation at Humble Home, Dragon Mart 2.",
+    image: "assets/images/hh-3-14-600x600.jpg",
+    date: '2026-12-31',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      { type: 'paragraph', text: "A marble name is not a promise. Two slabs sold under the same name can look quite different — one pale and quiet, the next with bold veins running corner to corner. Choosing a marble slab in Dubai should start with the actual slab, not a small sample. The photo shows why: cream, deep brown and terracotta-toned slabs side by side, each with its own character." },
+      { type: 'paragraph', text: "Humble Home makes custom marble furniture in Dubai — dining tables, coffee tables, console tables, side tables, kitchen islands and vanities made to measure. The slab becomes the face of the piece, so choose it well before anything is cut." },
+      { type: 'heading', text: "Start with where the piece will live" },
+      { type: 'paragraph', text: "A daily dining table, an entry console and a bathroom vanity ask different things from stone. Daily dining means lemon and coffee near the surface, so a calmer vein and honed finish are easier to live with. A console is touched less, so a dramatic vein can be the feature." },
+      { type: 'heading', text: "Colour: look at the background, not only the vein" },
+      { type: 'paragraph', text: "Buyers often look at veining first, yet the background colour fills most of the table. White brightens a room. Cream and beige, like the left slab in the photo, feel warmer with timber and walnut. Brown and darker stones, like the centre slab, ground a large room and hide marks better, but need light around them. Compare it against your floor, sofa and curtains, because strong Dubai daylight changes how stone reads." },
+      { type: 'heading', text: "Veining: quiet, balanced or dramatic" },
+      {
+        type: 'list',
+        items: [
+          "Quiet veining — fine, soft lines; calm in small rooms.",
+          "Balanced veining — clear movement without taking over; safest for most tables.",
+          "Dramatic veining — bold veins as centrepiece; keep other patterns simple.",
+          "Where the vein lands — ask how the top is marked out, so the strongest vein is not cut off at an edge.",
+        ],
+      },
+      { type: 'paragraph', text: "If two pieces must match — a table with a console, or a pair of vanities — say so early, so they come from the same slab or lot and the colour agrees." },
+      { type: 'heading', text: "Polished or honed finish" },
+      { type: 'paragraph', text: "Polished is smooth and shiny; it deepens colour and shows veining clearly, suiting consoles and feature pieces. Honed is soft and matte; it hides small marks better, and many families prefer it for a daily dining table or island. Look at both finishes on the same stone if you can — the same slab can look like two materials." },
+      { type: 'heading', text: "Thickness, edge and support" },
+      { type: 'paragraph', text: "A slimmer top looks light on a coffee or side table. A larger dining top needs proper support from its base, planned with the stone. The edge is what your hand touches daily: straight is clean and modern, rounded bullnose is softer, bevelled catches light. Agree thickness, edge and base together at design stage." },
+      { type: 'heading', text: "Check the actual slab before cutting" },
+      {
+        type: 'list',
+        items: [
+          "See the full slab, not only a sample — veining and colour vary across one slab.",
+          "Look in good light and from a distance, the way you will see the table in your room.",
+          "Ask about natural features — fissures, filled areas and colour shifts; know where they fall in your piece.",
+          "Confirm the layout — where the top is cut and where the main vein sits.",
+          "Check the route in — stone is heavy, so lift, stairs and doors are measured first.",
+        ],
+      },
+      { type: 'heading', text: "How it works at Humble Home" },
+      {
+        type: 'list',
+        items: [
+          "Consultation — the piece you want, how it will be used, and the look you like.",
+          "Site visit and measurement — room size, walkways and the delivery route in.",
+          "Design and selection — slab, colour, veining, finish, thickness, edge and base agreed before cutting.",
+          "Quotation and approval — production starts only after you approve it.",
+          "Production — cut and finished to your measurements.",
+          "Delivery and installation — carried in, set and levelled by our own team.",
+          "Final handover — checked with you, care explained.",
+        ],
+      },
+      { type: 'paragraph', text: "Final price depends on the stone chosen, the size of the piece, thickness, edge work and the base, so it is confirmed by written quotation after consultation and measurement." },
+      { type: 'heading', text: "Visit Humble Home" },
+      { type: 'paragraph', text: "Visit GD-01, GD-45, GC-47, Dragon Mart 2, International City. Sunday–Thursday 10:00–22:00, Friday–Saturday 10:00–23:00. Call or WhatsApp +971 55 485 0711, or email enquiry@humblehomefurniture.com. Consultation is free." },
+      { type: 'heading', text: "Frequently asked questions" },
+      { type: 'heading', text: "Can I choose the actual marble slab for my table?" },
+      { type: 'paragraph', text: "Yes — you agree the stone, colour and veining before cutting, because no two natural slabs are alike." },
+      { type: 'heading', text: "What is the difference between polished and honed marble?" },
+      { type: 'paragraph', text: "Polished is shiny and shows veining clearly. Honed is matte and hides small marks better for daily use." },
+      { type: 'heading', text: "Will my marble look exactly like the sample?" },
+      { type: 'paragraph', text: "Not exactly — natural stone varies across one slab, so see the full slab before cutting." },
+      { type: 'heading', text: "Can two marble pieces match each other?" },
+      { type: 'paragraph', text: "Yes, if planned early. Matching pieces should be cut from the same slab or the same lot so background colour and veining agree." },
+      { type: 'heading', text: "Does Humble Home make custom marble furniture in Dubai?" },
+      { type: 'paragraph', text: "Yes — dining tables, coffee tables, console tables, side tables, kitchen islands and vanities made to measure, delivered and installed by our own team." },
+      { type: 'heading', text: "How much does a custom marble piece cost in Dubai?" },
+      { type: 'paragraph', text: "It depends on the stone, size, thickness, edge work and base, so the final price is confirmed by written quotation after a free consultation and measurement." },
+    ],
+  },
   {
     slug: "custom-sideboards-dubai",
     title: "Custom Sideboards in Dubai: How to Choose the Right Length, Storage and Finish",
