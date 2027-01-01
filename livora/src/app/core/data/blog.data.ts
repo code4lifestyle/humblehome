@@ -19,11 +19,68 @@ export const BLOG_TAGS: BlogTag[] = [
  * order for equal dates — except the first five entries below, new original Humble Home posts dated 2026-12-07
  * ("Custom Sofa in Dubai"), 2026-12-08 ("Made-to-Measure Curtains in Dubai"), 2026-12-11
  * ("Custom Furniture for Hotels in Dubai"), 2026-12-12 ("Custom Marble Furniture in Dubai") and 2026-12-13
- * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai") and 2026-12-19 ("Blackout Curtains in Dubai") and 2026-12-20 ("Custom Console Tables in Dubai") and 2026-12-21 ("Custom Armchairs in Dubai") and 2026-12-23 ("Custom L-Shaped Sofas in Dubai") and 2026-12-24 ("Custom Side Tables in Dubai") and 2026-12-25 ("Sheer Curtains in Dubai") and 2026-12-26 ("Marble Kitchen Island in Dubai") and 2026-12-27 ("Marble Bathroom Vanity in Dubai") and 2026-12-28 ("Curved Sofas in Dubai") and 2026-12-29 ("Modular Sofas in Dubai") and 2026-12-30 ("Custom Sideboards in Dubai") and 2026-12-31 ("Choosing a Marble Slab in Dubai"),
+ * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai") and 2026-12-19 ("Blackout Curtains in Dubai") and 2026-12-20 ("Custom Console Tables in Dubai") and 2026-12-21 ("Custom Armchairs in Dubai") and 2026-12-23 ("Custom L-Shaped Sofas in Dubai") and 2026-12-24 ("Custom Side Tables in Dubai") and 2026-12-25 ("Sheer Curtains in Dubai") and 2026-12-26 ("Marble Kitchen Island in Dubai") and 2026-12-27 ("Marble Bathroom Vanity in Dubai") and 2026-12-28 ("Curved Sofas in Dubai") and 2026-12-29 ("Modular Sofas in Dubai") and 2026-12-30 ("Custom Sideboards in Dubai") and 2026-12-31 ("Choosing a Marble Slab in Dubai") and 2027-01-01 ("Channel-Tufted Sofas in Dubai"),
  * written for Humble Home's own services. They are not part of the
  * original Livora set.
  */
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "channel-tufted-sofas-dubai",
+    title: "Channel-Tufted Sofas in Dubai: How to Choose the Channel Width, Fabric and Shape",
+    excerpt:
+      "Channel-tufted sofas in Dubai made to measure: choose vertical or horizontal channels, channel width, velvet or boucle fabric, seat depth and corner shape. Free consultation at Humble Home, Dragon Mart 2.",
+    image: "assets/images/hh-1-17-600x600.jpg",
+    date: '2027-01-01',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      { type: 'paragraph', text: "A channel-tufted sofa is recognised by its lines: the upholstery is stitched into long padded ribs — the channels — running in a regular rhythm, like the wide grey-beige corner sectional in the photo. Done well it looks tailored and calm; done badly, the lines wander and the sofa looks tired within a year." },
+      { type: 'paragraph', text: "Humble Home makes channel-tufted sofas in Dubai made to measure: straight sofas, corner and L-shaped sectionals, and matching armchairs, sized for your room and upholstered in the fabric you choose." },
+      { type: 'heading', text: "Vertical or horizontal channels?" },
+      { type: 'paragraph', text: "Vertical channels run up and down, make a backrest look taller, and are the classic fluted look. Horizontal channels run side to side and make a sofa look wider and lower. In a room with a low ceiling, vertical lines help; on a very long wall, horizontal lines can settle the piece." },
+      { type: 'heading', text: "Channel width changes the whole look" },
+      { type: 'paragraph', text: "Narrow channels look fine and detailed, almost like corduroy. Wide channels look soft and bold, like the photo, where each rib is broad enough to sit on comfortably. Width decides how many channels fit across the sofa, so plan it with the total length. On a corner shape, channels should turn the corner cleanly and line up on both sides." },
+      { type: 'heading', text: "Where should the channels run?" },
+      { type: 'paragraph', text: "Channels can cover only the backrest, or continue across seat and arms for a fully fluted look. Back-only is easier to clean if children eat on the sofa. Seat channels look striking, but crumbs settle in the grooves, so they suit a formal living room better than a family TV room." },
+      { type: 'heading', text: "Fabric: velvet, boucle or woven?" },
+      { type: 'paragraph', text: "Velvet shows channels beautifully because light catches each rib differently — but pile direction must match on every channel, or panels look different colours. Boucle is soft, textured and hides small marks. A tight woven fabric is most forgiving for family use and pets. Check a large sample in your own light: strong Dubai daylight can make grey look beige." },
+      { type: 'heading', text: "Comfort is planned, not guessed" },
+      { type: 'paragraph', text: "Seat depth, back height and cushion firmness matter more than the stitching. A deep seat suits lounging; a shallower seat is easier for older family members to stand up from. Wide arms look generous but take seating space, so on a fixed wall we balance arm width against seats needed." },
+      { type: 'heading', text: "Planning a corner or sectional" },
+      { type: 'paragraph', text: "Measure both walls, the walkway, and the route in — lift, stairs and doors. A large corner piece is built in sections that join on site, so it reaches apartments a one-piece sofa cannot. Decide which side the corner sits on before production; it cannot be flipped later." },
+      { type: 'heading', text: "Looking after the channels" },
+      { type: 'paragraph', text: "Vacuum along the grooves with a soft brush attachment so dust does not build up in the stitching lines. Blot spills at once; do not rub velvet pile. Turn and fluff loose cushions regularly so the seat channels wear evenly." },
+      { type: 'heading', text: "How it works at Humble Home" },
+      {
+        type: 'list',
+        items: [
+          "Consultation — the style you like, how the room is used, and who sits there daily.",
+          "Site visit and measurement — wall length, walkways and the delivery route in.",
+          "Design and selection — shape, channel direction and width, fabric, seat depth and cushions agreed before production.",
+          "Quotation and approval — production starts only after you approve it.",
+          "Production — made to your measurements.",
+          "Delivery and installation — carried in, joined and set by our own team.",
+          "Final handover — checked with you, care explained.",
+        ],
+      },
+      { type: 'paragraph', text: "Final price depends on the size and shape of the sofa, the fabric chosen and the stitching detail, so it is confirmed by written quotation after consultation and measurement." },
+      { type: 'heading', text: "Visit Humble Home" },
+      { type: 'paragraph', text: "Visit GD-01, GD-45, GC-47, Dragon Mart 2, International City. Sunday–Thursday 10:00–22:00, Friday–Saturday 10:00–23:00. Call or WhatsApp +971 55 485 0711, or email enquiry@humblehomefurniture.com. Consultation is free." },
+      { type: 'heading', text: "Frequently asked questions" },
+      { type: 'heading', text: "What is a channel-tufted sofa?" },
+      { type: 'paragraph', text: "It is a sofa whose upholstery is stitched into long padded ribs, called channels, running vertically or horizontally across the back, seat or arms. It is also called a fluted sofa." },
+      { type: 'heading', text: "Are channel-tufted sofas comfortable?" },
+      { type: 'paragraph', text: "Yes, if seat depth, back height and cushion firmness are planned for how you sit. The channels are an upholstery detail; comfort comes from the proportions underneath." },
+      { type: 'heading', text: "Which fabric is best for a channel sofa?" },
+      { type: 'paragraph', text: "Velvet shows the channels most clearly, boucle gives a soft textured look, and a tight woven fabric is most forgiving for daily family use. The right choice depends on the room and who uses it." },
+      { type: 'heading', text: "Can a channel sofa be made as a corner sectional?" },
+      { type: 'paragraph', text: "Yes. Corner and L-shaped channel sectionals are built in sections that join on site, with the channels lined up around the corner." },
+      { type: 'heading', text: "How do I clean between the channels?" },
+      { type: 'paragraph', text: "Vacuum along the grooves with a soft brush attachment, and blot spills immediately without rubbing the fabric pile." },
+      { type: 'heading', text: "How much does a custom channel-tufted sofa cost in Dubai?" },
+      { type: 'paragraph', text: "It depends on the size, shape, fabric and stitching detail, so the final price is confirmed by written quotation after a free consultation and measurement." },
+    ],
+  },
   {
     slug: "choosing-marble-slab-dubai",
     title: "Choosing a Marble Slab in Dubai: How to Pick Colour, Veining and Finish for Custom Furniture",
