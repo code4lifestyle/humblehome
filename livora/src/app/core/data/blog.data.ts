@@ -19,11 +19,78 @@ export const BLOG_TAGS: BlogTag[] = [
  * order for equal dates — except the first five entries below, new original Humble Home posts dated 2026-12-07
  * ("Custom Sofa in Dubai"), 2026-12-08 ("Made-to-Measure Curtains in Dubai"), 2026-12-11
  * ("Custom Furniture for Hotels in Dubai"), 2026-12-12 ("Custom Marble Furniture in Dubai") and 2026-12-13
- * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai") and 2026-12-19 ("Blackout Curtains in Dubai") and 2026-12-20 ("Custom Console Tables in Dubai") and 2026-12-21 ("Custom Armchairs in Dubai") and 2026-12-23 ("Custom L-Shaped Sofas in Dubai") and 2026-12-24 ("Custom Side Tables in Dubai") and 2026-12-25 ("Sheer Curtains in Dubai") and 2026-12-26 ("Marble Kitchen Island in Dubai") and 2026-12-27 ("Marble Bathroom Vanity in Dubai") and 2026-12-28 ("Curved Sofas in Dubai") and 2026-12-29 ("Modular Sofas in Dubai") and 2026-12-30 ("Custom Sideboards in Dubai") and 2026-12-31 ("Choosing a Marble Slab in Dubai") and 2027-01-01 ("Channel-Tufted Sofas in Dubai"),
+ * ("Custom Dining Tables in Dubai"), 2026-12-14 ("Furnishing a Whole Villa in Dubai") and 2026-12-15 ("Custom Majlis Seating in Dubai") and 2026-12-16 ("Custom Beds in Dubai") and 2026-12-17 ("Custom Coffee Tables in Dubai") and 2026-12-18 ("Custom Dining Chairs in Dubai") and 2026-12-19 ("Blackout Curtains in Dubai") and 2026-12-20 ("Custom Console Tables in Dubai") and 2026-12-21 ("Custom Armchairs in Dubai") and 2026-12-23 ("Custom L-Shaped Sofas in Dubai") and 2026-12-24 ("Custom Side Tables in Dubai") and 2026-12-25 ("Sheer Curtains in Dubai") and 2026-12-26 ("Marble Kitchen Island in Dubai") and 2026-12-27 ("Marble Bathroom Vanity in Dubai") and 2026-12-28 ("Curved Sofas in Dubai") and 2026-12-29 ("Modular Sofas in Dubai") and 2026-12-30 ("Custom Sideboards in Dubai") and 2026-12-31 ("Choosing a Marble Slab in Dubai") and 2027-01-01 ("Channel-Tufted Sofas in Dubai") and 2027-01-02 ("Ripple-Fold Curtains in Dubai"),
  * written for Humble Home's own services. They are not part of the
  * original Livora set.
  */
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "ripple-fold-curtains-dubai",
+    title: "Ripple-Fold Curtains in Dubai: Wave Curtains for Floor-to-Ceiling Windows",
+    excerpt:
+      "Ripple-fold wave curtains in Dubai made to measure: even S-shaped folds, sheer and blackout layers, ceiling track, stack space and fabric choices. Free consultation at Humble Home, Dragon Mart 2.",
+    image: "assets/images/hh-1-13-600x600.jpg",
+    date: '2027-01-02',
+    categories: ['uncategorized'],
+    tags: ['luxury', 'performance', 'quality'],
+    body: [
+      { type: 'paragraph', text: "Ripple-fold curtains — also called wave curtains or S-fold curtains — hang in one continuous, even wave from top to bottom. There are no pinched pleats and no gathered bunching at the top. The photo shows the look: taupe floor-length drapes with a white sheer behind them, the folds falling in a regular rhythm across a wide bedroom window." },
+      { type: 'paragraph', text: "Humble Home makes made-to-measure curtains in Dubai, including ripple-fold drapes and sheers. Here is how the wave is made and what to plan before ordering." },
+      { type: 'heading', text: "How the wave is made" },
+      { type: 'paragraph', text: "The wave does not come from the fabric alone. The curtain is sewn onto wave tape and hung from a track with evenly spaced runners, so every fold is held the same distance from the next. That is why the folds stay even open, half open or closed — and why it cannot simply hang on an ordinary rod. Fabric, tape and track are planned together." },
+      { type: 'heading', text: "Fold size and fullness" },
+      { type: 'paragraph', text: "Fold size decides how deep the wave looks: tighter waves suit sheers and smaller windows, deeper waves suit tall, wide glass. Fullness — how much fabric is used for the track length — matters too. Too little and the wave looks flat; enough and each curve is soft and round. Both are agreed at design stage so the end folds match the middle." },
+      { type: 'heading', text: "Sheer, blackout, or both layers" },
+      {
+        type: 'list',
+        items: [
+          "Sheer only — softens strong daylight, gives daytime privacy and keeps the room bright; ideal for living rooms facing open views.",
+          "Blackout drape only — darkens the room for sleep and blocks heat and glare; common in bedrooms.",
+          "Double layer — a sheer for the day and a drape or blackout for the night, on a double track; the most flexible option, as in the photo.",
+        ],
+      },
+      { type: 'paragraph', text: "With two layers, the folds can be aligned so the waves sit neatly behind each other. A double track needs a little more depth, checked during measurement." },
+      { type: 'heading', text: "Ceiling track or wall track" },
+      { type: 'paragraph', text: "Most ripple-fold curtains in Dubai are ceiling-mounted: the curtain falls from the top of the room, the ceiling looks higher, and there is no light gap above. A wall track suits ceilings that cannot be fixed into, or an existing pelmet. Either way, the track should run wider than the glass where possible." },
+      { type: 'heading', text: "Plan the stack space" },
+      { type: 'paragraph', text: "Open, the fabric stacks into neat, compact folds at the side. But that stack needs somewhere to go: if the track ends at the edge of the glass, it covers part of the window. Measuring checks the wall beside the window and whether the curtain opens to one side or splits in the middle." },
+      { type: 'heading', text: "Choosing fabric for a wave" },
+      { type: 'paragraph', text: "Smooth, flowing fabrics show the wave best: voile for sheers, soft drape fabrics, linen-look weaves and velvet outside. Stiff fabric fights the curve. In Dubai light a sheer reads paler with daylight behind it, so check samples in your own room." },
+      { type: 'heading', text: "Corners, bay windows and wide glass" },
+      { type: 'paragraph', text: "The even wave suits wide glass because it does not break up across a long run. For corner windows, the track can turn the corner so one curtain travels around it — confirmed at the site visit." },
+      { type: 'heading', text: "Looking after ripple-fold curtains" },
+      { type: 'paragraph', text: "Draw it by the leading edge, not by pulling the fabric. Vacuum gently with a soft brush, follow your fabric's care instructions, and dress any disturbed fold back by hand." },
+      { type: 'heading', text: "How it works at Humble Home" },
+      {
+        type: 'list',
+        items: [
+          "Consultation — the room, the light, and whether you need privacy, darkness or both.",
+          "Site visit and measurement — window width and height, ceiling or wall fixing, and stack space.",
+          "Design and selection — fold size, fabric, sheer or blackout layers and track agreed before making.",
+          "Quotation and approval — production starts only after you approve it.",
+          "Production — made to your measurements.",
+          "Delivery and installation — track fitted and curtains hung and dressed by our own team.",
+          "Final handover — checked with you, care explained.",
+        ],
+      },
+      { type: 'paragraph', text: "Final price depends on the window size, the fabric chosen, whether you have one layer or two, and the track, so it is confirmed by written quotation after consultation and measurement." },
+      { type: 'heading', text: "Visit Humble Home" },
+      { type: 'paragraph', text: "Visit GD-01, GD-45, GC-47, Dragon Mart 2, International City. Sunday–Thursday 10:00–22:00, Friday–Saturday 10:00–23:00. Call or WhatsApp +971 55 485 0711, or email enquiry@humblehomefurniture.com. Consultation is free." },
+      { type: 'heading', text: "Frequently asked questions" },
+      { type: 'heading', text: "What are ripple-fold curtains?" },
+      { type: 'paragraph', text: "Curtains sewn onto wave tape on a track with evenly spaced runners, falling in an even S-shaped wave — also called wave or S-fold curtains." },
+      { type: 'heading', text: "Do ripple-fold curtains need a special track?" },
+      { type: 'paragraph', text: "Yes — tape and spaced runners work together, so fabric and track are planned as one set." },
+      { type: 'heading', text: "Are wave curtains good for floor-to-ceiling windows?" },
+      { type: 'paragraph', text: "Yes. The wave suits tall glass, and a ceiling track leaves no light gap above." },
+      { type: 'heading', text: "Can I have a sheer and blackout together in ripple fold?" },
+      { type: 'paragraph', text: "Yes. A double track carries a sheer for daytime privacy and a drape or blackout for night, and the folds of both layers can be aligned." },
+      { type: 'heading', text: "How much space do ripple-fold curtains take when open?" },
+      { type: 'paragraph', text: "They stack compactly at the side; the track runs wider than the glass where possible so the window stays clear." },
+      { type: 'heading', text: "How much do ripple-fold curtains cost in Dubai?" },
+      { type: 'paragraph', text: "It depends on the window size, fabric, number of layers and track, so the final price is confirmed by written quotation after a free consultation and measurement." },
+    ],
+  },
   {
     slug: "channel-tufted-sofas-dubai",
     title: "Channel-Tufted Sofas in Dubai: How to Choose the Channel Width, Fabric and Shape",
